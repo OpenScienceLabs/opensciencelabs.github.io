@@ -90,7 +90,7 @@ touch with them directly if you have any inquiries._
 - **Description**: swarm-external-secrets is a Docker plugin that bridges
   external secrets management systems with Docker Swarm's native secrets
   infrastructure.
-- **Project WEB Page**: <https://sugar-org.github.io/swarm-external-secrets/>
+- **Project WEB Page**: <https://sciops-org.github.io/swarm-external-secrets/>
 - **Repository**: <https://github.com/sugar-org/swarm-external-secrets>
 - **Communication channel**: [Discord](https://discord.gg/4NYdBu7bZy)
 - **Project Ideas**:
