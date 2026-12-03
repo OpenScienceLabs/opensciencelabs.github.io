@@ -160,9 +160,59 @@
       a.className = 'anchor-link ms-2';
       a.setAttribute('aria-label', 'Copy link to this section');
       a.innerHTML = '¶'; // simple mark; you can swap for an SVG if you prefer
+      let feedbackTimer;
       a.addEventListener('click', (e) => {
-        // let it navigate, then copy
-        setTimeout(() => navigator.clipboard.writeText(window.location.href), 0);
+        e.preventDefault();
+
+        const sectionUrl = new URL(window.location.href);
+        sectionUrl.hash = h.id;
+
+        const showFeedback = (copied) => {
+          a.textContent = copied ? 'Copied!' : 'Copy failed';
+          a.setAttribute(
+            'aria-label',
+            copied ? 'Section link copied' : 'Failed to copy section link',
+          );
+          clearTimeout(feedbackTimer);
+          feedbackTimer = setTimeout(() => {
+            a.textContent = '¶';
+            a.setAttribute('aria-label', 'Copy link to this section');
+          }, 1200);
+        };
+
+        const copyWithFallback = () => {
+          const textarea = document.createElement('textarea');
+          textarea.value = sectionUrl.href;
+          textarea.style.position = 'fixed';
+          textarea.style.left = '-9999px';
+
+          let copied = false;
+          try {
+            document.body.appendChild(textarea);
+            textarea.select();
+            copied = document.execCommand('copy');
+          } catch (error) {
+            copied = false;
+          } finally {
+            if (textarea.parentNode) document.body.removeChild(textarea);
+          }
+          showFeedback(copied);
+        };
+
+        if (
+          navigator.clipboard &&
+          typeof navigator.clipboard.writeText === 'function'
+        ) {
+          try {
+            navigator.clipboard.writeText(sectionUrl.href)
+              .then(() => showFeedback(true))
+              .catch(copyWithFallback);
+          } catch (error) {
+            copyWithFallback();
+          }
+        } else {
+          copyWithFallback();
+        }
       });
       h.appendChild(a);
     });
