@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-import os
 import subprocess
+import sys
 
 # List of exception URLs
 exception_urls = [
@@ -57,7 +57,7 @@ def process_log() -> None:
     print("Errors flagged for the following URLs:")
     for line in flagged_errors:
         print(line)
-    os._exit(1)
+    sys.exit(1)
 
 
 # Run the script
