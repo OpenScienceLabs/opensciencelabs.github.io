@@ -66,10 +66,7 @@ function setupTheme({ clipboard, execCommand = () => true } = {}) {
     window,
   };
 
-  vm.runInNewContext(
-    fs.readFileSync("theme/js/theme.js", "utf8"),
-    context,
-  );
+  vm.runInNewContext(fs.readFileSync("theme/js/theme.js", "utf8"), context);
   return { anchor, attributes, heading, listeners, textarea };
 }
 
@@ -113,7 +110,10 @@ test("heading anchor falls back when Clipboard API is unavailable", () => {
   page.listeners.click({ preventDefault() {} });
 
   assert.equal(copiedCommand, true);
-  assert.equal(page.textarea.value, "https://example.test/docs?lang=en#section-heading");
+  assert.equal(
+    page.textarea.value,
+    "https://example.test/docs?lang=en#section-heading",
+  );
   assert.equal(page.anchor.textContent, "Copied!");
 });
 

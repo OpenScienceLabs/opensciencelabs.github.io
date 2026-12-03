@@ -22,6 +22,7 @@ repos:
     rev: "v3.0.2"
     hooks:
       - id: prettier
+        language_version: "20.19.0"
         exclude: "pages/blog|theme"
 
   - repo: local
