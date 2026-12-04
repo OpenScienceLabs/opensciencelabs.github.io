@@ -45,9 +45,9 @@ def process_log() -> None:
             # Too Many Requests http error
             continue
         # Extract the URL using regex
-        for exception_url in exception_urls:
-            if exception_url not in line:
-                flagged_errors.append(line)
+        if all(exception_url not in line for exception_url in exception_urls):
+            flagged_errors.append(line)
+
 
     # Print flagged errors
     if not flagged_errors:
