@@ -79,7 +79,7 @@ jobs:
       - name: Install dependencies
         run: |
           poetry check
-          poetry install
+          POETRY_INSTALLER_MAX_WORKERS=1 poetry install
           python -m pip install -r requirements-analytics.txt
           python -m nltk.downloader punkt
 
