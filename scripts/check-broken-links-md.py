@@ -48,7 +48,6 @@ def process_log() -> None:
         if all(exception_url not in line for exception_url in exception_urls):
             flagged_errors.append(line)
 
-
     # Print flagged errors
     if not flagged_errors:
         print("[II] All links are ok.")
