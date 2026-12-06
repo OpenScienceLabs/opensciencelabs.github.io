@@ -1,6 +1,11 @@
 [build]
 publish = "build"
 command = """
+QUARTO_VERSION="1.11.9" &&
+mkdir -p "$HOME/.local/opt" &&
+curl -fsSL "https://github.com/quarto-dev/quarto-cli/releases/download/v${QUARTO_VERSION}/quarto-${QUARTO_VERSION}-linux-amd64.tar.gz" | tar -xz -C "$HOME/.local/opt" &&
+export PATH="$HOME/.local/opt/quarto-${QUARTO_VERSION}/bin:$PATH" &&
+quarto --version &&
 python -m pip install --upgrade pip &&
 python -m pip install poetry &&
 poetry check &&
