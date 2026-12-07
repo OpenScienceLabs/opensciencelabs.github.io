@@ -267,3 +267,33 @@
 @media (min-width: 992px){
   .navbar .navbar-collapse { flex-grow: 1; }
 }
+
+/* Hamburger icon adapted to the dark/clear mode */
+.navbar-toggler {
+  color: var(--nav-link);
+  border-color: color-mix(in srgb, var(--nav-link) 30%, transparent);
+}
+
+.navbar-toggler-icon {
+  position: relative;
+  width: 1.5rem;
+  height: 1rem;
+  background-image: none;
+  border-top: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+}
+
+.navbar-toggler-icon::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 0;
+  left: 0;
+  border-top: 2px solid currentColor;
+  transform: translateY(-50%);
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem
+    color-mix(in srgb, var(--nav-link) 20%, transparent);
+}
