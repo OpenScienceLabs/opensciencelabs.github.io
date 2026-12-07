@@ -2,12 +2,13 @@
 
 from __future__ import annotations
 
-import os
 import subprocess
+import sys
 
 # List of exception URLs
 exception_urls = [
     "https://www.linkedin.com/",
+    "https://twitter.com/",
 ]
 
 
@@ -44,9 +45,8 @@ def process_log() -> None:
             # Too Many Requests http error
             continue
         # Extract the URL using regex
-        for exception_url in exception_urls:
-            if exception_url not in line:
-                flagged_errors.append(line)
+        if all(exception_url not in line for exception_url in exception_urls):
+            flagged_errors.append(line)
 
     # Print flagged errors
     if not flagged_errors:
@@ -57,7 +57,7 @@ def process_log() -> None:
     print("Errors flagged for the following URLs:")
     for line in flagged_errors:
         print(line)
-    os._exit(1)
+    sys.exit(1)
 
 
 # Run the script

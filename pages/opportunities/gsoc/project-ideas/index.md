@@ -76,20 +76,21 @@ touch with them directly if you have any inquiries._
 
 ### HiPerHealth
 
-- **Description**: HiPerHealth (High Performance Health) provides tools and libraries for
-  healthcare services supported by AI. It includes screening, diagnosis, treatments,
-  prescriptions, clinical records, etc.
+- **Description**: HiPerHealth (High Performance Health) provides tools and
+  libraries for healthcare services supported by AI. It includes screening,
+  diagnosis, treatments, prescriptions, clinical records, etc.
 - **Project WEB Page**: <https://hiperhealth.github.io/hiperhealth/>
 - **Repository**: <https://github.com/hiperhealth/hiperhealth>
 - **Communication channel**: [Discord](https://discord.gg/Nu4MdGj9jB)
-- **Project Ideas**: [link](https://github.com/hiperhealth/hiperhealth/wiki/Project-Ideas)
+- **Project Ideas**:
+  [link](https://github.com/hiperhealth/hiperhealth/wiki/Project-Ideas)
 
 ### Sugar (swarm-external-secrets)
 
 - **Description**: swarm-external-secrets is a Docker plugin that bridges
   external secrets management systems with Docker Swarm's native secrets
   infrastructure.
-- **Project WEB Page**: <https://sugar-org.github.io/swarm-external-secrets/>
+- **Project WEB Page**: <https://sciops-org.github.io/swarm-external-secrets/>
 - **Repository**: <https://github.com/sugar-org/swarm-external-secrets>
 - **Communication channel**: [Discord](https://discord.gg/4NYdBu7bZy)
 - **Project Ideas**:
