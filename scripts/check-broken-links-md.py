@@ -57,7 +57,7 @@ def process_log() -> None:
     print("Errors flagged for the following URLs:")
     for line in flagged_errors:
         print(line)
-    os._exit(1)
+    raise SystemExit(1)
 
 
 # Run the script
