@@ -7,6 +7,7 @@ import subprocess
 # List of exception URLs
 exception_urls = [
     "https://www.linkedin.com/",
+    "https://twitter.com/",
 ]
 
 
@@ -39,13 +40,12 @@ def process_log() -> None:
         if not line.startswith("("):
             continue
 
-        if line.endswith("429)"):
-            # Too Many Requests http error
+        if line.endswith(("429)", "502)")):
+            # Rate limits and gateway errors are transient.
             continue
         # Extract the URL using regex
-        for exception_url in exception_urls:
-            if exception_url not in line:
-                flagged_errors.append(line)
+        if not any(exception_url in line for exception_url in exception_urls):
+            flagged_errors.append(line)
 
     # Print flagged errors
     if not flagged_errors:

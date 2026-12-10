@@ -131,7 +131,7 @@ projects:
     type: alliance
     maintainer_name: Ivan Ogasawara
     maintainer_email: ivan.ogasawara@gmail.com
-    url: https://sugar-org.github.io/sugar/
+    url: https://sciops-org.github.io/sugar/
     communication_channel:
       provider: discord
       url: https://opensciencelabs.org/discord
