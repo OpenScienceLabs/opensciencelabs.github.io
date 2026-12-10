@@ -65,6 +65,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event_name == 'pull_request' && github.sha || 'main' }}
+          fetch-depth: 0 # RSS and revision-date plugins need full history.
 
       - uses: conda-incubator/setup-miniconda@v3
         with:
