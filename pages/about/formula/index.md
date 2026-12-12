@@ -57,16 +57,43 @@ continuously assess our strategies and operations, adapting our approach to meet
 emerging challenges and opportunities. This agility ensures that OSL can sustain
 its mission and impact over time.
 
-**8. Communication Excellence:** At OSL, we understand that effective
-communication is foundational to the success of any project. We encourage our
-community to continually refine their communication skills, fostering clarity,
-openness, and constructive dialogue. Effective communication bridges the gap
-between diverse members of our community, enabling seamless collaboration,
-knowledge sharing, and mutual understanding. By prioritizing transparency in our
-interactions and valuing every voice, we create an environment where ideas
-flourish and challenges are addressed collaboratively. Our commitment to
-communication excellence ensures that all members feel heard, valued, and
-connected, driving the collective success of our initiatives.
+**8. Communication Excellence:** At OSL, we believe that communication should
+be open, clear, kind, and respectful of people's time. We work across
+countries, cultures, and time zones, and many of our community members
+contribute voluntarily alongside their jobs, studies, families, and other
+responsibilities. Everyone has their own schedule. Being part of our
+community does not mean being constantly available.
+
+Open communication is an essential part of open collaboration. By discussing
+our work in the appropriate shared channels, we allow others to learn,
+participate, offer support, and benefit from decisions and discussions, even
+when they cannot be present at the same time.
+
+- **Communicate openly and asynchronously.** Use the relevant community
+  channel, discussion thread, issue, or pull request. Do not use unsolicited
+  direct messages (DMs) or calls to request attention or move ordinary
+  community discussions into private conversations.
+- **Be patient and respect people's schedules.** Do not expect immediate
+  responses. For non-urgent matters, wait a few days before sending another
+  friendly reminder in the relevant channel.
+- **Reserve frequent reminders for genuinely critical matters.** When
+  something urgent requires a specific person's attention, you may politely
+  mention (ping) them in the appropriate channel, at most once every 24
+  hours while the matter remains critical. Explain why it is urgent and
+  provide enough context. This is a maximum, not an expectation of daily
+  follow-ups or an obligation to respond immediately.
+- **Respect privacy and personal boundaries.** Use designated confidential
+  channels for sensitive matters, such as Code of Conduct reports, and
+  arrange calls in advance with the agreement of the people involved.
+
+Please remember that the person you are waiting to hear from may be giving
+their own time to help the community. A delayed response does not necessarily
+mean a lack of interest or commitment. We want to build a culture where
+people feel comfortable contributing, not pressured to be constantly online.
+
+By communicating openly, practicing patience, and treating one another with
+kindness, we make collaboration more inclusive, sustainable, and welcoming
+for everyone.
 
 **9. Proactiveness and Initiative:** OSL champions a culture of proactiveness
 and self-driven initiative. We encourage our community members to actively
@@ -78,6 +105,55 @@ and open source. By fostering an environment where taking initiative is
 celebrated and supported, we empower our members to make meaningful impacts,
 drive innovation, and steer OSL and its projects toward shared goals and
 successes.
+
+## Small Habits, Lasting Impact
+
+Inspired by the philosophy presented in *Atomic Habits* by James Clear, we
+believe that meaningful and lasting transformations are often the result of
+small, consistent actions rather than extraordinary achievements.
+
+At OSL, we encourage everyone to focus not only on what they want to achieve,
+but also on who they want to become.
+
+Imagine improving just 1% at a time in different aspects of your life:
+technical abilities, communication, leadership, relationships, emotional
+intelligence, and the capacity to help others. Individually, these
+improvements may seem insignificant. Over months and years, however, they
+can transform the way you live, work, and contribute to society.
+
+We encourage everyone in our community to cultivate habits such as:
+
+- **Continuous learning:** Be curious, explore new ideas, and learn from
+  mistakes.
+- **Meaningful collaboration:** Share knowledge, listen to others, and help
+  people grow.
+- **Relationship building:** Invest in genuine friendships and professional
+  relationships.
+- **Responsibility:** Honor your commitments and take ownership of your actions.
+- **Proactiveness:** Look for opportunities to contribute rather than always
+  waiting for instructions.
+- **Gratitude:** Recognize the efforts of others and celebrate their achievements.
+- **Self-reflection:** Regularly reflect on your progress, decisions, and areas
+  for improvement.
+- **Sustainability:** Respect your own limitations, make time for rest, and
+  develop habits you can maintain throughout your life.
+
+This philosophy applies to our organization as well. A small improvement to
+our documentation, a better mentoring practice, a new collaboration, or a
+thoughtful conversation can contribute to building a stronger community over
+time.
+
+We do not expect perfection or constant productivity. We believe in
+sustainable progress, patience, and consistency. The 1% idea is an
+inspirational mindset, not a measurable daily target or an expectation to
+contribute every day.
+
+**Our achievements are milestones, but our habits shape the people we become.**
+
+Ultimately, our ambition is not simply to help people become better developers,
+researchers, or professionals. We want to create an environment where people
+can become better collaborators, thoughtful leaders, and individuals capable
+of creating a positive impact in the world.
 
 This Success Formula represents the core principles and practices that guide
 Open Science Labs. By adhering to these tenets, we aim to foster a vibrant
