@@ -48,15 +48,18 @@ social and technological impact.
 
 ## What We Do
 
-- **Project Incubation:** we support mission-driven open projects with a path
-  from idea → contributors → releases → adoption.
-- **Structured onboarding:** we help newcomers build credible,
-  portfolio-ready experience through real work on real projects.
-- **Mentorship network:** multi-level mentoring that supports both contributors
-  and maintainers over time.
-- **Programs & partnerships:** we collaborate with institutions and communities
-  to grow open ecosystems (including participating in initiatives like GSoC when
-  applicable).
+- **[OSL Alliance](../projects/alliance/index.md):** we connect independent
+  open-source projects and support collaboration, visibility, and
+  sustainability.
+- **[External programs](../programs/external/index.md):** we participate in
+  programs such as Google Summer of Code as a mentoring organization, subject
+  to the program's requirements and acceptance.
+- **Events:** we organize, co-organize, and participate in online and in-person
+  activities that bring communities together and promote open science and open
+  technology.
+- **[Partnerships](../partnership/index.md):** we collaborate with institutions
+  and communities that share our mission, including supporting access to
+  [open learning through FreeCampus](../learning/index.md).
 - **Visibility & storytelling:** we publish and amplify work through posts,
   updates, and public artifacts so contributors and projects get recognized.
 - **Community space:** our Discord is where people meet, ask, build, review, and

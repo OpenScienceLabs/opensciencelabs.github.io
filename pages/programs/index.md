@@ -7,8 +7,8 @@ template: single-sidebar.html
 
 # Programs
 
-Open Science Labs (OSL) supports learning, mentorship, and meaningful,
-long-term contributions to open-source projects.
+Open Science Labs (OSL) fosters open collaboration and meaningful, long-term
+contributions to open-source projects.
 
 We distinguish programs organized by OSL from external programs in which OSL
 participates. Participation in external programs is governed by their

@@ -6,7 +6,6 @@ site_dir: build
 
 hooks:
   - scripts/analytics/hook.py
-  - scripts/redirects.py
 
 extra:
   enumerate: !!python/name:builtins.enumerate
@@ -76,7 +75,6 @@ nav:
           - Overview: "about/index.md"
           - Contact Us: about/contact/index.md
           - Our Formula: "about/formula/index.md"
-          - Roadmap: about/roadmap/index.md
           - Code Of Conduct: about/coc/index.md
           - Governance: about/governance/index.md
       - Team: about/team/index.md
@@ -87,7 +85,6 @@ nav:
           - Overview: about/guidelines/index.md
           - Articles: about/guidelines/articles/index.md
           - DEI: about/guidelines/dei/index.md
-          - Mentoring: about/guidelines/mentoring/index.md
   - Donate: "donate/index.md"
 
 markdown_extensions:
