@@ -147,6 +147,29 @@ report. Follow the project's submission process; a draft or Markdown document
 is enough when public publication is not required. If setup fails, document
 what you tried and where you became blocked.
 
+## Teach What You Learn and Help Others Contribute
+
+One of the most rewarding ways to contribute is to help others discover
+a project you care about. Once you understand its software, mission, and
+community, consider organizing a hands-on tutorial at your university, in
+your local community, or online. Help others install the software and use
+it to solve a real problem.
+
+Teaching deepens your own understanding, strengthens your communication
+skills, and helps the project reach new users. Their questions and
+experiences can also inspire meaningful improvements.
+
+Once you understand the contribution workflow and have experience
+contributing, consider hosting a contribution sprint to help newcomers
+make their first contributions. Coordinate with maintainers in the
+project's shared channels, choose agreed beginner-friendly issues, and
+respect their review capacity. Never use a sprint to implement tasks
+reserved for GSoC project ideas.
+
+These activities are voluntary, not selection requirements. **Helping
+someone else take their first step in open source can be one of your
+most meaningful contributions.**
+
 ## Respect Maintainers' Time and Give Useful Feedback
 
 There is a person behind every issue and pull request. Many maintainers
@@ -339,9 +362,10 @@ use the software, write about your experience, and agree on a small task.
 
 ### 3. Do I need to submit code to be a good candidate?
 
-Not necessarily. Documentation, examples, bug reports, and user support
-matter too. Follow project-specific selection requirements and demonstrate
-the technical understanding needed for the proposed work.
+Not necessarily. Documentation, examples, bug reports, user support,
+hands-on tutorials, and contribution sprints matter too. Follow
+project-specific selection requirements and demonstrate the technical
+understanding needed for the proposed work.
 
 ### 4. Should I complete a GSoC project idea to improve my chances?
 
