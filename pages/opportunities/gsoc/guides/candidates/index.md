@@ -1,10 +1,22 @@
 # GSoC Guide for Contributor Candidates
 
-These are Open Science Labs' (OSL) guidelines and recommendations for
-candidates interested in Google Summer of Code (GSoC) under the OSL umbrella.
-Each participating project or sub-organization may have additional
-requirements. Read its contribution and selection guidelines and follow the
-applicable codes of conduct.
+Welcome to Open Science Labs (OSL)!
+
+Perhaps you are preparing for your first contribution to open source, looking
+for your first opportunity to work on a real project, or hoping to find people
+who share your passion for science and technology. We know how much those
+opportunities can mean, and we are glad you are here.
+
+We want your experience with Google Summer of Code (GSoC) to be about more than
+an application. We want you to discover what it feels like to build something
+with people from around the world, to be proud of your progress, and to know
+that your work can make a difference in someone else's life.
+
+Please read this guide carefully. It explains what we hope you will gain from
+this experience, what we expect from you, and the boundaries we must protect
+to keep our community healthy. Each participating project or sub-organization
+may have additional requirements. Read its contribution and selection
+guidelines and follow the applicable codes of conduct.
 
 ## Official GSoC Rules Take Precedence
 
@@ -23,46 +35,63 @@ clarification from the GSoC team when necessary.
 
 ## Join for the Right Reasons
 
-**There is no way to guarantee a GSoC spot.** Neither the number of pull
-requests you submit, the time you spend contributing, nor a positive
-relationship with a mentor guarantees selection. There are limited places,
-and many deserving candidates will not be selected.
+**There is no way to guarantee a GSoC spot.** No number of pull requests,
+hours spent contributing, or positive interactions with mentors can guarantee
+your selection. There are limited places, and many talented, hardworking
+candidates will not be selected.
 
-It is natural to want to be accepted, receive a stipend, and gain professional
-experience. However, we strongly discourage participation when being selected
-is the only motivation. Treating every interaction as a competition for a
-spot can create unhealthy pressure on mentors and other candidates and
-damage the welcoming environment we work to maintain.
+We understand how much a GSoC opportunity can mean to you. Wanting to be
+selected, receive a stipend, and gain professional experience is perfectly
+legitimate. But we need to be very clear about one thing:
+
+**If being selected for GSoC is your only reason for joining us, please do not
+join OSL for that purpose.** Another mentoring organization may be a better
+fit for your expectations. We would rather be transparent about this now
+than see you invest your time in an experience that will leave you feeling
+that everything was wasted if you are not selected.
+
+When people treat every conversation, contribution, and relationship as a
+means to secure a spot, the consequences reach far beyond their own
+application. Unhealthy competition puts pressure on volunteer mentors,
+discourages fellow newcomers, and damages the friendly environment that
+many people have spent years building. We are not willing to sacrifice that
+environment for the sake of a mentoring program.
 
 OSL is a community built around open science, open source, and sharing
-knowledge. Before joining, read
+knowledge. Before joining, take some time to read
 [About Open Science Labs](../../../../about/index.md) for our mission,
 purpose, and values, and the
 [Open Science Labs Formula](../../../../about/formula/index.md) for the
 principles that guide our work.
 
-We welcome people who share these values and want to contribute to the
-community rather than simply receive something from it. You may want to:
+We hope you will join because something in those values resonates with you.
+Perhaps you want to build software that helps researchers, learn alongside
+people from different cultures, share what you know, or experience the joy
+of solving a problem together. Perhaps you simply enjoy working on a project
+and want to help it grow. All of these are wonderful reasons to be here.
 
-- Help develop software that is useful to researchers and other users.
-- Learn from an international community and share what you learn with others.
-- Gain practical experience and develop lasting professional relationships.
-- Support fellow contributors, improve a project, or simply enjoy the work.
+You do not need to arrive as an expert to make a difference. Come with
+curiosity, humility, and a willingness to help and learn from others.
+We value people who ask not only what the community can offer them, but
+also what they can offer the community.
 
-Ask yourself whether the experience would still be worthwhile if you were
-not selected. If obtaining a GSoC spot is the only reason you want to join,
-we ask you to consider another organization that better fits your goals.
+Imagine reaching the end of the application period and being able to say:
+"I learned something I could not do before. I met wonderful people. I helped
+improve something that others can use. And I enjoyed the experience."
+Would that still make the journey worthwhile if you were not selected?
+
+If your answer is yes, we would love to have you with us.
 
 We encourage candidates to explore more than one mentoring organization,
 provided they can engage meaningfully with each community and comply with
-the official GSoC rules. This broadens your opportunities without placing
-all your expectations on one selection decision.
+the official GSoC rules. Give yourself alternatives rather than placing
+all your hopes on one selection decision.
 
 The current
 [official GSoC FAQ](https://developers.google.com/open-source/gsoc/faq#gsoc_contributor_applicants)
 allows a maximum of two proposals in total, across all organizations, with
-at most one accepted. Always follow the official limit for the current
-edition, even if it changes. Exploring projects does not authorize you to
+at most one accepted. **Always follow the official limit for the current
+edition, even if it changes.** Exploring projects does not authorize you to
 exceed the official proposal limit.
 
 **We are a community, not a competition.** GSoC is one way to join an existing
@@ -70,36 +99,46 @@ open-source community, not the reason that community exists.
 
 ## Build Relationships That Last Beyond GSoC
 
-One of the most valuable opportunities during the application period is
-the network of people you can build through genuine collaboration. You
-will meet mentors, maintainers, users, and fellow candidates from different
-countries, cultures, and professional backgrounds.
+Years from now, you may no longer remember the details of the proposal you
+wrote or the first bug you fixed. But you may still be in touch with someone
+you met during this application period. That person could become a colleague,
+a research collaborator, a mentor, or a lifelong friend.
 
-We strongly encourage you to invest in these relationships. Fellow candidates
-are not merely competitors for a limited number of places; they are potential
-future colleagues, collaborators, mentors, and friends.
+That is one of the most beautiful opportunities open source offers: the chance
+to build genuine relationships with people you might otherwise never meet.
 
-Participate in community discussions, share what you learn, help others
-overcome blockers, celebrate their progress, and take part in collaborative
-activities. Build relationships through mutual respect, curiosity, generosity,
-and trust, rather than as a way to gain an advantage in selection. Respect
-people's time and boundaries, and stay in touch when there is mutual interest.
+**Do not see fellow candidates as rivals.** The person applying for the same
+project as you may be someone you will work with for years to come. Help them
+when you can, share what you discover, and celebrate their progress, even
+when you are hoping for the same opportunity.
 
-These relationships may lead to future collaborations, research opportunities,
-professional opportunities, or lifelong friendships. No particular outcome is
-guaranteed, but the connections you build can remain valuable long after the
-program ends, whether or not you are selected.
+Make time for conversations with mentors, maintainers, users, and other
+newcomers. Join community calls, learn about different perspectives, and
+take part in collaborative activities. You can learn a great deal from people
+whose experiences and backgrounds are different from your own.
 
-**Do not measure the success of this experience solely by the selection result.
-The people you meet and the relationships you build may be among its most
-valuable and lasting outcomes.**
+Build those relationships through generosity, curiosity, mutual respect, and
+trust, not to gain an advantage in the selection process. Respect people's
+time and boundaries, and stay in touch when there is mutual interest.
+
+Nobody can promise that these connections will lead to a particular career
+opportunity or friendship. But the relationships you build, and the people
+you learn to work with and care about, may remain part of your life long
+after GSoC is over.
+
+**Please do not measure the success of this experience only by whether you
+are selected. The relationships you build may be among the most valuable
+things you take away from it.**
 
 ## Start in the Community's Preferred Channel
 
+Every open-source community has its own culture. Getting to know the people
+and how they work together is an important part of becoming a contributor.
+
 Find the project's preferred community app or channel and read its onboarding
 instructions before contacting anyone. Respect any guidance on when newcomers
-should get in touch. Introduce yourself, explain your interests, and, if the
-answers are not already published, ask:
+should get in touch. Introduce yourself, tell the community what excites you
+about its work, and, if the answers are not already published, ask:
 
 - Does the organization intend to participate in the upcoming GSoC edition?
 - Which of its projects or project ideas are planned to participate?
@@ -111,14 +150,23 @@ mentoring organization. Choose a project that aligns with your interests,
 skills, and learning goals as well as your values.
 
 Participate in community discussions and open community calls when possible.
+Do not be afraid to ask a thoughtful question or admit that you are learning.
+Someone else may be struggling with exactly the same problem, and your
+question could help them too.
+
 Use the designated channels for technical questions so others can learn and
-help. Avoid unsolicited private messages to mentors, duplicate questions across
-channels, and repeated requests for immediate replies. Respect time zones,
+help. **Do not send unsolicited private messages to mentors, repeat the same
+question across channels, or demand immediate replies.** Respect time zones,
 working hours, and the project's communication expectations.
 
 ## Spend Time Using the Software
 
 **Start as a user, not as someone looking for a pull request to open.**
+
+Give yourself permission to explore without rushing to prove anything.
+Discover what the software makes possible. Try to solve a problem you care
+about, and pay attention to the moments when the tool makes your work easier
+or when something does not behave as you expected.
 
 Spend several days exploring the software. Install and run it using the
 documented user workflow, follow examples, and try it on real tasks or needs
@@ -134,14 +182,23 @@ and potential uses.
 Then explore the development workflow, architecture, existing issues, and
 design decisions before proposing technical changes. Hands-on experience from
 both perspectives helps you identify useful improvements and explain why they
-matter. A thoughtful question or reproducible bug report is often more useful
-than an unsolicited code change.
+matter. As you get to know the project, you will begin to see opportunities
+that a quick inspection of the code cannot reveal. That is a rewarding step
+toward becoming someone who understands the project and can help shape it.
+
+A thoughtful question or reproducible bug report is often more useful than an
+unsolicited code change.
 
 If you find the project useful, you can also share it with others, help answer
 questions, or star its repository. These are voluntary ways to support a
 project, not selection requirements.
 
 ## Write About Your Experience as a User
+
+One of the nicest ways to give back as a newcomer is to share what you have
+learned. Imagine another person trying the same software for the first time,
+months from now, and finding an explanation that makes their journey easier
+because you took the time to write it.
 
 Before opening a pull request, write a blog post or newcomer experience report
 covering:
@@ -157,20 +214,38 @@ covering:
 - The project's potential, constructive suggestions, questions discussed with
   others, and what you learned.
 
-Take time to develop observations from actual use. Write an honest account with
-specific examples. Follow the announced submission process; a draft or Markdown
-document shared with the team is enough when public publication is not
-requested. If setup fails, document what you tried and where you became blocked.
+This is not an exercise in producing a polished article at any cost. We want
+to hear your own voice and understand what you discovered. Take time to
+develop observations from actual use, including mistakes, surprises, and
+questions. Your perspective as a newcomer can be genuinely valuable.
+
+Follow the announced submission process; a draft or Markdown document shared
+with the team is enough when public publication is not requested. If setup
+fails, document what you tried and where you became blocked.
 
 ## Respect Maintainers' Time and Give Useful Feedback
 
-Many maintainers volunteer their time alongside regular jobs, research, study,
-and other responsibilities. They also maintain software, review contributions,
-answer questions, and support their communities. Every issue, suggestion, and
-pull request creates additional work for someone.
+Please remember that there is a person behind every issue and every pull
+request you open. Many maintainers have regular jobs, families, research,
+or studies to take care of, and still find time to maintain open-source
+software, support their communities, and help newcomers grow.
 
-Feedback from newcomers is valuable, but it should be based on a real
-understanding of the project. Before offering feedback:
+That generosity deserves our respect. Every issue, suggestion, and pull
+request requires someone's attention. A few minutes spent generating
+unverified feedback can easily turn into hours of work for the person
+receiving it.
+
+**Do not flood maintainers with suggestions, reviews, or requests merely to
+show that you are active.** And do not use AI to produce a list of supposed
+problems, feature requests, or repository-wide critiques and pass it on
+without first-hand experience and independent verification. You are not
+helping the project if you are transferring the work of understanding it
+to someone who is already giving their time.
+
+We genuinely appreciate feedback from newcomers. You may notice an obstacle
+that experienced developers have forgotten about or suggest a use case
+they have never considered. But take the time to understand the project
+from both the user's and the developer's perspective. Before offering feedback:
 
 - Read relevant documentation, existing issues, and previous discussions.
 - Reproduce the problem or try the workflow yourself. Provide concrete
@@ -182,13 +257,13 @@ understanding of the project. Before offering feedback:
 - Keep suggestions focused, constructive, and proportionate. Give maintainers
   time to respond, and respect their decision not to pursue an idea.
 
-Do not use AI to produce a list of supposed problems, feature requests, or
-repository-wide critiques and forward it to maintainers without first-hand
-experience and independent verification. Such reports transfer the work of
-checking and understanding the project to already busy volunteers.
+Before submitting something, ask yourself: will this make life easier for
+the people maintaining and using this project, or will it simply add
+another task to their list?
 
-The goal of contributing is to help the project, not to create work for its
-maintainers merely to demonstrate your activity.
+A well-considered observation, a kind word, or a small contribution that
+solves a real problem can make a maintainer's day. Aim for that kind of
+positive impact.
 
 ## Make Small, Useful Contributions
 
@@ -201,20 +276,28 @@ team, such as improving onboarding documentation, adding a test, reproducing a
 bug, or fixing a small issue. Confirm that the work is wanted and not already
 being handled by someone else.
 
+Do not underestimate the value of starting small. Your first contribution
+does not need to be impressive in size. Fixing a confusing example or solving
+a problem that has frustrated another user is real work with real impact.
+Take pride in doing it well.
+
 - Start with a task you understand and can reasonably complete.
-- Keep each pull request focused on one agreed purpose. Avoid large pull
-  requests, unsolicited refactoring, and unrelated formatting or dependency
-  changes.
+- Keep each pull request focused on one agreed purpose. **Do not submit
+  large, unsolicited pull requests or make changes that were not agreed on.**
+  Avoid unrelated refactoring, formatting, or dependency changes.
 - Follow existing coding conventions, run relevant tests and checks, and
   explain what you changed, why, and how you verified it.
 - Read your own diff before requesting review. Remove unintended changes and
   unnecessary comments.
 - Respond to feedback respectfully and help other contributors when possible.
 
-Do not open pull requests merely to increase your contribution count. Useful
-documentation, bug reports, examples, user support, and constructive discussion
-are also meaningful contributions. A single well-understood contribution is
-more valuable than many submissions that create unnecessary review work.
+**Do not open pull requests merely to increase your contribution count.**
+This is not a race to see who can push the most code. Useful documentation,
+bug reports, examples, user support, and constructive discussion are also
+meaningful contributions.
+
+A single thoughtful, well-understood contribution that actually helps someone
+is worth far more than many submissions that create unnecessary review work.
 
 See the [Contribution Guidelines](../../../guides/contribution/index.md) and
 [Coding Tips](../../../guides/coding-tips/index.md) for further guidance.
@@ -225,8 +308,13 @@ GSoC project ideas describe work intended for contributors selected for the
 upcoming program. They are a basis for discussion, planning, and proposals,
 not a list of tasks that candidates should complete before selection.
 
-**Do not implement tasks from a GSoC project idea before selection.** Completing
-the intended work in advance may remove the need for that GSoC project.
+**Do not implement tasks from a GSoC project idea before selection.** Please
+take this seriously. These ideas exist so that the selected contributor can
+carry out meaningful work during GSoC. If you complete that work in advance,
+you may remove the need for the project itself. Trying to get ahead in the
+selection process must not come at the expense of the opportunity the
+community is creating.
+
 Instead, learn the existing codebase, investigate the problem, discuss possible
 approaches with the mentor, and work on separate, agreed contributions to the
 project. Do not treat implementing the idea early as an application requirement.
@@ -240,8 +328,8 @@ Before suggesting a new idea:
   is available and willing to mentor it.
 
 You may propose a new idea for an existing participating project if its
-maintainers welcome it. You may not apply under OSL to develop your own
-standalone project. GSoC under our umbrella is an opportunity to contribute to
+maintainers welcome it. **You may not apply under OSL to develop your own
+standalone project.** GSoC under our umbrella is an opportunity to contribute to
 an existing open-source project with an established maintainer who agrees to
 mentor the work.
 
@@ -254,24 +342,31 @@ for proposals, experience reports, code, tests, and documentation.
 
 Read the project's contribution guide and AI policy before using AI tools for
 your contributions. If a policy is unclear or missing, ask through the
-designated channel rather than assuming permission.
+designated channel rather than assuming permission. Google's official GSoC
+requirements always take precedence.
 
-The following baseline rules apply across OSL's GSoC projects:
+When permitted, AI can help you learn. But please do not let it take away the
+very opportunity that brought you here: the chance to think, make mistakes,
+solve problems, and develop your own abilities. There is a great difference
+between understanding how to solve a problem and having a tool produce an
+answer for you.
+
+**The following baseline rules are not optional across OSL's GSoC projects:**
 
 - **Responsibility:** You remain responsible for everything you submit,
   including its legal compliance, copyright, licensing, attribution,
   confidentiality, correctness, and maintainability. AI assistance does not
   transfer that responsibility to a tool or a maintainer.
-- **Understanding:** Never submit a pull request containing code you do not
-  fully understand. Be able to explain the implementation, decisions,
+- **Understanding:** **Never submit a pull request containing code you do not
+  fully understand.** Be able to explain the implementation, decisions,
   dependencies, and limitations and respond to reviews yourself.
 - **Verification:** Independently check generated content and run appropriate
   tests. Verify claims, references, examples, and documentation. Do not rely on
   the tool's assurance that its output is correct.
 - **Disclosure:** If you use AI to generate code and the project permits it,
-  disclose that assistance in your pull request using the project's required
-  format. Explain which parts were assisted and how you verified them. Follow
-  any additional disclosure requirements for other types of work.
+  you must disclose that assistance in your pull request using the project's
+  required format. Explain which parts were assisted and how you verified
+  them. Follow any additional disclosure requirements for other types of work.
 - **Scope and quality:** Review the complete diff. Remove unrelated changes,
   unnecessary complexity, redundant comments, and decorative emojis in code
   comments that do not follow project conventions.
@@ -288,10 +383,20 @@ it must not replace your own reasoning or experience. Disclosing AI use does
 not make prohibited uses acceptable. Conversely, writing style alone is not
 evidence of AI use.
 
+When someone reviews your work, they are trusting you to have understood and
+verified what you submitted. Please honor that trust. We want to get to know
+your ideas, your reasoning, and your potential, not the abilities of an AI
+tool. It is far better to ask for help with something you have not understood
+than to pretend that you have mastered it.
+
 See Google's [AI guidance for GSoC contributors](https://developers.google.com/open-source/gsoc/resources/ai_guidance)
 and OSL's [Coding Tips](../../../guides/coding-tips/index.md#use-ai-tools-responsibly).
 
 ## Prepare Your Proposal
+
+Your proposal is an opportunity to show how you have come to understand the
+project, what you care about improving, and how you hope to make a difference
+for its users. We want to see your thinking, not just an impressive document.
 
 Develop a detailed proposal with mentor feedback that explains:
 
@@ -323,19 +428,29 @@ community engagement 50% of the assessment and technical understanding and
 planning the other 50%.
 
 Quality, understanding, and collaboration matter more than message volume,
-pull request counts, or constant availability. A mentor's encouragement,
-proposal feedback, or acceptance of a contribution is not a promise of a GSoC
-spot.
+pull request counts, or constant availability. Feedback is a chance to grow,
+not a reason to compare yourself with everyone else. We hope you will be
+as willing to learn from others as you are to share your own knowledge.
+
+**A mentor's encouragement, proposal feedback, or acceptance of a contribution
+is not a promise of a GSoC spot.**
 
 ## If You Are Not Selected
 
-Disappointment is understandable. You may ask for feedback, question a
-selection decision, or raise a concern about the fairness of the process.
-Respectful disagreement and constructive criticism are welcome.
+We know that opening the selection results and not finding your name can be
+painful. You may have invested weeks or months of your time, imagined what
+this opportunity would mean for your future, and hoped for a different
+outcome. It is understandable to feel disappointed, upset, or frustrated.
 
-However, harassment, personal attacks, hostility toward other candidates or
-mentors, and repeated demands for a place in the program are not acceptable.
-Our [Code of Conduct](../../../../about/coc/index.md) applies regardless of
+You have every right to ask for feedback, question a selection decision, or
+raise a concern about the fairness of the process. Respectful disagreement
+and constructive criticism are welcome.
+
+**What is not acceptable is turning that disappointment into hostility
+toward mentors, maintainers, fellow candidates, or the community.** Harassment,
+personal attacks, and repeated demands for a place in the program are
+unacceptable. We take these behaviors seriously. Our
+[Code of Conduct](../../../../about/coc/index.md) applies regardless of
 selection results.
 
 For ordinary questions or feedback, follow the project's published process.
@@ -345,18 +460,32 @@ can review it. You can also contact the
 [Google Summer of Code team](https://developers.google.com/open-source/gsoc/contact)
 directly. You do not need to raise a sensitive concern publicly.
 
-Remember that many people support this program as volunteers because they
-believe that sharing knowledge and helping others can have a positive social
-impact. Treat them and your fellow candidates with respect.
+Many people support this program as volunteers because they believe that
+helping others and sharing knowledge can make a positive difference in the
+world. Please treat them, and the candidates who were selected, with the
+same respect and kindness that you would want to receive.
 
-You are welcome to remain involved after selection results, at a level that
-fits your interests and circumstances. Continuing to contribute is not an
-obligation, and not being selected does not erase the value of your
-contributions, learning, or relationships.
+And please remember: **not being selected for GSoC does not mean you have
+failed as a person, a developer, or a member of our community.** A selection
+decision is not a measure of your worth or your future potential.
+
+Think about what you have learned, the people you have met, the problems
+you can now solve, and the ways your work has helped others. Those are
+achievements that belong to you regardless of the result.
+
+You are welcome to remain involved at a level that fits your interests and
+circumstances. Continuing to contribute is not an obligation. Whether you
+stay with us or pursue another opportunity, we hope you carry your curiosity,
+confidence, and the relationships you have built into whatever you do next.
 
 <a id="approved-contributors"></a>
 
 ## After Selection: Work with Your Mentor
+
+Congratulations! Being selected is a wonderful opportunity to grow, and also
+a commitment to the people who will be working alongside you. Make the most
+of it by taking ownership of your work, communicating openly, and learning
+from your mentor and the wider community.
 
 Agree on weekly objectives, check-in times, reporting channels, response
 windows, and planned absences. Send a brief daily status report on agreed
@@ -367,8 +496,10 @@ working days using a shared thread or project log. Include:
 - **Blockers:** What is preventing progress and what help I need.
 
 Report blockers even when no code was completed, and give early notice of
-changes in availability. Ask for help, respond to reviews, and use feedback to
-improve your work. Follow the
+changes in availability. Do not feel that you need to hide a difficulty to
+look capable. Asking for help when you need it is part of growing as a
+contributor. Respond to reviews, and use feedback to improve your work.
+Follow the
 [Coding Tips](../../../guides/coding-tips/index.md) for readable code, focused
 pull requests, testing, and documentation.
 
@@ -377,12 +508,16 @@ and Google's
 [advice for contributors](https://developers.google.com/open-source/gsoc/help/student-advice)
 for further application guidance.
 
+We hope that, by the end of GSoC, you will be proud not only of the work you
+have delivered, but also of the person and contributor you have become.
+
 ## Frequently Asked Questions (FAQ)
 
 ### 1. Can I guarantee a GSoC spot by contributing early or opening many PRs?
 
-No. There are limited places, and selection depends on the published criteria,
-mentor capacity, and slot allocation. Focus on useful work, understanding the
+**No.** There are limited places, and selection depends on the published
+criteria, mentor capacity, and slot allocation. Do not treat contributions
+as a way to earn a guaranteed place. Focus on useful work, understanding the
 project, and meaningful collaboration rather than counting contributions.
 
 ### 2. Where should I start if I am new to the community?
@@ -393,14 +528,16 @@ experience and coordinate a small contribution when you are ready.
 
 ### 3. Do I need to submit code to be a good candidate?
 
-Not every useful contribution involves code. Documentation, reproducible bug
-reports, examples, and thoughtful user feedback are valuable. Follow the
+Not every useful contribution involves code. Helping another user, improving
+documentation, writing reproducible bug reports, creating examples, and sharing
+thoughtful feedback can make a real difference. Follow the
 project's published selection requirements and demonstrate the technical
 understanding needed for the proposed GSoC work.
 
 ### 4. Should I complete a GSoC project idea to improve my chances?
 
-No. Those tasks are reserved for the work of selected contributors during
+**No. Do not implement tasks from a GSoC project idea before selection.**
+Those tasks are reserved for the work of selected contributors during
 the program. Discuss the idea with the mentor and choose separate, agreed
 contributions while preparing your proposal.
 
@@ -415,7 +552,7 @@ to support it.
 
 Check the project's AI policy first. Some uses may be prohibited. Where code
 generation is allowed, disclose it, understand and test the result, and take
-responsibility for it. Write your own proposal and report based on your
+responsibility for it. **Never submit code you do not understand.** Write your own proposal and report based on your
 experience; follow all applicable restrictions and disclosure requirements.
 
 ### 7. What if I find many problems or have many ideas for improvements?
@@ -443,14 +580,24 @@ Check the official limit for the edition in which you are applying.
 
 ### 10. What if I am not selected or believe a decision was unfair?
 
-It is fine to be disappointed, ask for feedback, or raise concerns respectfully.
-Contact the project's designated channel or email <team@opensciencelabs.org>
-for concerns requiring OSL review. You can also contact the
-[GSoC team](https://developers.google.com/open-source/gsoc/contact). You are
-welcome to continue contributing if you wish. The skills, knowledge, and
-relationships you develop with mentors and fellow candidates can remain
-valuable throughout your life, regardless of the selection result.
+It is understandable to feel disappointed. You are welcome to ask for
+feedback or raise concerns respectfully, but harassment and personal attacks
+are never acceptable. Contact the project's designated channel or email
+<team@opensciencelabs.org> for concerns requiring OSL review. You can also
+contact the
+[GSoC team](https://developers.google.com/open-source/gsoc/contact).
+
+You are welcome to continue contributing if you wish. Remember that one
+selection decision cannot take away your achievements, your knowledge, or
+the friendships and professional relationships you have built.
 
 ---
+
+Thank you for taking the time to read this guide. We are grateful to everyone
+who shares our values, helps others grow, and makes this community a place
+where people from around the world can learn, contribute, and belong.
+
+Whatever the outcome of your application, we hope the experience brings you
+joy, new friendships, and a sense of purpose.
 
 See the [GSoC guide overview](../contributor/index.md) for all roles.
