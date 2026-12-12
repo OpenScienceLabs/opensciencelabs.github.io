@@ -78,7 +78,9 @@ The Council seeks consensus when practical and may use a vote when an issue bene
 
 Every **six months**, each regular Steering Council member is expected to present a realistic plan describing what they intend to contribute during the next six months. Plans may focus on a single area, such as mentoring, project reviews, infrastructure, community engagement, programs, partnerships, or fundraising. A short written plan with expected activities and outcomes is sufficient; elaborate reporting is not required. The Executive Director also participates in planning and discussion as a Steering Council member, while their ongoing operational duties remain part of their distinct role.
 
-The Executive Director or Council may review progress through existing issues, discussions, or brief updates. If a member is **inactive for two consecutive months**, or substantially fails to follow their agreed plan without communicating or revising it, OSL may move them from the active Steering Council to the **Steering Council Emeritus** group. Before doing so, OSL should contact the member, consider personal circumstances and temporary availability, and offer a reasonable opportunity to clarify, resume, or adjust the plan. This is a change of active responsibility, not a judgment on the value of their past contributions.
+**Monthly Steering Council meetings are required** for active members, including the Executive Director in their capacity as a Council member. Members should attend, discuss progress on their six-month plans, share upcoming priorities and obstacles, and contribute to decisions. When attendance is not possible, members should notify the group and provide a written update in advance or shortly afterward; repeated unexcused absences or a lack of updates count toward an inactivity review.
+
+The Executive Director or Council may review progress through meeting notes, existing issues, discussions, and brief updates. If a member is **inactive for two consecutive months**, or substantially fails to follow their agreed plan without communicating or revising it, OSL may move them from the active Steering Council to the **Steering Council Emeritus** group. Before doing so, OSL should contact the member, consider personal circumstances and temporary availability, and offer a reasonable opportunity to clarify, resume, or adjust the plan. This is a change of active responsibility, not a judgment on the value of their past contributions.
 
 Emeritus members are recognized for previous service and do not carry active Council responsibilities or decision-making rights solely by virtue of emeritus status. **They may return to the active Steering Council at any time** after presenting a new work plan approved by the Executive Director or the active Steering Council. Reappointment and any changes in roles should be communicated and reflected on the team page. These active-membership provisions apply to Steering Council service, not as a fixed term or automatic removal rule for the Executive Director position.
 
@@ -103,7 +105,7 @@ The Maintainers Council helps to:
 
 Coordinators and volunteers invited or appointed to support Alliance work participate as part of the **OSL Alliance group**, alongside project representatives. Nominations from the Alliance are discussed by the Steering Council; after review, the Executive Director (or the Steering Council when no Executive Director is serving) may invite people to take on agreed responsibilities. These roles support OSL and do not alter a member project's independent governance.
 
-Contributions are **flexible and proportionate to project capacity**: maintainers are not expected to take part in every activity, nor is a financial contribution a condition of membership. The Council should work primarily through public, asynchronous discussion and tracked tasks, with meetings only when useful. OSL and representatives will develop lightweight ways to identify responsible contacts, acknowledge completed work, and notice participation difficulties. Any material change to expectations should be communicated with reasonable time to adapt.
+Contributions are **flexible and proportionate to project capacity**: maintainers are not expected to take part in every activity, nor is a financial contribution a condition of membership. **Alliance membership includes required participation in a monthly Alliance meeting**, normally through the project's designated representative. Representatives share progress, planned activities, needs, and contributions to OSL. If a representative cannot attend, the project may send another authorized team member or provide an update and notice of absence. Regular failure to attend or submit updates may lead to a membership participation review after OSL contacts the project and gives it an opportunity to reconnect. Between meetings, coordination can remain asynchronous through public discussions and tracked tasks. OSL and representatives will develop lightweight ways to identify responsible contacts, acknowledge completed work, and notice participation difficulties. Any material change to expectations should be communicated with reasonable time to adapt.
 
 Council representation creates a channel for participation and advice. It **does not automatically confer** voting rights on OSL's Steering Council or legal governing board, control over OSL funds, or authority to bind OSL to commitments.
 
@@ -137,7 +139,8 @@ The default is to **discuss openly, identify an owner, make the smallest appropr
 | Organization-wide operational priorities and delivery | Executive Director | Seek Steering Council and community input when useful; operational continuity does not depend on volunteer availability. |
 | Alliance coordinator or volunteer nominations | Steering Council reviews Alliance proposals | Executive Director normally invites and assigns work; active Steering Council can invite people during an Executive Director vacancy. |
 | Funding allocations, staffing or outside services | Executive Director | Consider Steering Council proposals and obtain required fiscal, contractual, or legal approvals before commitment. |
-| Steering Council work plans and active status | Executive Director or active Steering Council | Review six-month plans and engagement; contact inactive members before changing their status to Emeritus. |
+| Steering Council work plans and active status | Executive Director or active Steering Council | Review six-month plans, monthly meeting participation and updates; contact inactive members before changing their status to Emeritus. |
+| Monthly meetings and annual report | Executive Director or delegated coordinator | Arrange Steering Council and Alliance meetings, collect concise progress records, and consolidate them into the year-end report. |
 | Major policy, governance, strategic direction or material organizational risk | Executive Director | Consult the Steering Council and affected groups where feasible; obtain any approvals reserved by governing or fiscal agreements. |
 | Project-level technical decisions and releases | Each independent project's maintainers | Follow that project's own governance; OSL intervenes only in matters involving OSL's resources, policies, or agreements. |
 
@@ -167,13 +170,29 @@ These organizational measures concern participation in OSL groups, programs, and
 
 People involved in a decision should disclose relevant conflicts of interest and, where appropriate, step back from deciding matters that directly benefit themselves or their organizations. If an issue concerns a decision-maker, it should be reviewed by other appropriate people without the conflict.
 
+## Monthly meetings and annual reporting
+
+OSL holds **monthly meetings for the Steering Council and the Alliance**, with participation required to maintain active status in the relevant group. These may be organized separately so each group can focus on its responsibilities. The Executive Director participates in Steering Council meetings as a full member. Alliance projects participate through a designated representative or an authorized alternate.
+
+The meetings have two practical purposes: **coordinate current work** and **collect progress for OSL's annual report**. Each group should record concise information, ideally in shared notes or existing GitHub issues:
+
+- attendance, designated alternates, or communicated absences;
+- activities completed since the last update, with useful links or evidence;
+- progress against Steering Council work plans or Alliance commitments;
+- mentoring, reviews, improvements to tools and infrastructure, events, partnerships, fundraising, and other contributions;
+- obstacles, requests for help, decisions, and next steps.
+
+Meeting organizers should publish a short summary of non-sensitive updates and agreed actions. The Executive Director or a delegated coordinator maintains a consolidated record throughout the year, with contributions attributed appropriately to people and projects. **At the end of each year, these monthly records are used to prepare OSL's annual report**, describing activities, outcomes, community contributions, and organizational progress. Sensitive information and personal details should not be disclosed without a legitimate purpose and appropriate permission.
+
+A notified absence with a timely written update or an authorized Alliance alternate can maintain continuity. Repeated uncommunicated absences or missing updates may trigger the relevant inactivity or participation review, rather than automatic removal after a single missed meeting.
+
 ## Communication, records, and accountability
 
 OSL aims to keep its governance understandable **without creating a large administrative structure**:
 
 - **Public by default:** Use repository issues, pull requests, discussions, and public documentation for routine proposals and decisions when practical.
 - **Clear owners:** Record who is responsible for an agreed task or initiative, what outcome is expected, and where updates will appear.
-- **Proportionate reporting:** Program leads and Alliance representatives share concise progress updates when there is meaningful work or a decision to review, rather than producing reports for their own sake.
+- **Monthly progress reporting:** Steering Council members and Alliance representatives provide brief updates for their required monthly meetings, using a consistent record that feeds into the annual report. Additional reports should be requested only when useful.
 - **Private when necessary:** Protect personal information, confidential agreements, security reports, and sensitive conduct matters.
 - **Continuous improvement:** Adjust working practices in response to feedback, while communicating significant changes before they take effect and allowing reasonable transitions.
 
