@@ -132,9 +132,12 @@
 .mega .link-only .accordion-button::after{ display: none; }
 
 /* ===== Offcanvas (mobile) ===== */
-.offcanvas.text-bg-dark{
-  background: #0e121a; /* stable dark under blur */
+.offcanvas{
+  color: var(--fg);
+  background: var(--surface-solid);
+  border-left: 1px solid var(--nav-border);
 }
+.offcanvas .offcanvas-title{ color: var(--heading); }
 .offcanvas .accordion{ --bs-accordion-bg: transparent; }
 .offcanvas .accordion-item{ background: transparent; border: 0; }
 .offcanvas .accordion-button{
@@ -145,18 +148,33 @@
   min-height: 42px;
 }
 .offcanvas .accordion-button:not(.collapsed){
-  background: rgba(255,255,255,.06);
-  color: var(--fg);
+  background: var(--dd-hover-bg);
+  color: var(--brand-strong);
 }
 .offcanvas .accordion-body{ padding: .25rem 0 .5rem 0; }
-.offcanvas .accordion-body .nav-link{
-  color: var(--fg);
+.offcanvas .nav-link{
+  color: var(--nav-link);
   padding: var(--mobile-link-py) var(--mobile-link-px);
   min-height: 42px;
 }
-.offcanvas .accordion-body .nav-link.active,
-.offcanvas .accordion-body .nav-link:hover{
-  color: var(--brand);
+.offcanvas .nav-link.active,
+.offcanvas .nav-link:hover,
+.offcanvas .nav-link:focus{
+  color: var(--brand-strong);
+}
+.offcanvas .searchbar .input-group-text,
+.offcanvas .searchbar .form-control{
+  color: var(--nav-link);
+}
+.offcanvas .searchbar .form-control::placeholder{
+  color: var(--muted);
+  opacity: 1;
+}
+html[data-mode="lit"] .offcanvas .accordion-button::after{
+  filter: none;
+}
+html[data-mode="dim"] .offcanvas .accordion-button::after{
+  filter: invert(1) opacity(.8);
 }
 
 /* Back to top */
@@ -266,4 +284,36 @@
 /* Let the menu take the middle space so search pushes to the edge */
 @media (min-width: 992px){
   .navbar .navbar-collapse { flex-grow: 1; }
+}
+
+/* Keep the mobile menu trigger visible in both color modes. Bootstrap's
+   navbar-dark icon is always white, so draw the three bars with the existing
+   theme-aware navigation color instead. */
+.navbar-toggler{
+  color: var(--nav-link);
+  border-color: color-mix(in srgb, var(--nav-link) 30%, transparent);
+}
+
+.navbar-toggler-icon{
+  position: relative;
+  width: 1.5rem;
+  height: 1rem;
+  background-image: none;
+  border-top: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+}
+
+.navbar-toggler-icon::before{
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 0;
+  left: 0;
+  border-top: 2px solid currentColor;
+  transform: translateY(-50%);
+}
+
+.navbar-toggler:focus{
+  box-shadow: 0 0 0 .2rem
+    color-mix(in srgb, var(--nav-link) 20%, transparent);
 }
