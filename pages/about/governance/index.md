@@ -10,7 +10,7 @@ template: single-sidebar.html
 
 This page explains how Open Science Labs (OSL) organizes its leadership, makes decisions, coordinates its programs, and works with independent open-source projects. It describes **organizational governance**, not the internal governance of each project.
 
-OSL uses a lightweight, community-informed structure led by its **Executive Director**, the organization's primary leadership and continuity role. The **Steering Council** supports the Executive Director with advice, collective discussion, and volunteer contributions; the **OSL Alliance Maintainers Council** brings participating project maintainers into shared OSL work. The Executive Director remains responsible for keeping OSL operating even when the Steering Council has no available volunteers. Responsibilities can be delegated without making the organization's continuity dependent on volunteer participation.
+OSL uses a lightweight, community-informed structure led by its **Executive Director**, the organization's primary leadership and continuity role. The **Steering Council** supports the Executive Director with advice, collective discussion, and volunteer contributions; the **OSL Alliance Maintainers Council** brings participating project maintainers into shared OSL work. The Executive Director remains responsible for keeping OSL operating even when the Steering Council has no available volunteers. The Executive Director is also a member of the Steering Council and participates in its meetings and discussions on the same basis as other council members. Responsibilities can be delegated without making the organization's continuity dependent on volunteer participation.
 
 ## Governance at a glance
 
@@ -18,10 +18,11 @@ OSL uses a lightweight, community-informed structure led by its **Executive Dire
 Open Science Labs
 │
 └── Executive Director — primary leadership, operations and continuity
-     ├── Steering Council — advice, shared priorities and volunteer support
-     ├── OSL programs, coordinators and volunteer teams
-     └── Alliance Maintainers Council — member-project representatives,
-          shared work and recommendations
+     ├── Steering Council — advice and active volunteer support
+     │    (Executive Director participates as a council member)
+     ├── OSL programs and operational work
+     └── OSL Alliance / Maintainers Council — project representatives,
+          coordinators, volunteers and shared initiatives
 
 OSL Alliance member projects — independently governed
 by their own maintainers and communities
@@ -37,14 +38,17 @@ The **Executive Director is OSL's primary leadership role**, responsible for the
 
 The Executive Director:
 
+- preserves and develops OSL's organizational structure and continuity, prioritizing a welcoming, collaborative group of people genuinely motivated to advance OSL's mission and uphold its values;
 - sets organizational priorities and coordinates the work needed to advance OSL's mission;
 - leads programs, maintainers, volunteer teams, and operational decisions;
-- appoints or delegates work to coordinators and contributors when appropriate;
-- represents OSL and coordinates external relationships, partnerships, fundraising, and resource planning within applicable authority;
+- invites coordinators and volunteers, reviews nominations from the Alliance and Steering Council, and delegates work with clear scope and ownership;
+- participates in Steering Council meetings and discussions as a council member, while retaining the distinct responsibilities of Executive Director;
+- represents OSL and coordinates external relationships, partnerships, fundraising, resource planning, and responsible use of available funds within applicable authority;
+- decides how OSL's available budget is allocated to activities, infrastructure, and services where authorized, including engaging staff or external contractors when needed;
 - invites input from the Steering Council, Alliance Maintainers Council, and wider community, especially for significant or contested decisions;
 - maintains continuity, tracks commitments and risks, and ensures decisions and important changes are communicated.
 
-The Steering Council is an important source of support and advice, but the Executive Director can act independently on organizational matters within their authority when consultation is impractical or volunteers are unavailable. Legal commitments, control of funds, and any formally reserved decisions remain subject to applicable agreements and law.
+The Steering Council is an important source of support and advice, but the Executive Director can act independently on organizational matters within their authority when consultation is impractical or volunteers are unavailable. The Executive Director should favor respectful relationships and shared purpose when building the team, rather than creating positions for their own sake. Legal commitments, employment decisions, payments, control of funds, and any formally reserved decisions remain subject to applicable agreements, fiscal controls, and law.
 
 #### Continuity and succession
 
@@ -56,7 +60,7 @@ The outgoing Executive Director, when available, should help transfer access, do
 
 ### Steering Council
 
-The Steering Council is a collaborative advisory and support group for the Executive Director. It provides continuity of knowledge, community perspectives, and additional people who can help OSL achieve its goals. The Council is **not above the Executive Director in the organizational structure** and is not required to be staffed for OSL to continue operating.
+The Steering Council is a collaborative advisory and support group for the Executive Director. It provides continuity of knowledge, community perspectives, and additional people who can help OSL achieve its goals. **The Executive Director is a Steering Council member and should take part in its meetings and discussions like any other member**, while retaining the distinct authority and continuity responsibilities of the Executive Director role. The Council is **not above the Executive Director in the organizational structure** and is not required to be staffed for OSL to continue operating.
 
 Steering Council members may:
 
@@ -65,9 +69,18 @@ Steering Council members may:
 - coordinate or lead delegated programs, working groups, or operational tasks;
 - help resolve difficult cross-community questions and support fair conflict handling;
 - assist with fundraising, contributor development, infrastructure, events, and other OSL priorities;
+- propose services, activities, or positions that would benefit from OSL funding or contracted help, for the Executive Director to assess and authorize within applicable limits;
 - offer input on Executive Director succession where useful.
 
-The Council seeks consensus when practical and may use a vote when an issue benefits from an explicit expression of member preferences. A Steering Council vote is advisory unless a specific decision has been formally delegated to it or another governing document requires that vote. Members contribute according to availability; inactivity or vacancies do not suspend the Executive Director's responsibilities.
+The Council seeks consensus when practical and may use a vote when an issue benefits from an explicit expression of member preferences. A Steering Council vote is advisory unless a specific decision has been formally delegated to it or another governing document requires that vote. Members contribute according to availability, but active participation is expected to retain a regular Steering Council position. Inactivity or vacancies do not suspend the Executive Director's responsibilities.
+
+#### Six-month work plans and active membership
+
+Every **six months**, each regular Steering Council member is expected to present a realistic plan describing what they intend to contribute during the next six months. Plans may focus on a single area, such as mentoring, project reviews, infrastructure, community engagement, programs, partnerships, or fundraising. A short written plan with expected activities and outcomes is sufficient; elaborate reporting is not required. The Executive Director also participates in planning and discussion as a Steering Council member, while their ongoing operational duties remain part of their distinct role.
+
+The Executive Director or Council may review progress through existing issues, discussions, or brief updates. If a member is **inactive for two consecutive months**, or substantially fails to follow their agreed plan without communicating or revising it, OSL may move them from the active Steering Council to the **Steering Council Emeritus** group. Before doing so, OSL should contact the member, consider personal circumstances and temporary availability, and offer a reasonable opportunity to clarify, resume, or adjust the plan. This is a change of active responsibility, not a judgment on the value of their past contributions.
+
+Emeritus members are recognized for previous service and do not carry active Council responsibilities or decision-making rights solely by virtue of emeritus status. **They may return to the active Steering Council at any time** after presenting a new work plan approved by the Executive Director or the active Steering Council. Reappointment and any changes in roles should be communicated and reflected on the team page. These active-membership provisions apply to Steering Council service, not as a fixed term or automatic removal rule for the Executive Director position.
 
 Council membership reflects sustained contributions and willingness to help. See the [OSL team](/about/team/) for current members. Council participation does not by itself establish a seat on any separately constituted legal board.
 
@@ -85,7 +98,10 @@ The Maintainers Council helps to:
 - improve shared infrastructure, websites, workflows, scripts, and automation;
 - coordinate documentation, learning activities, events, and outreach;
 - help OSL identify funding, sponsorship, partnerships, or other sustainability opportunities;
-- suggest policy or program improvements to the Executive Director and Steering Council.
+- suggest policy or program improvements to the Executive Director and Steering Council;
+- **nominate prospective coordinators or volunteers** for review by the Steering Council, including people who can help organize Alliance-wide tasks.
+
+Coordinators and volunteers invited or appointed to support Alliance work participate as part of the **OSL Alliance group**, alongside project representatives. Nominations from the Alliance are discussed by the Steering Council; after review, the Executive Director (or the Steering Council when no Executive Director is serving) may invite people to take on agreed responsibilities. These roles support OSL and do not alter a member project's independent governance.
 
 Contributions are **flexible and proportionate to project capacity**: maintainers are not expected to take part in every activity, nor is a financial contribution a condition of membership. The Council should work primarily through public, asynchronous discussion and tracked tasks, with meetings only when useful. OSL and representatives will develop lightweight ways to identify responsible contacts, acknowledge completed work, and notice participation difficulties. Any material change to expectations should be communicated with reasonable time to adapt.
 
@@ -101,6 +117,14 @@ Each Alliance project remains responsible for its own:
 
 OSL does not acquire ownership or routine maintenance responsibility merely because a project joins the Alliance. Shared OSL policies apply to access to OSL programs, resources, and official representation, while project-specific technical decisions stay with the project's maintainers. Any different hosting, financial, or governance arrangement requires a separate explicit agreement.
 
+## Coordinators, volunteers, and funded work
+
+OSL may appoint **coordinators** for programs or activities and invite **volunteers** to contribute without requiring a permanent committee or organizational layer. The Executive Director normally makes these invitations, consulting the Steering Council where useful. **If the Executive Director position is vacant**, the active Steering Council may invite coordinators or volunteers to maintain essential activities while a successor or interim director is arranged. Alliance members may suggest candidates to the Steering Council for review; coordinators and volunteers who work on Alliance initiatives are part of the Alliance group.
+
+Each assignment should have a clear purpose, responsible contact, expected contribution, and access limits. A coordinator can organize work but does not automatically gain authority over OSL budgets, legal obligations, or independent member projects.
+
+When OSL raises funds, it may decide to **pay people for ongoing organizational activities or engage external contractors** for services it cannot reasonably cover through volunteers. The Executive Director leads budget priorities and determines how funds should be used responsibly within approved budgets, fiscal-hosting rules, contractual obligations, and applicable law. Steering Council members may propose activities, staffing needs, or services for consideration. Any expenditure or contract requiring additional approval must receive that approval before a commitment is made. Where practical, OSL should record the purpose, decision-maker, expected cost, and outcome of funded work, while protecting confidential information.
+
 ## How decisions and work move through OSL
 
 The default is to **discuss openly, identify an owner, make the smallest appropriate decision, and record the outcome**. We favor consensus and practical collaboration over formal procedures for every task. An absence of objections is not authorization for financial, legal, or other reserved decisions.
@@ -111,6 +135,9 @@ The default is to **discuss openly, identify an owner, make the smallest appropr
 | Cross-project collaboration or Alliance-wide recommendations | Alliance Maintainers Council representative(s) | Discuss with affected projects; bring organizational requests to the Executive Director. |
 | Alliance membership and project-list changes | Designated reviewers or program coordinators | Apply the published [Alliance criteria](/projects/alliance/); escalate disputed or exceptional cases. |
 | Organization-wide operational priorities and delivery | Executive Director | Seek Steering Council and community input when useful; operational continuity does not depend on volunteer availability. |
+| Alliance coordinator or volunteer nominations | Steering Council reviews Alliance proposals | Executive Director normally invites and assigns work; active Steering Council can invite people during an Executive Director vacancy. |
+| Funding allocations, staffing or outside services | Executive Director | Consider Steering Council proposals and obtain required fiscal, contractual, or legal approvals before commitment. |
+| Steering Council work plans and active status | Executive Director or active Steering Council | Review six-month plans and engagement; contact inactive members before changing their status to Emeritus. |
 | Major policy, governance, strategic direction or material organizational risk | Executive Director | Consult the Steering Council and affected groups where feasible; obtain any approvals reserved by governing or fiscal agreements. |
 | Project-level technical decisions and releases | Each independent project's maintainers | Follow that project's own governance; OSL intervenes only in matters involving OSL's resources, policies, or agreements. |
 
@@ -122,6 +149,14 @@ The default is to **discuss openly, identify an owner, make the smallest appropr
 4. **Decide and assign ownership.** Seek consensus where practical. The person or group with delegated authority records the decision, its rationale, the responsible owner, and any next steps. Escalate unresolved or out-of-scope matters.
 5. **Implement and report back.** Track the work using existing issues, pull requests, discussions, or program notes. Share significant updates and close the loop with affected people.
 6. **Review when needed.** Revisit workflows and decisions when new evidence, community feedback, or capacity constraints justify a change. Give reasonable notice and adaptation time for substantial policy changes.
+
+### Resolving difficult relationships
+
+When working relationships become difficult within the Steering Council or between Alliance participants, the **Executive Director should first facilitate a constructive conversation**, listen to the people involved, and work toward restoring respectful collaboration. This may involve separate conversations, a mediated discussion, clarified responsibilities, or mutually agreed boundaries.
+
+If those efforts do not resolve the situation, or if conduct creates serious disruption or risk, the Executive Director may **pause a person's participation for a defined period** or, in exceptional cases, **end their OSL organizational participation permanently**, within OSL's applicable policies and authority. Whenever safe and practical, the people affected should be told what concerns are being addressed, have an opportunity to respond, and receive a documented decision with a proportionate rationale and any conditions for return. Immediate temporary restrictions may be necessary for safety or to protect people and infrastructure. A permanent exclusion should be reserved for serious or persistent circumstances and should allow review by appropriate non-conflicted Steering Council members or another competent authority where feasible.
+
+These organizational measures concern participation in OSL groups, programs, and resources; they do not grant OSL control over an independent Alliance project's own maintainers or governance. Matters involving the Executive Director should be handled by suitable non-conflicted people or an appropriate governing or legal authority.
 
 ### Escalation and disagreement
 
@@ -142,7 +177,7 @@ OSL aims to keep its governance understandable **without creating a large admini
 - **Private when necessary:** Protect personal information, confidential agreements, security reports, and sensitive conduct matters.
 - **Continuous improvement:** Adjust working practices in response to feedback, while communicating significant changes before they take effect and allowing reasonable transitions.
 
-The Executive Director, with support from the Steering Council where available, may invite working groups or temporary coordinators for specific needs (for example, infrastructure, mentoring, event coordination, or fundraising). These groups operate within an agreed scope and report back to their designated lead; they do not become permanent governance layers by default.
+The Executive Director, with support from the Steering Council where available, may invite working groups or temporary coordinators for specific needs (for example, infrastructure, mentoring, event coordination, or fundraising). During a vacancy in the Executive Director role, the Steering Council may make necessary interim invitations. Alliance-proposed volunteers and coordinators should first be reviewed by the Steering Council. These groups operate within an agreed scope and report back to their designated lead; they do not become permanent governance layers by default.
 
 ## Where to participate
 
