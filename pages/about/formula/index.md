@@ -106,6 +106,55 @@ celebrated and supported, we empower our members to make meaningful impacts,
 drive innovation, and steer OSL and its projects toward shared goals and
 successes.
 
+## Small Habits, Lasting Impact
+
+Inspired by the philosophy presented in *Atomic Habits* by James Clear, we
+believe that meaningful and lasting transformations are often the result of
+small, consistent actions rather than extraordinary achievements.
+
+At OSL, we encourage everyone to focus not only on what they want to achieve,
+but also on who they want to become.
+
+Imagine improving just 1% at a time in different aspects of your life:
+technical abilities, communication, leadership, relationships, emotional
+intelligence, and the capacity to help others. Individually, these
+improvements may seem insignificant. Over months and years, however, they
+can transform the way you live, work, and contribute to society.
+
+We encourage everyone in our community to cultivate habits such as:
+
+- **Continuous learning:** Be curious, explore new ideas, and learn from
+  mistakes.
+- **Meaningful collaboration:** Share knowledge, listen to others, and help
+  people grow.
+- **Relationship building:** Invest in genuine friendships and professional
+  relationships.
+- **Responsibility:** Honor your commitments and take ownership of your actions.
+- **Proactiveness:** Look for opportunities to contribute rather than always
+  waiting for instructions.
+- **Gratitude:** Recognize the efforts of others and celebrate their achievements.
+- **Self-reflection:** Regularly reflect on your progress, decisions, and areas
+  for improvement.
+- **Sustainability:** Respect your own limitations, make time for rest, and
+  develop habits you can maintain throughout your life.
+
+This philosophy applies to our organization as well. A small improvement to
+our documentation, a better mentoring practice, a new collaboration, or a
+thoughtful conversation can contribute to building a stronger community over
+time.
+
+We do not expect perfection or constant productivity. We believe in
+sustainable progress, patience, and consistency. The 1% idea is an
+inspirational mindset, not a measurable daily target or an expectation to
+contribute every day.
+
+**Our achievements are milestones, but our habits shape the people we become.**
+
+Ultimately, our ambition is not simply to help people become better developers,
+researchers, or professionals. We want to create an environment where people
+can become better collaborators, thoughtful leaders, and individuals capable
+of creating a positive impact in the world.
+
 This Success Formula represents the core principles and practices that guide
 Open Science Labs. By adhering to these tenets, we aim to foster a vibrant
 community that advances the frontiers of open science and technology, making
