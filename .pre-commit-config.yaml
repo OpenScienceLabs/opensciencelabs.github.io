@@ -1,5 +1,7 @@
 default_stages:
   - pre-commit
+default_language_version:
+  node: "22.14.0"
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v4.6.0
