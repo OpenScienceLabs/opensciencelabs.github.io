@@ -119,7 +119,38 @@ The Maintainers Council helps to:
 
 Coordinators and volunteers invited or appointed to support Alliance work participate as part of the **OSL Alliance group**, alongside project representatives. Nominations from the Alliance are discussed by the Steering Council; after review, the Executive Director (or the Steering Council when no Executive Director is serving) may invite people to take on agreed responsibilities. These roles support OSL and do not alter a member project's independent governance.
 
-**Active Alliance membership** means maintaining a reachable project representative, participating in monthly meetings or providing a timely update through an authorized alternate, and making meaningful contributions to OSL according to project capacity. It does not require a fixed number of commits, volunteer hours, or fundraising results. Contributions are **flexible and proportionate to project capacity**: maintainers are not expected to take part in every activity, nor is a financial contribution a condition of membership. **Alliance membership includes required participation in a monthly Alliance meeting**, normally through the project's designated representative. Representatives share progress, planned activities, needs, and contributions to OSL. If a representative cannot attend, the project may send another authorized team member or provide an update and notice of absence. Regular failure to attend, submit updates, or contribute meaningfully may lead to a membership participation review after OSL contacts the project, discusses obstacles, and gives it an opportunity to reconnect or agree on a realistic plan. If participation does not resume, active Alliance status or access to certain participation opportunities may be paused with written notice. A project can request reactivation when communication and a workable contribution commitment are restored. Any restriction should be proportional and should not imply OSL ownership of the project. Between meetings, coordination can remain asynchronous through public discussions and tracked tasks. OSL and representatives will develop lightweight ways to identify responsible contacts, acknowledge completed work, and notice participation difficulties. Any material change to expectations should be communicated with reasonable time to adapt.
+#### Expectations for Alliance members
+
+The Alliance is a **reciprocal relationship**: OSL provides access to its network, community, shared knowledge, and eligible programs, while member projects actively help strengthen the wider OSL organization. Membership should not be treated as a passive directory listing or a guarantee of contributors, funding, or program slots.
+
+Each member project is expected to:
+
+- **Remain aligned with OSL's mission and values** and maintain a respectful, welcoming, openly developed project.
+- **Maintain an active contact:** Designate a reachable maintainer representative, keep project information current, and notify OSL of significant changes.
+- **Participate monthly:** Join the Alliance meeting through a designated representative or authorized alternate, or communicate an absence and share a timely written update.
+- **Contribute to OSL activities:** Help with meaningful work that fits the project's skills and capacity, such as mentoring, reviewing Alliance requests, answering questions, infrastructure and automation, events, outreach, or identifying partnerships and funding.
+- **Collaborate with other members:** Share useful experience and help other projects where practical, rather than working only on their own project.
+- **Report progress:** Briefly communicate relevant contributions, outcomes, obstacles, and next steps so that OSL can coordinate support and prepare its annual report.
+
+There are **no fixed monthly hour, commit, fundraising, or task quotas**. A project is not expected to participate in every activity. Contributions should be judged by their usefulness and demonstrated commitment, while respecting differences in project size and volunteer availability. Council discussions and coordination normally take place on Discord, using public or restricted channels as appropriate.
+
+#### Reviewing Alliance participation
+
+If a project repeatedly misses meetings without notice, provides no updates, becomes unreachable, or does not contribute to shared activities over time, OSL should contact its representative to understand any obstacles and agree on a realistic way to re-engage.
+
+If participation does not resume, the Executive Director, with input from Alliance representatives or the Steering Council as useful, may pause active membership or access to selected opportunities with written notice. A project may request reactivation once communication and a workable participation commitment are restored. A single missed meeting does not automatically result in removal. Any changes to Alliance-wide expectations should be communicated in advance with a reasonable transition period.
+
+#### Recognition and invitations to the Steering Council
+
+OSL values the contributions of people who help the Alliance and wider organization grow. **The Steering Council, together with the Executive Director, may recognize outstanding or sustained contributions by Alliance maintainers, coordinators, or volunteers and invite them to join the Steering Council.** Alliance members may also suggest people whose contributions merit consideration.
+
+Candidates should show meaningful commitment to OSL's mission and values, a constructive and respectful approach to collaboration, reliability, and a willingness to take responsibility for organization-wide work. Contributions to OSL may include technical work, mentoring, community building, fundraising, coordination, documentation, or other valuable activities; software contributions alone are not required.
+
+An individual may be **invited directly into the Steering Council** when their experience and readiness are already clear. Alternatively, they may first take on coordination or other delegated responsibilities and be invited later. There is no mandatory seniority requirement, intermediate title, waiting period, or automatic promotion based solely on time or contribution counts.
+
+The Executive Director and active Steering Council should discuss the invitation, confirm that the person understands the responsibilities, and record the outcome. An invitation becomes effective when the candidate accepts, agrees to the **six-month work-plan and monthly participation requirements**, and is included in the current Steering Council membership records. Someone who is not yet ready or available may be invited to reconsider the role in the future.
+
+**Recognition does not obligate a person to accept leadership responsibilities**, and membership of the Steering Council remains a personal commitment rather than a seat allocated to an Alliance project. Being invited does not change the project's independence or grant any separate legal board powers.
 
 Council representation creates a channel for participation and advice. It **does not automatically confer** voting rights on OSL's Steering Council or legal governing board, control over OSL funds, or authority to bind OSL to commitments.
 
