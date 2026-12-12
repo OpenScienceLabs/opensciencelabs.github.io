@@ -2,7 +2,7 @@
 title: "Sponsorship"
 description: >
   Support Open Science Labs and help sustain open science, open-source research
-  software, mentorship, internships, community programs, and contributor
+  software, mentorship, community programs, and contributor
   pathways.
 date: "2026-06-17"
 authors: ["OSL Team"]
@@ -23,8 +23,8 @@ around open science and open-source software.
 
 Sponsorship helps us sustain this work.
 
-By becoming a sponsor, your organization supports mentorship, internships,
-open-source project development, community events, documentation,
+By becoming a sponsor, your organization supports mentorship, open-source project
+development, community events, documentation,
 infrastructure, learning resources, and pathways for new contributors to gain
 practical experience in real projects.
 
@@ -74,7 +74,7 @@ Highlights:
 Sponsor contributions may support one or more of the following areas:
 
 - mentorship and contributor onboarding;
-- internships, fellowships, and contributor support;
+- fellowships and contributor support;
 - open-source project maintenance;
 - documentation, tutorials, and learning materials;
 - workshops, talks, and demo days;

@@ -26,7 +26,7 @@ guidance of experienced mentors.
 ### Participating Projects and Sub-Organizations
 
 You can check it in the [Open Science Labs Official
-page](https://opensciencelabs.org/opportunities/gsoc/project-ideas/),
+page](https://opensciencelabs.org/programs/external/gsoc/project-ideas/),
 where each organization has its own set of project ideas and mentors.
 Feel free to reach out to the mentors directly for inquiries or join our
 [Discord server](https://opensciencelabs.org/discord) for discussions.
@@ -39,7 +39,7 @@ If you are a student or newcomer eager to contribute to open source
 projects, here is how you can get involved:
 
 1.  Explore Project Ideas: Check out the list
-    [here](https://opensciencelabs.org/opportunities/gsoc/project-ideas/).
+    [here](https://opensciencelabs.org/programs/external/gsoc/project-ideas/).
 2.  Introduce Yourself: Reach out to the organization or project mentors
     you are interested in working with.
 3.  Review Guidelines: Read our Contributor Guide and the official GSoC

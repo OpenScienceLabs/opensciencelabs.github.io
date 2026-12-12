@@ -78,7 +78,7 @@ The Council supports the Executive Director through practical contributions, adv
 
 Members choose activities according to their skills, interests, available time, and OSL's needs. Examples include:
 
-- **Programs and mentoring:** Coordinate or support Google Summer of Code, internships, study groups, workshops, and contributor mentoring.
+- **Programs and mentoring:** Coordinate or support Google Summer of Code, study groups, workshops, and contributor mentoring.
 - **Project and community support:** Review Alliance applications, offer feedback on member projects, answer questions, welcome contributors, and help resolve practical problems.
 - **Infrastructure and automation:** Improve OSL's website, documentation, community tools, bots, scripts, cloud services, and internal workflows.
 - **Outreach and partnerships:** Represent OSL at events, give talks, publish educational material, build relationships with communities, universities, and organizations.

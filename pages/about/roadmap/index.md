@@ -8,6 +8,9 @@ template: single-sidebar.html
 
 # Open Science Labs Roadmap - 2025
 
+> This is a historical roadmap for 2025. The OSL internship program is no
+> longer active.
+
 ## Introduction
 
 As Open Science Labs continues to evolve, our focus shifts towards more

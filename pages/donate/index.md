@@ -32,7 +32,7 @@ for all, regardless of background or experience.
 
 ### Advancing Open Source Projects
 
-Donations fuel our Incubator and Internship programs, providing vital resources
+Donations support our open-source projects, providing vital resources
 to open source projects that are the backbone of scientific research and
 innovation. With your help, we can offer more projects the support they need to
 grow, thrive, and contribute to the open science ecosystem.

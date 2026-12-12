@@ -50,7 +50,7 @@ social and technological impact.
 
 - **Project Incubation:** we support mission-driven open projects with a path
   from idea → contributors → releases → adoption.
-- **Internships & structured onboarding:** we help newcomers build credible,
+- **Structured onboarding:** we help newcomers build credible,
   portfolio-ready experience through real work on real projects.
 - **Mentorship network:** multi-level mentoring that supports both contributors
   and maintainers over time.

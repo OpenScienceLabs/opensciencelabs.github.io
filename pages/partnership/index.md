@@ -33,7 +33,7 @@ Partnership with OSL offers numerous benefits:
 Partners can contribute in various ways:
 
 - **Project Collaboration**: Bring your projects under the OSL umbrella to
-  benefit from our incubator and internship programs.
+  benefit from the OSL Alliance.
 - **Mentorship**: Provide expertise and guidance to budding scientists and
   developers in our community.
 - **Financial Support**: Contribute through funding to help sustain and grow
