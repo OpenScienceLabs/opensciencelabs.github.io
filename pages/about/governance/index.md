@@ -155,7 +155,7 @@ People involved in financial decisions must disclose relevant personal or financ
 
 ## How decisions and work move through OSL
 
-The default is to **discuss openly, identify an owner, make the smallest appropriate decision, and record the outcome**. We favor consensus and practical collaboration over formal procedures for every task. An absence of objections is not authorization for financial, legal, or other reserved decisions.
+The default is to **discuss in an appropriate channel, identify an owner, make the smallest appropriate decision, and record the outcome where it can be accessed by those who need it**. Most OSL coordination takes place on Discord, including both public community channels and restricted channels for internal or sensitive matters. Transparency is important, but it does not require every conversation, preliminary idea, or internal deliberation to be published. We favor consensus and practical collaboration over formal procedures for every task. An absence of objections is not authorization for financial, legal, or other reserved decisions.
 
 | Matter | Typical lead | Consultation or approval |
 | --- | --- | --- |
@@ -172,10 +172,10 @@ The default is to **discuss openly, identify an owner, make the smallest appropr
 
 ### Standard workflow
 
-1. **Raise the matter.** Open an issue, discussion, or proposal in the relevant OSL repository or community channel. Describe the problem, intended outcome, affected people, and any resources needed.
+1. **Raise the matter.** Start in an appropriate OSL Discord channel, repository issue, or discussion, depending on who needs to participate and whether the topic is public or sensitive. Describe the problem, intended outcome, affected people, and any resources needed.
 2. **Find the responsible group.** A project-specific matter goes to project maintainers; routine organizational work goes to the responsible program or Executive Director; shared Alliance work goes to Council representatives; major organization-wide decisions go to the Executive Director, who may consult the Steering Council and any legally authorized decision-makers.
-3. **Consult affected people.** Ask for feedback from maintainers, contributors, coordinators, and partners who will be affected. Prefer asynchronous public discussion unless privacy or safety requires otherwise.
-4. **Decide and assign ownership.** Seek consensus where practical. The person or group with delegated authority records the decision, its rationale, the responsible owner, and any next steps. Escalate unresolved or out-of-scope matters.
+3. **Consult affected people.** Ask for feedback from maintainers, contributors, coordinators, and partners who will be affected. Use a public channel when broader input is useful, or an access-restricted Discord channel or other suitable private space for internal coordination, personal information, confidential partnerships, sensitive finances, or conduct concerns.
+4. **Decide and assign ownership.** Seek consensus where practical. Record important decisions, their rationale, owner, and next steps in an appropriate shared location, which may be an internal Discord summary, a restricted record, or a public issue or document. Publicize the outcome when it affects the broader community and can responsibly be shared, without exposing confidential deliberations. Escalate unresolved or out-of-scope matters.
 5. **Implement and report back.** Track the work using existing issues, pull requests, discussions, or program notes. Share significant updates and close the loop with affected people.
 6. **Review when needed.** Revisit workflows and decisions when new evidence, community feedback, or capacity constraints justify a change. Give reasonable notice and adaptation time for substantial policy changes.
 
@@ -200,7 +200,7 @@ People involved in a decision should disclose relevant conflicts of interest and
 
 OSL holds **monthly meetings for the Steering Council and the Alliance**, with participation required to maintain active status in the relevant group. These may be organized separately so each group can focus on its responsibilities. The Executive Director participates in Steering Council meetings as a full member. Alliance projects participate through a designated representative or an authorized alternate.
 
-The meetings have two practical purposes: **coordinate current work** and **collect progress for OSL's annual report**. Each group should record concise information, ideally in shared notes or existing GitHub issues:
+The meetings have two practical purposes: **coordinate current work** and **collect progress for OSL's annual report**. Each group should record concise information, normally through the relevant Discord channels, meeting summaries, or a linked issue or document accessible to the participants:
 
 - attendance, designated alternates, or communicated absences;
 - activities completed since the last update, with useful links or evidence;
@@ -208,19 +208,29 @@ The meetings have two practical purposes: **coordinate current work** and **coll
 - mentoring, reviews, improvements to tools and infrastructure, events, partnerships, fundraising, and other contributions;
 - obstacles, requests for help, decisions, and next steps.
 
-Meeting organizers should publish a short summary of non-sensitive updates and agreed actions. The Executive Director or a delegated coordinator maintains a consolidated record throughout the year, with contributions attributed appropriately to people and projects. **At the end of each year, these monthly records are used to prepare OSL's annual report**, describing activities, outcomes, community contributions, and organizational progress. Sensitive information and personal details should not be disclosed without a legitimate purpose and appropriate permission.
+Meeting organizers should share a short summary of updates and agreed actions **with the relevant participants**. A public summary is useful when outcomes affect the wider community, but is not required for every internal meeting or discussion. The Executive Director or a delegated coordinator maintains a consolidated record throughout the year, with contributions attributed appropriately to people and projects. **At the end of each year, these monthly records are used to prepare OSL's annual report**, describing activities, outcomes, community contributions, and organizational progress. The annual report should share meaningful achievements and appropriate financial information without exposing confidential discussions, private records, or personal details.
 
 A notified absence with a timely written update or an authorized Alliance alternate can maintain continuity. Repeated uncommunicated absences or missing updates may trigger the relevant inactivity or participation review, rather than automatic removal after a single missed meeting.
 
 ## Communication, records, and accountability
 
+### Choosing a communication channel
+
+The appropriate level of visibility depends on the subject, not a blanket rule that every discussion must be public.
+
+- **Public community channels:** General announcements, opportunities, open proposals, project collaboration, and decisions that directly affect contributors or community participation.
+- **Restricted OSL channels:** Steering Council coordination, internal planning, unfinished proposals, confidential operational information, and conversations that are useful only to the people responsible.
+- **Confidential or limited-access handling:** Personal concerns, Code of Conduct reports, security issues, compensation details, sensitive contracts, and other matters requiring discretion.
+
+Participants should know where to find decisions and instructions that affect their work. When a private discussion leads to a community-facing policy or operational change, OSL should communicate the relevant **decision, impact, and next steps**, without necessarily publishing the underlying discussion. Meeting and decision records may remain in restricted channels when appropriate; access should be limited to those who need it.
+
 OSL aims to keep its governance understandable **without creating a large administrative structure**:
 
-- **Public by default:** Use repository issues, pull requests, discussions, and public documentation for routine proposals and decisions when practical.
+- **Appropriate visibility:** Discord is OSL's primary space for day-to-day discussions. Use public channels for community-wide topics and restricted channels for internal coordination or sensitive subjects; GitHub issues, pull requests, and documents are useful for work that needs a durable record or broader collaboration.
 - **Clear owners:** Record who is responsible for an agreed task or initiative, what outcome is expected, and where updates will appear.
 - **Conflict-of-interest declarations:** Identify when a decision-maker or their close associates could benefit personally or financially; obtain independent review before committing funds or privileges.
 - **Monthly progress reporting:** Steering Council members and Alliance representatives provide brief updates for their required monthly meetings, using a consistent record that feeds into the annual report. Additional reports should be requested only when useful.
-- **Private when necessary:** Protect personal information, confidential agreements, security reports, and sensitive conduct matters.
+- **Respect privacy and discretion:** Protect personal information, internal deliberations, sensitive financial and partnership discussions, confidential agreements, security reports, and conduct matters. Do not repost content from restricted conversations without appropriate permission.
 - **Continuous improvement:** Adjust working practices in response to feedback, while communicating significant changes before they take effect and allowing reasonable transitions.
 
 The Executive Director, with support from the Steering Council where available, may invite working groups or temporary coordinators for specific needs (for example, infrastructure, mentoring, event coordination, or fundraising). During a vacancy in the Executive Director role, the Steering Council may make necessary interim invitations. Alliance-proposed volunteers and coordinators should first be reviewed by the Steering Council. These groups operate within an agreed scope and report back to their designated lead; they do not become permanent governance layers by default.
