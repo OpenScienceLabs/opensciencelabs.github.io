@@ -20,6 +20,8 @@ Open Science Labs
 └── Executive Director — primary leadership, operations and continuity
      ├── Steering Council — advice and active volunteer support
      │    (Executive Director participates as a council member)
+     ├── Advisory Board — optional advice from the founder and former
+     │    Executive Directors, when willing and available
      ├── OSL programs and operational work
      └── OSL Alliance / Maintainers Council — project representatives,
           coordinators, volunteers and shared initiatives
@@ -28,7 +30,7 @@ OSL Alliance member projects — independently governed
 by their own maintainers and communities
 ```
 
-The diagram shows **operational leadership and collaboration**, not ownership of Alliance projects. The Executive Director leads OSL and may seek advice from either council. Both councils strengthen OSL through contributions and recommendations but are not prerequisites for the Executive Director to continue routine operations. The precise legal authority of OSL's officers and any legally constituted governing body remains subject to applicable organizational documents and agreements; this public page does not independently create legal board seats or fiduciary powers.
+The diagram shows **operational leadership and collaboration**, not ownership of Alliance projects. The Executive Director leads OSL and may seek advice from the Steering Council, Alliance Maintainers Council, or Advisory Board. These groups contribute different perspectives but are not prerequisites for the Executive Director to continue routine operations. The precise legal authority of OSL's officers and any legally constituted governing body remains subject to applicable organizational documents and agreements; this public page does not independently create legal board seats or fiduciary powers.
 
 ## Roles and responsibilities
 
@@ -99,6 +101,16 @@ The Executive Director or Council may review progress through meeting notes, exi
 Emeritus members are recognized for previous service and do not carry active Council responsibilities or decision-making rights solely by virtue of emeritus status. **They may return to the active Steering Council at any time** after presenting a new work plan approved by the Executive Director or the active Steering Council. Reappointment and any changes in roles should be communicated and reflected on the team page. These active-membership provisions apply to Steering Council service, not as a fixed term or automatic removal rule for the Executive Director position.
 
 Council membership reflects sustained contributions and willingness to help. See the [OSL team](/about/team/) for current members. Council participation does not by itself establish a seat on any separately constituted legal board.
+
+### Advisory Board
+
+OSL may maintain an **Advisory Board** to preserve institutional knowledge and make experienced leadership perspectives available when needed. The **OSL founder and former Executive Directors may be invited to serve as advisors if they agree and have the availability to participate**. Invitation and participation are voluntary; neither founding OSL nor having previously served as Executive Director creates an automatic obligation to join.
+
+The current Executive Director may consult Advisory Board members on matters such as organizational history, strategy, difficult transitions, partnerships, community relationships, and long-term sustainability. Advisors may offer suggestions or share their experience, but they are **not expected to manage daily activities, attend monthly Steering Council meetings, submit six-month work plans, or take on operational tasks** solely by serving on the Advisory Board.
+
+The Advisory Board is **consultative, not a governing or supervisory body**. Its members do not automatically have decision-making authority, voting rights in the Steering Council, power over OSL funds, or authority to represent or bind OSL. Their advice is nonbinding, and the Executive Director remains responsible for decisions within their authority. Sensitive information may be shared only when appropriate, with respect for privacy and conflicts of interest.
+
+Advisory participation may be informal and need not involve regular meetings. An advisor may decline a request, pause their involvement, or leave the role at any time. If an advisor also holds an active OSL role, the responsibilities of that separate position continue to apply.
 
 ### OSL Alliance and its Maintainers Council
 
