@@ -1,4 +1,4 @@
-"""Preserve public URLs moved from Opportunities to Programs."""
+"""Preserve public URLs for moved and archived pages."""
 
 import json
 
@@ -28,6 +28,7 @@ REDIRECTS = {
     ),
     "opportunities/guides/coding-tips": "programs/guides/coding-tips",
     "opportunities/guides/contribution": "programs/guides/contribution",
+    "partnership/ambassadors": "partnership",
 }
 
 
