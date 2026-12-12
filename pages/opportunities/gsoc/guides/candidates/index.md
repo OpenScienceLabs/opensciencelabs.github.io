@@ -79,30 +79,17 @@ you take away from this experience, regardless of the selection result.
 
 ## Build Habits That Last a Lifetime
 
-In *Atomic Habits*, James Clear describes how small, consistent improvements
-can accumulate into remarkable long-term progress. We encourage you to
-approach this experience with that mindset: aim to become a little better
-each day, even if it is just 1% at a time.
+Inspired by James Clear's *Atomic Habits*, we encourage you to use this
+experience to become a little better each day. Develop your skills, nurture
+meaningful relationships, share knowledge, communicate with kindness, and
+contribute to projects whose missions matter to you.
 
-Use this opportunity to build habits that will serve you throughout your
-life:
-
-- Learn something new, practice a skill, and reflect on your progress.
-- Listen carefully, communicate with kindness, and follow through on
-  commitments.
-- Nurture genuine relationships and share your knowledge with others.
-- Contribute to causes and projects whose missions matter to you.
-- Take responsibility for your work, learn from mistakes, and make time
-  for rest.
-
-Choose small, realistic actions you can sustain beyond the application
-period. This is not about being online every day, keeping a perfect streak,
-or submitting more pull requests. Consistency matters more than intensity;
-the 1% idea is a mindset, not a measurable daily requirement.
+Do not focus exclusively on achieving a short-term goal. Focus on developing
+sustainable habits and becoming the person you want to be in the future.
 
 **The habits you develop today can take you much further than any GSoC
-certificate alone.** Think not only about what you want to achieve this
-year, but also about the person you want to become in the years ahead.
+certificate alone.** Learn more in our
+[Open Science Labs Formula](../../../../about/formula/index.md#small-habits-lasting-impact).
 
 ## Start in the Community's Preferred Channel
 
