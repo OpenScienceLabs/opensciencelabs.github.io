@@ -68,19 +68,25 @@ The Executive Director may establish and operate a compensation arrangement with
 
 ### Steering Council
 
-The Steering Council is a collaborative advisory and support group for the Executive Director. It provides continuity of knowledge, community perspectives, and additional people who can help OSL achieve its goals. **The Executive Director is a Steering Council member and should take part in its meetings and discussions like any other member**, while retaining the distinct authority and continuity responsibilities of the Executive Director role. The Council is **not above the Executive Director in the organizational structure** and is not required to be staffed for OSL to continue operating.
+The Steering Council is a group of **active contributors who are deeply aligned with OSL's mission and values and personally committed to moving the organization forward**. It is not an honorary title or a group that only provides occasional advice. Members are expected to take responsibility for meaningful work, collaborate constructively, and help turn organizational priorities into results.
 
-Steering Council members may:
+The Council supports the Executive Director through practical contributions, advice, shared knowledge, and community perspectives. **The Executive Director is also a Steering Council member and participates in its meetings and discussions like any other member**, while retaining the distinct leadership and continuity responsibilities of the Executive Director role. The Steering Council is **not above the Executive Director in OSL's organizational structure**, and OSL can continue operating when Council volunteers are unavailable.
 
-- advise on strategic direction, policies, partnerships, and sustainability;
-- discuss important proposals and raise concerns before major decisions;
-- coordinate or lead delegated programs, working groups, or operational tasks;
-- help resolve difficult cross-community questions and support fair conflict handling;
-- assist with fundraising, contributor development, infrastructure, events, and other OSL priorities;
-- propose services, activities, or positions that would benefit from OSL funding or contracted help, for the Executive Director to assess and authorize within applicable limits;
-- offer input on Executive Director succession where useful.
+### Examples of Steering Council contributions
 
-The Council seeks consensus when practical and may use a vote when an issue benefits from an explicit expression of member preferences. A Steering Council vote is advisory unless a specific decision has been formally delegated to it or another governing document requires that vote. Members contribute according to availability, but active participation is expected to retain a regular Steering Council position. Inactivity or vacancies do not suspend the Executive Director's responsibilities.
+Members choose activities according to their skills, interests, available time, and OSL's needs. Examples include:
+
+- **Programs and mentoring:** Coordinate or support Google Summer of Code, internships, study groups, workshops, and contributor mentoring.
+- **Project and community support:** Review Alliance applications, offer feedback on member projects, answer questions, welcome contributors, and help resolve practical problems.
+- **Infrastructure and automation:** Improve OSL's website, documentation, community tools, bots, scripts, cloud services, and internal workflows.
+- **Outreach and partnerships:** Represent OSL at events, give talks, publish educational material, build relationships with communities, universities, and organizations.
+- **Funding and sustainability:** Identify funding opportunities, introduce sponsors, help write grant proposals, plan budgets, and suggest services or roles worth funding.
+- **Organizational operations:** Coordinate volunteers, maintain shared records, prepare activity updates and the annual report, improve onboarding, and help deliver agreed priorities.
+- **Governance and community well-being:** Review important policies, contribute to organizational decisions, support respectful collaboration, and help address difficult community situations.
+
+Members are **not expected to perform all these tasks**. The purpose of the examples is to show that Council participation involves real work, not merely a title or attendance at meetings. Members may propose other contributions that meaningfully advance OSL's mission. The Steering Council may recommend funded activities or external services for the Executive Director to evaluate within applicable financial and legal limits.
+
+The Council seeks consensus when practical and may use a vote when an explicit expression of member preferences is useful. Votes are advisory unless a decision has been formally delegated to the Council or another applicable governing document requires its approval. Active participation is necessary to retain a regular Council role, and members' specific commitments are established through their six-month work plans.
 
 #### Six-month work plans and active membership
 
