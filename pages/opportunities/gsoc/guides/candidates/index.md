@@ -3,8 +3,23 @@
 These are Open Science Labs' (OSL) guidelines and recommendations for
 candidates interested in Google Summer of Code (GSoC) under the OSL umbrella.
 Each participating project or sub-organization may have additional
-requirements. Read its contribution and selection guidelines, and follow the
-official GSoC rules and applicable codes of conduct.
+requirements. Read its contribution and selection guidelines and follow the
+applicable codes of conduct.
+
+## Official GSoC Rules Take Precedence
+
+**Google's official GSoC rules and requirements take precedence over this
+guide and any project-specific guidance in the event of a conflict.** OSL
+and its sub-organizations may establish additional requirements consistent
+with the official program rules, but cannot override those rules.
+
+Read the [official GSoC program rules](https://summerofcode.withgoogle.com/rules),
+the [official GSoC FAQ](https://developers.google.com/open-source/gsoc/faq),
+and Google's [Contributor Guide](https://google.github.io/gsocguides/student/)
+before applying. Always consult the official guidance for the edition in
+which you intend to participate. If there is a disagreement or uncertainty
+about a program requirement, refer to Google's official guidance and seek
+clarification from the GSoC team when necessary.
 
 ## Join for the Right Reasons
 
@@ -20,9 +35,14 @@ spot can create unhealthy pressure on mentors and other candidates and
 damage the welcoming environment we work to maintain.
 
 OSL is a community built around open science, open source, and sharing
-knowledge. We welcome people who share our mission and values and want to
-contribute to the community rather than simply receive something from it.
-You may want to:
+knowledge. Before joining, read
+[About Open Science Labs](../../../../about/index.md) for our mission,
+purpose, and values, and the
+[Open Science Labs Formula](../../../../about/formula/index.md) for the
+principles that guide our work.
+
+We welcome people who share these values and want to contribute to the
+community rather than simply receive something from it. You may want to:
 
 - Help develop software that is useful to researchers and other users.
 - Learn from an international community and share what you learn with others.
@@ -33,17 +53,46 @@ Ask yourself whether the experience would still be worthwhile if you were
 not selected. If obtaining a GSoC spot is the only reason you want to join,
 we ask you to consider another organization that better fits your goals.
 
-We encourage candidates to explore projects from up to three mentoring
-organizations, provided they can engage meaningfully with each community.
-This broadens your opportunities without placing all your expectations on one
-selection decision. Exploring organizations is different from submitting
-proposals: check the current
-[official GSoC FAQ](https://developers.google.com/open-source/gsoc/faq?hl=en)
-and [program rules](https://summerofcode.withgoogle.com/rules) for the
-applicable proposal limit. Only one proposal can be accepted.
+We encourage candidates to explore more than one mentoring organization,
+provided they can engage meaningfully with each community and comply with
+the official GSoC rules. This broadens your opportunities without placing
+all your expectations on one selection decision.
+
+The current
+[official GSoC FAQ](https://developers.google.com/open-source/gsoc/faq#gsoc_contributor_applicants)
+allows a maximum of two proposals in total, across all organizations, with
+at most one accepted. Always follow the official limit for the current
+edition, even if it changes. Exploring projects does not authorize you to
+exceed the official proposal limit.
 
 **We are a community, not a competition.** GSoC is one way to join an existing
 open-source community, not the reason that community exists.
+
+## Build Relationships That Last Beyond GSoC
+
+One of the most valuable opportunities during the application period is
+the network of people you can build through genuine collaboration. You
+will meet mentors, maintainers, users, and fellow candidates from different
+countries, cultures, and professional backgrounds.
+
+We strongly encourage you to invest in these relationships. Fellow candidates
+are not merely competitors for a limited number of places; they are potential
+future colleagues, collaborators, mentors, and friends.
+
+Participate in community discussions, share what you learn, help others
+overcome blockers, celebrate their progress, and take part in collaborative
+activities. Build relationships through mutual respect, curiosity, generosity,
+and trust, rather than as a way to gain an advantage in selection. Respect
+people's time and boundaries, and stay in touch when there is mutual interest.
+
+These relationships may lead to future collaborations, research opportunities,
+professional opportunities, or lifelong friendships. No particular outcome is
+guaranteed, but the connections you build can remain valuable long after the
+program ends, whether or not you are selected.
+
+**Do not measure the success of this experience solely by the selection result.
+The people you meet and the relationships you build may be among its most
+valuable and lasting outcomes.**
 
 ## Start in the Community's Preferred Channel
 
@@ -385,11 +434,12 @@ Do not send repeated messages or contact mentors privately to pressure them.
 
 ### 9. Can I explore or apply to multiple mentoring organizations?
 
-Yes. We recommend exploring up to three organizations if you can engage with
-each meaningfully. Follow the current
-[official GSoC proposal limit](https://developers.google.com/open-source/gsoc/faq?hl=en)
-when applying; exploring three organizations does not mean you can necessarily
-submit three proposals. Only one proposal can be accepted.
+Yes. You may explore multiple mentoring organizations if you can engage
+meaningfully with each. The current
+[official GSoC FAQ](https://developers.google.com/open-source/gsoc/faq#gsoc_contributor_applicants)
+allows up to two proposals in total, with only one accepted. Google's
+official requirements always take precedence over OSL recommendations.
+Check the official limit for the edition in which you are applying.
 
 ### 10. What if I am not selected or believe a decision was unfair?
 
@@ -397,8 +447,9 @@ It is fine to be disappointed, ask for feedback, or raise concerns respectfully.
 Contact the project's designated channel or email <team@opensciencelabs.org>
 for concerns requiring OSL review. You can also contact the
 [GSoC team](https://developers.google.com/open-source/gsoc/contact). You are
-welcome to continue contributing if you wish. Your experience is valuable
-regardless of the selection result.
+welcome to continue contributing if you wish. The skills, knowledge, and
+relationships you develop with mentors and fellow candidates can remain
+valuable throughout your life, regardless of the selection result.
 
 ---
 
