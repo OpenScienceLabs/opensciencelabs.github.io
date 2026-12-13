@@ -8,6 +8,10 @@ template: single-sidebar.html
 
 # GSoC Contributor Project Proposal
 
+Read the [OSL GSoC AI Policy](../ai-policy/index.md) and the project's AI policy
+before preparing your proposal. Write the proposal yourself and disclose any
+permitted AI assistance as required.
+
 <div class="alert alert-info" role="alert">
   <strong>Instructions:</strong>
   <ul>
@@ -39,9 +43,8 @@ template: single-sidebar.html
 - **Name:** {{ Candidate's Name }}
 - **GitHub:** {{ Candidate's GitHub URL }}
 - **Email:** {{ Candidate's Email }}
-- **Twitter/X:** {{ Candidate's Twitter/X URL }}
-- **University Course:** {{ Current or Last University Course Name }}
-- **University:** {{ Current or Last University Name }}
+- **University Course (if applicable):** {{ Current or Last University Course Name }}
+- **University (if applicable):** {{ Current or Last University Name }}
 - **Time Zone:** {{ Candidate's Current Timezone }}
 
 **Bio:**
@@ -73,6 +76,11 @@ code slated for modification or improvement.  }}
 
 {{ Explain how the project will benefit the community or users. }}
 
+### Newcomer Insight
+
+{{ Describe one observation from your own experience using the software and
+suggest a useful improvement. }}
+
 ## Deliverables and Timeline
 
 ## Timeline
@@ -91,8 +99,8 @@ feature developed, bug fixed, or any notable progress made. }}
 
 ## Previous Contributions to the Project
 
-{{ Summarize your contributions to the project, including the number of merged
-PRs, resolved issues, or types of contributions. }}
+{{ Summarize meaningful contributions, including documentation, tests,
+resolved issues, user support, tutorials, or other community activities. }}
 
 ### Pull Requests
 
@@ -110,6 +118,11 @@ PRs, resolved issues, or types of contributions. }}
 
 {{ Confirm your availability during the GSoC period, including weekly hours, other
 commitments, and a plan for catching up if behind schedule. }}
+
+## AI Assistance
+
+{{ If disclosure is required, describe permitted AI assistance in preparing
+this proposal, including the tool, scope, and verification. }}
 
 ## Post-GSoC
 

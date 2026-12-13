@@ -8,6 +8,10 @@ template: single-sidebar.html
 
 # GSoC Project Idea Template
 
+Publish your project's AI policy or explicitly adopt the
+[OSL GSoC AI Policy](../ai-policy/index.md) with any additional rules. Include
+the applicable policy and preferred communication channel in each project idea.
+
 <div class="alert alert-info" role="alert">
   <strong>Instructions:</strong>
   <ul>
@@ -50,6 +54,14 @@ template: single-sidebar.html
 ### Code of Conduct
 
 {{ LINK TO THE CODE OF CONDUCT }}
+
+### AI Policy
+
+{{ LINK TO THE APPLICABLE PROJECT AI POLICY }}
+
+### Communication
+
+{{ PREFERRED COMMUNITY CHANNEL AND ONBOARDING INSTRUCTIONS }}
 
 ### Current State
 

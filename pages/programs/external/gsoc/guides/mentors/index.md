@@ -61,6 +61,11 @@ the candidate's experience and understanding.
 
 ## Make the AI Policy Specific
 
+The [OSL GSoC AI Policy](../../ai-policy/index.md) sets mandatory minimum
+requirements. Publish your project's policy or explicitly adopt the OSL baseline
+with any additional rules before the mentoring organization application. Do not
+permit uses that the OSL policy prohibits.
+
 Explain permitted and prohibited uses separately for proposals, experience
 reports, code, tests, and documentation. State whether editing, translation,
 brainstorming, or code generation is allowed; what tools or data restrictions
