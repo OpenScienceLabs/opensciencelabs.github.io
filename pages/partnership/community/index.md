@@ -10,7 +10,22 @@ section_label: Community Partner Hub
 page_theme: partnership
 hero_words: ["Discover", "Participate", "Contribute"]
 community:
-  featured: []
+  featured:
+    - name: FreeCampus
+      partner: FreeCampus community
+      category: Community initiative
+      status: In development
+      format: Online
+      audience: Learners, educators, and contributors
+      topics: [open education, open learning resources]
+      url: https://freecampus.org/
+      action: Visit FreeCampus
+      description: |
+        An independently organized open education initiative working to make
+        learning materials freely accessible. FreeCampus develops its own
+        educational resources and coordinates participation through its own
+        community. OSL supports its visibility as a community initiative but
+        does not operate or manage its educational activities.
   events:
     upcoming: []
     recurring:
@@ -136,6 +151,10 @@ Community Partners are people and groups from the Open Science Labs community
 who organize opportunities that help others learn, collaborate, build, mentor,
 and contribute. This hub is designed to make those opportunities easy to scan
 and easy to join.
+
+These initiatives are independently organized by their maintainers. OSL helps
+share initiatives aligned with its mission; their organizers are responsible
+for their activities, content, and participation arrangements.
 
 The page supports several kinds of community-led opportunities:
 

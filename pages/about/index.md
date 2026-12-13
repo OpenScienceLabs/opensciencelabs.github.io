@@ -58,8 +58,7 @@ social and technological impact.
   activities that bring communities together and promote open science and open
   technology.
 - **[Partnerships](../partnership/index.md):** we collaborate with institutions
-  and communities that share our mission, including supporting access to
-  [open learning through FreeCampus](../learning/index.md).
+  and communities that share our mission.
 - **Visibility & storytelling:** we publish and amplify work through posts,
   updates, and public artifacts so contributors and projects get recognized.
 - **Community space:** our Discord is where people meet, ask, build, review, and

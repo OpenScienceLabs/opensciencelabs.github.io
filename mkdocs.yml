@@ -66,8 +66,6 @@ nav:
       - Overview: "partnership/index.md"
       - Partners: "partnership/partners/index.md"
       - Community Partners: "partnership/community/index.md"
-  - Learning:
-      - Overview: learning/index.md
   - Consulting: consulting/index.md
   - About:
       - Overview: "about/index.md"
