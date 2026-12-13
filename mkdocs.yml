@@ -46,6 +46,7 @@ nav:
   - Projects:
       - Overview: "projects/index.md"
       - OSL Alliance: "projects/alliance/index.md"
+      - Alliance Coordinator: "projects/alliance/coordinator.md"
       - Alliance Projects: "projects/list/index.md"
   - Programs:
       - Overview: programs/index.md
