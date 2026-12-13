@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 
 {% set hero_image    = page.meta.hero_image    or "/images/home/header.jpg" %}
-{% set hero_title    = page.meta.hero_title    or "Open collaboration for research, education & social good." %}
-{% set hero_blurb    = page.meta.hero_blurb    or "Open Science Labs helps people learn, build, and contribute to impactful open-source projects — mentored by a welcoming community." %}
-{% set cta_primary   = page.meta.cta_primary   or {"label":"Explore Projects", "href":"/projects/"} %}
-{% set cta_secondary = page.meta.cta_secondary or {"label":"Get Involved", "href":"/opportunities/"} %}
+{% set hero_title    = page.meta.hero_title    or "We grow by building together." %}
+{% set hero_blurb    = page.meta.hero_blurb    or "Every conversation, every shared discovery, and every contribution can help us grow. We bring people and open-source projects together to advance science and technology through open collaboration." %}
+{% set cta_primary   = page.meta.cta_primary   or {"label":"Discover our community", "href":"/discord/"} %}
+{% set cta_secondary = page.meta.cta_secondary or {"label":"Explore our philosophy", "href":"/about/formula/"} %}
 
 {% block header_extra %}
   <link rel="stylesheet" href="/css/home.css">
@@ -25,14 +25,179 @@
     </div>
   </section>
 
-  <section class="home-facts" aria-label="Open Science Labs highlights">
+  <section class="home-statement home-feature-row">
+    <div class="home-feature-row__content">
+      <p class="home-kicker">Why OSL exists</p>
+      <h2>The things that change us are often small.</h2>
+      <p>
+        A first question, a thoughtful review, a conversation with someone on
+        the other side of the world. Open science is about more than the
+        things we create. It is also about the people we become while
+        creating them together.
+      </p>
+    </div>
+    <div class="home-feature-row__image" style="--section-image: url('/images/home/Formula-pana.png')" aria-hidden="true"></div>
+  </section>
+
+  <section class="home-experience" aria-labelledby="home-experience-title">
+    <header class="home-experience-heading">
+      <p class="home-kicker">The OSL experience</p>
+      <h2 id="home-experience-title">Small actions. Meaningful connections. Lasting impact.</h2>
+      <p>
+        There is no single path through our community. Growth happens through
+        many everyday experiences, each strengthening the others.
+      </p>
+    </header>
+
+    <div class="home-experience-layout">
+      <figure class="home-network">
+        <svg class="home-network__diagram" viewBox="0 0 520 404" role="img" aria-labelledby="home-network-title home-network-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="home-network-title">Growing together</title>
+          <desc id="home-network-desc">Six interconnected habits: connecting, exploring, learning, sharing, contributing, and collaborating. They reinforce one another without a prescribed order.</desc>
+          <g fill="none" stroke="#82cce9" stroke-width="1.2" opacity=".25">
+            <circle cx="260" cy="202" r="139" stroke-dasharray="3 8"/>
+            <ellipse cx="260" cy="202" rx="201" ry="141" transform="rotate(-12 260 202)" opacity=".55"/>
+            <path d="M260 62 430 126 430 278 260 342 90 278 90 126Z"/>
+            <path d="M260 202 260 62"/>
+            <path d="M260 202 430 126"/>
+            <path d="M260 202 430 278"/>
+            <path d="M260 202 260 342"/>
+            <path d="M260 202 90 278"/>
+            <path d="M260 202 90 126"/>
+            <path d="M90 126 430 278M430 126 90 278" stroke-dasharray="4 7"/>
+          </g>
+          <g fill="#83dcff" opacity=".72">
+            <circle cx="163" cy="96" r="3"/><circle cx="357" cy="96" r="3"/>
+            <circle cx="430" cy="202" r="3"/><circle cx="90" cy="202" r="3"/>
+            <circle cx="163" cy="309" r="3"/><circle cx="357" cy="309" r="3"/>
+          </g>
+          <circle cx="260" cy="202" r="75" fill="#0d2035" stroke="#83dcff" stroke-opacity=".25" stroke-width="1.5"/>
+          <circle cx="260" cy="202" r="64" fill="#173951" stroke="#83dcff" stroke-width="2"/>
+          <g fill="#fff" font-size="23" font-weight="700" text-anchor="middle">
+            <text x="260" y="196">Grow</text>
+            <text x="260" y="224">together</text>
+          </g>
+          <g transform="translate(260 62)">
+            <circle r="48" fill="#83dcff" opacity=".12"/>
+            <circle r="42" fill="#10253c" stroke="#83dcff" stroke-width="1.5"/>
+            <g transform="translate(0 -10)" stroke="#83dcff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 0h24M-12 0l5-5m-5 5 5 5m19-5-5-5m5 5-5 5"/></g>
+            <text y="22" fill="#f4f9ff" font-size="15" font-weight="700" text-anchor="middle">Connect</text>
+          </g>
+          <g transform="translate(430 126)">
+            <circle r="48" fill="#ffd17c" opacity=".12"/>
+            <circle r="42" fill="#10253c" stroke="#ffd17c" stroke-width="1.5"/>
+            <g transform="translate(0 -10)" stroke="#ffd17c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="-2" cy="-2" r="8"/><path d="M4 4l8 8"/></g>
+            <text y="22" fill="#f4f9ff" font-size="15" font-weight="700" text-anchor="middle">Explore</text>
+          </g>
+          <g transform="translate(430 278)">
+            <circle r="48" fill="#c6b6ff" opacity=".12"/>
+            <circle r="42" fill="#10253c" stroke="#c6b6ff" stroke-width="1.5"/>
+            <g transform="translate(0 -10)" stroke="#c6b6ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0-8C-5-12-12-12-14-10V8c5-2 10-1 14 3 4-4 9-5 14-3v-18C9-12 5-12 0-8ZM0-8v19"/></g>
+            <text y="22" fill="#f4f9ff" font-size="15" font-weight="700" text-anchor="middle">Learn</text>
+          </g>
+          <g transform="translate(260 342)">
+            <circle r="48" fill="#83dcff" opacity=".12"/>
+            <circle r="42" fill="#10253c" stroke="#83dcff" stroke-width="1.5"/>
+            <g transform="translate(0 -10)" stroke="#83dcff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-9 0 9-10M-9 0 9 10"/><circle cx="-9" cy="0" r="4" fill="#10253c"/><circle cx="9" cy="-10" r="4" fill="#10253c"/><circle cx="9" cy="10" r="4" fill="#10253c"/></g>
+            <text y="22" fill="#f4f9ff" font-size="15" font-weight="700" text-anchor="middle">Share</text>
+          </g>
+          <g transform="translate(90 278)">
+            <circle r="48" fill="#ffd17c" opacity=".12"/>
+            <circle r="42" fill="#10253c" stroke="#ffd17c" stroke-width="1.5"/>
+            <g transform="translate(0 -10)" stroke="#ffd17c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m-8-7-8 7 8 7M8-7l8 7-8 7M3-12l-6 24"/></g>
+            <text y="22" fill="#f4f9ff" font-size="15" font-weight="700" text-anchor="middle">Contribute</text>
+          </g>
+          <g transform="translate(90 126)">
+            <circle r="48" fill="#c6b6ff" opacity=".12"/>
+            <circle r="42" fill="#10253c" stroke="#c6b6ff" stroke-width="1.5"/>
+            <g transform="translate(0 -10)" stroke="#c6b6ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="-6" cy="-4" r="6"/><circle cx="6" cy="-4" r="6"/><path d="M-14 12c0-6 4-9 8-9s8 3 8 9M-2 12c0-6 4-9 8-9s8 3 8 9"/></g>
+            <text y="22" fill="#f4f9ff" font-size="13" font-weight="700" text-anchor="middle">Collaborate</text>
+          </g>
+        </svg>
+        <figcaption>Different habits. Shared growth. No prescribed order.</figcaption>
+      </figure>
+
+      <div class="home-experience-stories">
+        <article class="home-experience-story">
+          <h3>Connect across borders.</h3>
+          <p>
+            Meet people with different backgrounds, perspectives, and ways of
+            thinking. A conversation in our
+            <a href="/discord/">community</a>, or at an online or in-person
+            event, can be the beginning of a lasting relationship.
+          </p>
+        </article>
+
+        <article class="home-experience-story">
+          <h3>Stay curious. Learn in the open.</h3>
+          <p>
+            Ask questions, experiment with ideas, listen to feedback, and
+            share what you discover. Practice
+            <a href="/programs/guides/contribution/">open collaboration</a>
+            and develop the confidence to learn from mistakes.
+          </p>
+        </article>
+
+        <article class="home-experience-story">
+          <h3>Create something together.</h3>
+          <p>
+            Improve software, documentation, or a shared understanding of a
+            problem. The <a href="/projects/alliance/">OSL Alliance</a> and
+            our participation in <a href="/programs/external/gsoc/">Google
+            Summer of Code</a> are ways to put that collaboration into
+            practice, not the only reasons to contribute.
+          </p>
+        </article>
+
+        <article class="home-experience-story">
+          <h3>Help others grow.</h3>
+          <p>
+            Welcome someone new, explain something you recently learned, or
+            celebrate another person's progress. Share your experiences and
+            discover the work of others through our
+            <a href="/blog/">community stories</a>.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-split" aria-labelledby="home-habits-title">
+    <div class="home-split__image" style="--split-image: url('/images/home/International cooperation-bro.png')" aria-hidden="true"></div>
+    <div class="home-split__content">
+      <p class="home-kicker">A lifelong investment</p>
+      <h2 id="home-habits-title">Small habits shape who we become.</h2>
+      <p>
+        A better question, a more thoughtful review, or a little more
+        confidence in communicating with others. Over time, these small
+        improvements become skills and relationships that extend beyond any
+        single project or program.
+      </p>
+      <p>
+        Growth is not about being constantly available or productive. It is
+        about finding a rhythm you can sustain, respecting people's time,
+        and helping one another move forward.
+      </p>
+      <a class="home-link" href="/about/formula/#small-habits-lasting-impact">Discover the OSL Formula</a>
+    </div>
+  </section>
+
+  <section class="home-milestones" aria-labelledby="home-milestones-title">
+    <header class="home-milestones-heading">
+      <div>
+        <p class="home-kicker">Growing over time</p>
+        <h2 id="home-milestones-title">A few milestones along the way.</h2>
+      </div>
+      <p>These are signs of what a community can build together. The relationships and habits behind them matter just as much.</p>
+    </header>
+    <div class="home-facts">
     <div class="home-fact">
       <strong>1,300+</strong>
       <span>community members</span>
     </div>
     <div class="home-fact">
       <strong>2018</strong>
-      <span>active since — internships, incubation, learning content</span>
+      <span>Active since</span>
     </div>
     <div class="home-fact">
       <strong>15</strong>
@@ -44,70 +209,8 @@
     </div>
     <div class="home-fact">
       <strong>15+</strong>
-      <span>Affiliated projects</span>
+      <span>Alliance projects</span>
     </div>
-  </section>
-
-  <section class="home-statement home-feature-row">
-    <div class="home-feature-row__content">
-      <p class="home-kicker">Why OSL exists</p>
-      <h2>A practical commons where people and open projects grow together.</h2>
-      <p>
-        We connect newcomers, mentors, maintainers, researchers, and partner
-        organizations so learning turns into visible work, open collaboration,
-        and long-term impact.
-      </p>
-    </div>
-    <div class="home-feature-row__image" style="--section-image: url('/images/home/Formula-pana.png')" aria-hidden="true"></div>
-  </section>
-
-  <section class="home-focus" aria-labelledby="home-focus-title">
-    <div class="home-section-heading home-feature-row home-feature-row--image-left">
-      <div class="home-feature-row__image" style="--section-image: url('/images/home/Development-bro.png')" aria-hidden="true"></div>
-      <div class="home-feature-row__content">
-        <p class="home-kicker">What we do</p>
-        <h2 id="home-focus-title">Programs designed around real contribution.</h2>
-      </div>
-    </div>
-
-    <div class="home-focus-list">
-      <a class="home-focus-item" href="/projects/">
-        <span class="home-focus-item__number">01</span>
-        <span class="home-focus-item__body">
-          <strong>Projects</strong>
-          <span>Incubation, affiliation, visibility, and pathways for open-source work.</span>
-        </span>
-      </a>
-
-      <a class="home-focus-item" href="/opportunities/">
-        <span class="home-focus-item__number">02</span>
-        <span class="home-focus-item__body">
-          <strong>Opportunities</strong>
-          <span>Internships, Google Summer of Code, contributor guides, and structured onboarding.</span>
-        </span>
-      </a>
-
-      <a class="home-focus-item" href="/learning/">
-        <span class="home-focus-item__number">03</span>
-        <span class="home-focus-item__body">
-          <strong>Learning</strong>
-          <span>Learning resources, community events, and shared opportunities to grow.</span>
-        </span>
-      </a>
-    </div>
-  </section>
-
-  <section class="home-split">
-    <div class="home-split__image" style="--split-image: url('/images/home/International cooperation-bro.png')" aria-hidden="true"></div>
-    <div class="home-split__content">
-      <p class="home-kicker">Our approach</p>
-      <h2>Mentorship, belonging, and public work.</h2>
-      <p>
-        OSL is not just a list of projects. It is a place where people can ask
-        questions, receive review, practice collaboration, and build a public
-        record of meaningful contributions.
-      </p>
-      <a class="home-link" href="/about/">Learn more about OSL</a>
     </div>
   </section>
 
@@ -154,11 +257,12 @@
   <section class="home-cta">
     <div>
       <p class="home-kicker">Join the community</p>
-      <h2>Bring your curiosity. Leave with real experience.</h2>
+      <h2>Start wherever you are.</h2>
+      <p>You do not need to apply to a program to become part of our community. Bring your curiosity and take the next small step.</p>
     </div>
     <div class="home-actions">
-      <a class="home-button home-button--primary" href="/opportunities/">Get involved</a>
-      <a class="home-button home-button--secondary" href="/discord/">Join Discord</a>
+      <a class="home-button home-button--primary" href="/discord/">Join our community</a>
+      <a class="home-button home-button--secondary" href="/projects/list/">Explore our projects</a>
     </div>
   </section>
 </div>

@@ -8,7 +8,11 @@ template: single-sidebar.html
 
 # Google Summer of Code (GSoC) at Open Science Labs
 
-Open Science Labs is participating in GSoC 2026.
+Google Summer of Code is an external program organized by Google. Open Science
+Labs participates as a mentoring organization, subject to acceptance by Google
+for each edition.
+
+Open Science Labs participated in GSoC 2026.
 
 ## About Google Summer of Code
 
@@ -37,12 +41,12 @@ ideas. We welcome initial drafts, and if accepted, there will be time to refine
 these ideas further.
 
 The current list of project ideas can be found
-[here](/opportunities/gsoc/project-ideas).
+[here](/programs/external/gsoc/project-ideas).
 
-If you are considering submitting your project idea to OSL, please send your
-project by email to <team@opensciencelabs.org> by January 31, 2026. Check out
-our project idea template for more insights:
-</opportunities/gsoc/templates/project-ideas/>.
+For the 2026 edition, the deadline to submit project ideas to OSL was January
+31, 2026. For future editions, check the current guidance and contact
+<team@opensciencelabs.org>. See our project idea template:
+</programs/external/gsoc/templates/project-ideas/>.
 
 Read the GSoC guides for
 [organization admins](guides/organization-admins/index.md) and

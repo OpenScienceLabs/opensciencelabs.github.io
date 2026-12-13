@@ -31,17 +31,3 @@ In this section we can find our initial DEI declaration.
 <ul>
   <li><a href="/about/guidelines/dei/">Statement on Diversity, Equity and Inclusion</a></li>
 </ul>
-
-## Mentoring
-
-In this section, there are documents about Open Science Labs Mentoring program.
-The mentoring could be running as a community mentoring, where someone from the
-community for the mentoring program and Open Science Labs tries to find one
-mentor inside our community, using discord, or using the social media, in order
-to reach someone outside.
-
-Another way that the mentoring can happen is inside the internship program.
-
-<ul>
-  <li><a href="/about/guidelines/mentoring">Mentoring Guideline</a></li>
-</ul>

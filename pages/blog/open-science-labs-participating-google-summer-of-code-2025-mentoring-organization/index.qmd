@@ -21,7 +21,7 @@ We are thrilled to announce that Open Science Labs (OSL) has been selected as on
 
 ### Participating Projects and Sub-Organizations
 
-You can check it in the [Open Science Labs Official page](https://opensciencelabs.org/opportunities/gsoc/project-ideas/), where each organization has its own set of project ideas and mentors. Feel free to reach out to the mentors directly for inquiries or join our [Discord server](https://opensciencelabs.org/discord) for discussions.
+You can check it in the [Open Science Labs Official page](https://opensciencelabs.org/programs/external/gsoc/project-ideas/), where each organization has its own set of project ideas and mentors. Feel free to reach out to the mentors directly for inquiries or join our [Discord server](https://opensciencelabs.org/discord) for discussions.
 
 ### How to Participate
 
@@ -29,7 +29,7 @@ You can check it in the [Open Science Labs Official page](https://opensciencelab
 
 If you are a student or newcomer eager to contribute to open source projects, here is how you can get involved:
 
-1. Explore Project Ideas: Check out the list [here](https://opensciencelabs.org/opportunities/gsoc/project-ideas/).
+1. Explore Project Ideas: Check out the list [here](https://opensciencelabs.org/programs/external/gsoc/project-ideas/).
 2. Introduce Yourself: Reach out to the organization or project mentors you are interested in working with.
 3. Review Guidelines: Read our Contributor Guide and the official GSoC [Student Instructions](https://summerofcode.withgoogle.com/).
 4. Apply: Submit your application through the GSoC website once the application period opens.

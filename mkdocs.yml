@@ -47,26 +47,25 @@ nav:
       - Overview: "projects/index.md"
       - OSL Alliance: "projects/alliance/index.md"
       - Alliance Projects: "projects/list/index.md"
-  - Opportunities:
-      - Overview: opportunities/index.md
-      - Google Summer of Code:
-          - Overview: "opportunities/gsoc/index.md"
-          - Project Ideas: "opportunities/gsoc/project-ideas/index.md"
-          - "Contribution Guidelines": "opportunities/guides/contribution/index.md"
-          - "Coding Tips": "opportunities/guides/coding-tips/index.md"
-          - "Guides Overview": "opportunities/gsoc/guides/contributor/index.md"
-          - "Organization Admins Guide": "opportunities/gsoc/guides/organization-admins/index.md"
-          - "Mentors Guide": "opportunities/gsoc/guides/mentors/index.md"
-          - "Contributor Candidates Guide": "opportunities/gsoc/guides/candidates/index.md"
-          - "Template: Project Idea": "opportunities/gsoc/templates/project-ideas.md"
-          - "Template: Candidates Project Proposal": "opportunities/gsoc/templates/contributor-proposal.md"
+  - Programs:
+      - Overview: programs/index.md
+      - External Programs:
+          - Overview: programs/external/index.md
+          - Google Summer of Code: "programs/external/gsoc/index.md"
+          - Project Ideas: "programs/external/gsoc/project-ideas/index.md"
+          - "Guides Overview": "programs/external/gsoc/guides/contributor/index.md"
+          - "Organization Admins Guide": "programs/external/gsoc/guides/organization-admins/index.md"
+          - "Mentors Guide": "programs/external/gsoc/guides/mentors/index.md"
+          - "Contributor Candidates Guide": "programs/external/gsoc/guides/candidates/index.md"
+          - "Template: Project Idea": "programs/external/gsoc/templates/project-ideas.md"
+          - "Template: Candidates Project Proposal": "programs/external/gsoc/templates/contributor-proposal.md"
+      - Contributor Guides:
+          - "Contribution Guidelines": "programs/guides/contribution/index.md"
+          - "Coding Tips": "programs/guides/coding-tips/index.md"
   - Partnership:
       - Overview: "partnership/index.md"
-      - Ambassadors Program: "partnership/ambassadors/index.md"
       - Partners: "partnership/partners/index.md"
       - Community Partners: "partnership/community/index.md"
-  - Learning:
-      - Overview: learning/index.md
   - Consulting: consulting/index.md
   - About:
       - Overview: "about/index.md"
@@ -74,7 +73,6 @@ nav:
           - Overview: "about/index.md"
           - Contact Us: about/contact/index.md
           - Our Formula: "about/formula/index.md"
-          - Roadmap: about/roadmap/index.md
           - Code Of Conduct: about/coc/index.md
           - Governance: about/governance/index.md
       - Team: about/team/index.md
@@ -85,7 +83,6 @@ nav:
           - Overview: about/guidelines/index.md
           - Articles: about/guidelines/articles/index.md
           - DEI: about/guidelines/dei/index.md
-          - Mentoring: about/guidelines/mentoring/index.md
   - Donate: "donate/index.md"
 
 markdown_extensions:

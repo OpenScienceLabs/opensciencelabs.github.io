@@ -44,7 +44,7 @@ After selection, follow the guidance on
 
 ## Shared Guidance
 
-- [Contribution Guidelines](../../../guides/contribution/index.md): community
+- [Contribution Guidelines](../../../../guides/contribution/index.md): community
   engagement, task coordination, and reviews.
-- [Coding Tips](../../../guides/coding-tips/index.md): readable code, focused
+- [Coding Tips](../../../../guides/coding-tips/index.md): readable code, focused
   pull requests, tests, documentation, and AI-assisted work.

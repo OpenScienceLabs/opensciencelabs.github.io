@@ -39,9 +39,9 @@ Unhealthy competition puts pressure on volunteer mentors, discourages
 newcomers, and damages the friendly environment we have spent years building.
 We will not sacrifice that environment for the sake of a mentoring program.
 
-Before joining, read [About Open Science Labs](../../../../about/index.md)
+Before joining, read [About Open Science Labs](../../../../../about/index.md)
 to understand our mission and values, and the
-[Open Science Labs Formula](../../../../about/formula/index.md) for the
+[Open Science Labs Formula](../../../../../about/formula/index.md) for the
 principles that guide our work. Come with curiosity, humility, and a
 willingness to learn, share knowledge, and help others. You do not need to
 be an expert to make a difference.
@@ -89,7 +89,7 @@ sustainable habits and becoming the person you want to be in the future.
 
 **The habits you develop today can take you much further than any GSoC
 certificate alone.** Learn more in our
-[Open Science Labs Formula](../../../../about/formula/index.md#small-habits-lasting-impact).
+[Open Science Labs Formula](../../../../../about/formula/index.md#small-habits-lasting-impact).
 
 ## Start in the Community's Preferred Channel
 
@@ -107,7 +107,7 @@ that aligns with your values, interests, skills, and learning goals.
 **Do not send unsolicited DMs, call people without agreement, repeat
 questions across channels, or demand immediate replies.** Follow the
 communication principles in the
-[Open Science Labs Formula](../../../../about/formula/index.md): use the
+[Open Science Labs Formula](../../../../../about/formula/index.md): use the
 appropriate shared channel, wait a few days before following up on ordinary
 matters, and reserve polite mentions at most once every 24 hours for
 genuinely critical matters. Respect schedules and time zones, and use
@@ -210,8 +210,8 @@ a bug, and helping users are all valuable contributions.
 Take pride in solving one real problem well rather than opening many PRs
 that create unnecessary review work.
 
-See the [Contribution Guidelines](../../../guides/contribution/index.md) and
-[Coding Tips](../../../guides/coding-tips/index.md) for further guidance.
+See the [Contribution Guidelines](../../../../guides/contribution/index.md) and
+[Coding Tips](../../../../guides/coding-tips/index.md) for further guidance.
 
 ## Respect the Purpose of GSoC Project Ideas
 
@@ -269,7 +269,7 @@ must not replace your reasoning or experience. Disclosure does not make
 prohibited uses acceptable, and writing style alone is not evidence of AI use.
 
 See Google's [AI guidance for GSoC contributors](https://developers.google.com/open-source/gsoc/resources/ai_guidance)
-and OSL's [Coding Tips](../../../guides/coding-tips/index.md#use-ai-tools-responsibly).
+and OSL's [Coding Tips](../../../../guides/coding-tips/index.md#use-ai-tools-responsibly).
 
 ## Prepare Your Proposal
 
@@ -311,7 +311,7 @@ about fairness.
 
 **Disappointment is never an excuse for harassment, personal attacks,
 hostility, or repeated demands for a GSoC spot.** We take these behaviors
-seriously. Our [Code of Conduct](../../../../about/coc/index.md) applies
+seriously. Our [Code of Conduct](../../../../../about/coc/index.md) applies
 regardless of the result.
 
 Follow the project's process for ordinary feedback. For concerns about
@@ -341,7 +341,7 @@ and planned absences. Share brief daily updates on agreed working days:
 
 Report blockers even when no code was completed. Communicate changes in
 availability early, ask for help, and respond to reviews. Follow the
-[Coding Tips](../../../guides/coding-tips/index.md).
+[Coding Tips](../../../../guides/coding-tips/index.md).
 
 See the [GSoC Student Guide](https://google.github.io/gsocguides/student/)
 and Google's

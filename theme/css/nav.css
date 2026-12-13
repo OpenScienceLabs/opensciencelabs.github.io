@@ -135,28 +135,111 @@
 .offcanvas.text-bg-dark{
   background: #0e121a; /* stable dark under blur */
 }
+
+/* The drawer stays dark independently of the site's color mode. */
+#offcanvasNav{
+  --fg: #e7ecf4;
+  --heading: #f8fafc;
+  --muted: #a7b0c0;
+  --brand: #83d8ff;
+}
+
 .offcanvas .accordion{ --bs-accordion-bg: transparent; }
 .offcanvas .accordion-item{ background: transparent; border: 0; }
-.offcanvas .accordion-button{
+
+/* Direct links and accordion buttons are peers, not page headings. */
+#navAccordion > .accordion-item > .accordion-header{
+  margin: 0;
+  padding: 0;
+}
+
+#navAccordion .mobile-nav-top{
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  padding: var(--mobile-link-py) var(--mobile-link-px);
   background: transparent;
   color: var(--fg);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: normal;
+  text-align: left;
   box-shadow: none;
-  padding: var(--mobile-link-py) var(--mobile-link-px);
-  min-height: 42px;
 }
-.offcanvas .accordion-button:not(.collapsed){
-  background: rgba(255,255,255,.06);
-  color: var(--fg);
-}
-.offcanvas .accordion-body{ padding: .25rem 0 .5rem 0; }
-.offcanvas .accordion-body .nav-link{
-  color: var(--fg);
-  padding: var(--mobile-link-py) var(--mobile-link-px);
-  min-height: 42px;
-}
-.offcanvas .accordion-body .nav-link.active,
-.offcanvas .accordion-body .nav-link:hover{
+
+#navAccordion .mobile-nav-top.active,
+#navAccordion .mobile-nav-top:hover,
+#navAccordion .accordion-body .nav-link.active,
+#navAccordion .accordion-body .nav-link:hover{
   color: var(--brand);
+}
+
+#navAccordion .mobile-nav-top:hover,
+#navAccordion .accordion-button:not(.collapsed){
+  background: rgba(255,255,255,.06);
+}
+
+#navAccordion a:focus-visible,
+#navAccordion button:focus-visible{
+  outline: 2px solid var(--brand);
+  outline-offset: -2px;
+}
+
+/* Match the menu's visual hierarchy to the navigation tree. */
+#navAccordion .mobile-nav-body{
+  padding: .125rem 0 .75rem;
+}
+
+#navAccordion .mobile-nav-tree,
+#navAccordion .mobile-nav-branch{
+  list-style: none;
+  margin-block: 0;
+  margin-inline-end: 0;
+  padding: 0 0 0 .375rem;
+  padding-inline-start: .375rem;
+  border-inline-start: 1px solid rgba(131,216,255,.25);
+}
+
+#navAccordion .mobile-nav-tree{
+  margin-inline-start: calc(var(--mobile-link-px) + .375rem);
+}
+
+#navAccordion .mobile-nav-branch{
+  margin-inline-start: .5rem;
+}
+
+#navAccordion .mobile-nav-group{
+  margin-block: .375rem .5rem;
+}
+
+#navAccordion .mobile-nav-group-label{
+  padding: .65rem .5rem .3rem;
+  color: var(--muted);
+  font-size: .85rem;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+#navAccordion .mobile-nav-child{
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .5rem .5rem;
+  color: var(--fg);
+  font-size: .95rem;
+  font-weight: 400;
+  line-height: 1.4;
+  border-radius: .25rem;
+  overflow-wrap: anywhere;
+}
+
+#navAccordion .mobile-nav-child.active,
+#navAccordion .mobile-nav-child:hover{
+  background: rgba(131,216,255,.08);
 }
 
 /* Back to top */

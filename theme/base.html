@@ -257,7 +257,7 @@
 </nav>
 
       <!-- ========================= MOBILE OFFCANVAS (Accordion) ========================= -->
-      <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNav" aria-labelledby="offcanvasNavLabel">
+      <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNav" data-bs-theme="dark" aria-labelledby="offcanvasNavLabel">
         <div class="offcanvas-header">
           <h5 class="offcanvas-title" id="offcanvasNavLabel">{{ config.site_name }}</h5>
           <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
@@ -286,18 +286,18 @@
             {% for nav_item in nav %}
               {% if not nav_item.children %}
                 <!-- Single page -->
-                <div class="accordion-item bg-transparent border-0">
-                  <h2 class="accordion-header" id="h-top-{{ loop.index }}">
-                    <a class="nav-link px-0 py-2 {% if nav_item.active %}active{% endif %}"
-                      href="{{ nav_item.url|url }}">{{ nav_item.title }}</a>
-                  </h2>
+                <div class="accordion-item bg-transparent">
+                  <div class="accordion-header">
+                    <a class="nav-link mobile-nav-top {% if nav_item.active %}active{% endif %}"
+                       href="{{ nav_item.url|url }}"{% if nav_item.active %} aria-current="page"{% endif %}>{{ nav_item.title }}</a>
+                  </div>
                 </div>
 
               {% else %}
                 {% set pid = 'p-' ~ loop.index %}
                 <div class="accordion-item bg-transparent">
                   <h2 class="accordion-header" id="h-{{ pid }}">
-                    <button class="accordion-button collapsed" type="button"
+                    <button class="accordion-button mobile-nav-top collapsed{% if nav_item.active %} active{% endif %}" type="button"
                             data-bs-toggle="collapse" data-bs-target="#c-{{ pid }}"
                             aria-expanded="false" aria-controls="c-{{ pid }}">
                       {{ nav_item.title }}
@@ -305,52 +305,24 @@
                   </h2>
 
                   <div id="c-{{ pid }}" class="accordion-collapse collapse" data-bs-parent="#navAccordion">
-                    <div class="accordion-body py-2">
-
-                      {# Parent Overview #}
-                      {% for ch in nav_item.children %}
-                        {% if ch.title in menu_group_titles %}
-                          <a class="nav-link py-1 {% if ch.active %}active{% endif %}" href="{{ ch.url|url }}">Overview</a>
-                        {% endif %}
-                      {% endfor %}
-
-                      {# Children #}
-                      {% for child in nav_item.children %}
-                        {% if child.title not in menu_group_titles %}
-
+                    <div class="accordion-body mobile-nav-body">
+                      <ul class="mobile-nav-tree">
+                        {% for child in nav_item.children recursive %}
                           {% if child.children %}
-                            {# Section subtree #}
-                            <div class="mt-2 small text-secondary">{{ child.title }}</div>
-                            <ul class="list-unstyled ms-2">
-                              {% set child_index = None %}
-                              {% for gc in child.children %}
-                                {% if gc.title in menu_group_titles %}{% set child_index = gc %}{% endif %}
-                              {% endfor %}
-                              {% if child_index %}
-                                <li>
-                                  <a class="nav-link py-1 {% if child_index.active %}active{% endif %}"
-                                    href="{{ child_index.url|url }}">Overview</a>
-                                </li>
-                              {% endif %}
-                              {% for gc in child.children %}
-                                {% if gc.title not in menu_group_titles %}
-                                  <li>
-                                    <a class="nav-link py-1 {% if gc.active %}active{% endif %}"
-                                      href="{{ gc.url|url }}">{{ gc.title }}</a>
-                                  </li>
-                                {% endif %}
-                              {% endfor %}
-                            </ul>
-
+                            <li class="mobile-nav-group">
+                              <div class="mobile-nav-group-label">{{ child.title }}</div>
+                              <ul class="mobile-nav-branch" aria-label="{{ child.title }}">
+                                {{ loop(child.children) }}
+                              </ul>
+                            </li>
                           {% else %}
-                            {# Plain page under top section #}
-                            <a class="nav-link py-1 {% if child.active %}active{% endif %}"
-                              href="{{ child.url|url }}">{{ child.title }}</a>
+                            <li>
+                              <a class="nav-link mobile-nav-child{% if child.active %} active{% endif %}"
+                                 href="{{ child.url|url }}"{% if child.active %} aria-current="page"{% endif %}>{{ child.title or 'Overview' }}</a>
+                            </li>
                           {% endif %}
-
-                        {% endif %}
-                      {% endfor %}
-
+                        {% endfor %}
+                      </ul>
                     </div>
                   </div>
                 </div>
