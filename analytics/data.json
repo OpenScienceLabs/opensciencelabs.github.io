@@ -12,7 +12,7 @@
     "opensciencelabs.org"
   ],
   "timezone": "America/La_Paz",
-  "generated_at": "2026-12-13T14:35:16.546711Z",
+  "generated_at": "2026-12-13T14:43:57.691315Z",
   "reporting_period": {
     "start": "2026-11-13",
     "end": "2026-12-12"
@@ -858,8 +858,8 @@
               "value": 29
             }
           ],
-          "total": 1123,
-          "other": 323
+          "total": 1088,
+          "other": 288
         }
       }
     },
@@ -1062,8 +1062,8 @@
               "value": 13
             }
           ],
-          "total": 297,
-          "other": 120
+          "total": 289,
+          "other": 112
         }
       }
     },
@@ -2318,8 +2318,8 @@
               "value": 71
             }
           ],
-          "total": 3381,
-          "other": 1060
+          "total": 3261,
+          "other": 940
         }
       }
     }
