@@ -33,6 +33,10 @@ def main() -> int:
         try:
             _source, url, status = ast.literal_eval(line)
         except (ValueError, SyntaxError, TypeError):
+            if "ClientConnectorDNSError(" in line:
+                # Temporary DNS resolution failures are not evidence of a 404.
+                print(f"[WW] Inconclusive DNS lookup failure: {line}")
+                continue
             failures.append(line)
             continue
         if any(exception in url for exception in EXCEPTION_URLS):
