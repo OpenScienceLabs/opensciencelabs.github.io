@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 
 {% set hero_image    = page.meta.hero_image    or "/images/home/header.jpg" %}
-{% set hero_title    = page.meta.hero_title    or "Open collaboration for research, education & social good." %}
-{% set hero_blurb    = page.meta.hero_blurb    or "Open Science Labs connects people and open-source projects to advance open science through collaboration and community engagement." %}
-{% set cta_primary   = page.meta.cta_primary   or {"label":"Explore Projects", "href":"/projects/"} %}
-{% set cta_secondary = page.meta.cta_secondary or {"label":"Explore Programs", "href":"/programs/"} %}
+{% set hero_title    = page.meta.hero_title    or "Open science grows when we work together." %}
+{% set hero_blurb    = page.meta.hero_blurb    or "A global community connecting people and independent open-source projects to advance science, technology, and shared knowledge." %}
+{% set cta_primary   = page.meta.cta_primary   or {"label":"Explore the Alliance", "href":"/projects/alliance/"} %}
+{% set cta_secondary = page.meta.cta_secondary or {"label":"Discover GSoC", "href":"/programs/external/gsoc/"} %}
 
 {% block header_extra %}
   <link rel="stylesheet" href="/css/home.css">
@@ -32,7 +32,7 @@
     </div>
     <div class="home-fact">
       <strong>2018</strong>
-      <span>supporting open science and open source</span>
+      <span>Active since</span>
     </div>
     <div class="home-fact">
       <strong>15</strong>
@@ -62,37 +62,52 @@
   </section>
 
   <section class="home-focus" aria-labelledby="home-focus-title">
-    <div class="home-section-heading home-feature-row home-feature-row--image-left">
-      <div class="home-feature-row__image" style="--section-image: url('/images/home/Development-bro.png')" aria-hidden="true"></div>
-      <div class="home-feature-row__content">
+    <header class="home-focus-heading">
+      <div>
         <p class="home-kicker">What we do</p>
-        <h2 id="home-focus-title">Open collaboration in practice.</h2>
+        <h2 id="home-focus-title">Find your place in open science.</h2>
       </div>
-    </div>
+      <p>
+        Discover independent projects, take part in open-source collaboration,
+        and explore learning resources through our community and partners.
+      </p>
+    </header>
 
-    <div class="home-focus-list">
-      <a class="home-focus-item" href="/projects/">
-        <span class="home-focus-item__number">01</span>
-        <span class="home-focus-item__body">
-          <strong>Projects</strong>
-          <span>Connecting independent open-source projects through the OSL Alliance, fostering collaboration, visibility, and sustainability.</span>
-        </span>
+    <div class="home-focus-grid">
+      <a class="home-focus-card home-focus-card--projects" href="/projects/alliance/">
+        <div class="home-focus-card__media">
+          <span class="home-focus-card__label">01 · Projects</span>
+          <img src="/images/home/Development-bro.png" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="home-focus-card__body">
+          <h3>OSL Alliance</h3>
+          <p>A network of independent open-source projects growing through collaboration, visibility, and shared knowledge.</p>
+          <span class="home-focus-card__action">Explore the Alliance <span aria-hidden="true">→</span></span>
+        </div>
       </a>
 
-      <a class="home-focus-item" href="/programs/">
-        <span class="home-focus-item__number">02</span>
-        <span class="home-focus-item__body">
-          <strong>Programs</strong>
-          <span>Participating in external programs such as Google Summer of Code, supporting meaningful, long-term open-source contributions.</span>
-        </span>
+      <a class="home-focus-card home-focus-card--programs" href="/programs/external/gsoc/">
+        <div class="home-focus-card__media">
+          <span class="home-focus-card__label">02 · External programs</span>
+          <img src="/images/home/undraw_Pair_programming_re_or4x.png" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="home-focus-card__body">
+          <h3>Google Summer of Code</h3>
+          <p>Discover OSL's participation in Google's program and connect with projects committed to meaningful open-source contributions.</p>
+          <span class="home-focus-card__action">Discover our participation <span aria-hidden="true">→</span></span>
+        </div>
       </a>
 
-      <a class="home-focus-item" href="/learning/">
-        <span class="home-focus-item__number">03</span>
-        <span class="home-focus-item__body">
-          <strong>Learning</strong>
-          <span>Supporting accessible education and open learning through our collaboration with FreeCampus.</span>
-        </span>
+      <a class="home-focus-card home-focus-card--learning" href="/learning/">
+        <div class="home-focus-card__media">
+          <span class="home-focus-card__label">03 · Learning</span>
+          <img src="/images/home/Teacher-bro.png" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="home-focus-card__body">
+          <h3>Learning with FreeCampus</h3>
+          <p>Explore accessible education and open learning resources through our collaboration with FreeCampus.</p>
+          <span class="home-focus-card__action">Explore learning <span aria-hidden="true">→</span></span>
+        </div>
       </a>
     </div>
   </section>
@@ -101,13 +116,16 @@
     <div class="home-split__image" style="--split-image: url('/images/home/International cooperation-bro.png')" aria-hidden="true"></div>
     <div class="home-split__content">
       <p class="home-kicker">Our approach</p>
-      <h2>Collaboration, belonging, and public work.</h2>
+      <h2>Good things happen when people connect.</h2>
       <p>
-        OSL is not just a list of projects. It is a place where people can ask
-        questions, receive review, practice collaboration, and build a public
-        record of meaningful contributions.
+        Meet people who share your curiosity. Through online and in-person
+        events, community conversations, and open collaboration, we learn from
+        one another and build lasting relationships.
       </p>
-      <a class="home-link" href="/about/">Learn more about OSL</a>
+      <div class="home-inline-links">
+        <a class="home-link" href="/about/">Learn more about OSL</a>
+        <a class="home-link" href="/blog/">Read community updates</a>
+      </div>
     </div>
   </section>
 
@@ -157,8 +175,8 @@
       <h2>Connect, collaborate, and contribute.</h2>
     </div>
     <div class="home-actions">
-      <a class="home-button home-button--primary" href="/programs/">Explore programs</a>
-      <a class="home-button home-button--secondary" href="/discord/">Join Discord</a>
+      <a class="home-button home-button--primary" href="/discord/">Join our community</a>
+      <a class="home-button home-button--secondary" href="/projects/">Explore projects</a>
     </div>
   </section>
 </div>
