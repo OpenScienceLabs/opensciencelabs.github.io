@@ -210,7 +210,8 @@
 }
 
 .home-statement,
-.home-focus,
+.home-experience,
+.home-milestones,
 .home-partners,
 .home-cta{
   padding-block: clamp(3rem, 7vw, 6rem);
@@ -231,7 +232,8 @@
 
 .home-statement h2,
 .home-section-heading h2,
-.home-focus-heading h2,
+.home-experience-heading h2,
+.home-milestones-heading h2,
 .home-feature-row h2,
 .home-split h2,
 .home-cta h2{
@@ -252,7 +254,8 @@
 }
 
 .home-feature-row__content > h2 + p:not(.home-kicker),
-.home-split__content > h2 + p:not(.home-kicker){
+.home-split__content > h2 + p:not(.home-kicker),
+.home-split__content > p:not(.home-kicker) + p{
   margin-top: 1.25rem;
 }
 
@@ -298,151 +301,147 @@
   border-left: .45rem solid var(--home-accent);
 }
 
-.home-focus-heading{
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, .7fr);
-  gap: clamp(1rem, 4vw, 3.5rem);
-  align-items: end;
-  margin-bottom: clamp(1.8rem, 4vw, 3rem);
+.home-experience-heading{
+  max-width: 900px;
+  margin: 0 0 clamp(2rem, 4vw, 3.5rem);
 }
 
-.home-focus-heading > p{
-  max-width: 44ch;
-  margin: 0;
+.home-experience-heading h2{
+  max-width: 17ch;
+  line-height: 1.03;
+}
+
+.home-experience-heading > p:not(.home-kicker),
+.home-milestones-heading > p{
+  max-width: 64ch;
+  margin: 1.2rem 0 0;
   color: var(--home-text);
-  font-size: clamp(1.05rem, 1.55vw, 1.2rem);
+  font-size: clamp(1.05rem, 1.55vw, 1.25rem);
   line-height: 1.75;
 }
 
-.home-focus-grid{
+.home-experience-layout{
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(.85rem, 2vw, 1.5rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, .94fr);
+  gap: clamp(1.6rem, 4vw, 3.5rem);
+  align-items: center;
 }
 
-.home-focus-card{
-  --card-accent: #087fa8;
-  --card-wash: #e2f2fa;
-  position: relative;
-  display: flex;
-  flex-direction: column;
+.home-network{
   min-width: 0;
-  overflow: hidden;
-  border: 1px solid var(--home-line);
-  border-top: .3rem solid var(--card-accent);
-  border-radius: 0 0 .5rem .5rem;
-  background: var(--home-paper);
-  color: var(--home-ink);
-  box-shadow: var(--shadow-card);
-  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
-}
-
-.home-focus-card--programs{
-  --card-accent: #ffaa00;
-  --card-wash: #fff3d8;
-}
-
-.home-focus-card--learning{
-  --card-accent: #8a7dff;
-  --card-wash: #eeebff;
-}
-
-.home-focus-card:hover{
-  transform: translateY(-5px);
-  border-color: var(--card-accent);
-  box-shadow: var(--shadow-soft);
-  color: var(--home-ink);
-}
-
-.home-focus-card__media{
-  display: flex;
-  flex-direction: column;
-  gap: .65rem;
-  aspect-ratio: 16 / 10;
-  min-height: 0;
-  padding: 1rem 1.2rem .65rem;
+  margin: 0;
+  padding: clamp(.7rem, 2vw, 1.6rem);
+  border: 1px solid #244760;
+  border-top: .3rem solid var(--home-accent);
+  border-radius: .35rem;
   background:
-    radial-gradient(ellipse at 74% 85%, rgba(255,255,255,.55), transparent 70%),
-    var(--card-wash);
+    radial-gradient(ellipse at center, rgba(48,112,149,.26), transparent 72%),
+    linear-gradient(135deg, #112b44, #0b182a);
+  box-shadow: var(--shadow-soft);
 }
 
-.home-focus-card__label{
+.home-network__diagram{
   display: block;
-  flex: 0 0 auto;
-  color: #26384a;
-  font-size: .72rem;
-  font-weight: 800;
-  letter-spacing: .08em;
-  line-height: 1.35;
-  text-transform: uppercase;
-}
-
-.home-focus-card__media img{
-  display: block;
-  flex: 1 1 0;
   width: 100%;
-  min-height: 0;
-  height: 0;
+  height: auto;
   margin: 0;
-  object-fit: contain;
-  object-position: center;
 }
 
-.home-focus-card__body{
-  display: flex;
-  flex: 1 1 auto;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: .85rem;
-  padding: clamp(1.15rem, 2.2vw, 1.65rem);
+.home-network figcaption{
+  margin: .25rem 0 .6rem;
+  color: #d4e6f1;
+  font-size: .9rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
 }
 
-.home-focus-card h3{
-  margin: 0;
+.home-experience-stories{
+  display: grid;
+  border-left: 1px solid var(--home-line);
+  padding-left: clamp(1.1rem, 2vw, 1.8rem);
+}
+
+.home-experience-story{
+  position: relative;
+  min-width: 0;
+  padding: 1.1rem 0 1.2rem;
+  border-bottom: 1px solid var(--home-line);
+}
+
+.home-experience-story:first-child{
+  padding-top: 0;
+}
+
+.home-experience-story:last-child{
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.home-experience-story::before{
+  position: absolute;
+  top: 1.7rem;
+  left: calc(-1 * clamp(1.1rem, 2vw, 1.8rem) - .35rem);
+  width: .65rem;
+  height: .65rem;
+  border: 2px solid var(--home-paper);
+  border-radius: 50%;
+  background: var(--home-accent-2);
+  content: "";
+}
+
+.home-experience-story:first-child::before{
+  top: .6rem;
+}
+
+.home-experience-story:nth-child(even)::before{
+  background: var(--home-accent);
+}
+
+.home-experience-story h3{
+  margin: 0 0 .4rem;
   color: var(--home-ink);
-  font-size: clamp(1.55rem, 2.6vw, 2.15rem);
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
   font-weight: 800;
-  letter-spacing: -.045em;
-  line-height: 1.13;
-  text-wrap: balance;
+  letter-spacing: -.035em;
+  line-height: 1.25;
 }
 
-.home-focus-card__body p{
+.home-experience-story p{
   margin: 0;
   color: var(--home-text);
   font-size: 1rem;
-  line-height: 1.65;
+  line-height: 1.7;
 }
 
-.home-focus-card__action{
-  display: flex;
-  width: 100%;
-  align-items: center;
-  justify-content: space-between;
-  gap: .75rem;
-  margin-top: auto;
-  padding-top: 1rem;
-  border-top: 1px solid var(--home-line);
+.home-experience-story a,
+.home-editorial .home-link{
   color: var(--home-accent-2);
-  font-size: .95rem;
-  font-weight: 800;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
 }
 
-.home-focus-card__action span{
-  flex: 0 0 auto;
-  font-size: 1.3rem;
-  line-height: 1;
-  transition: transform .2s ease;
+.home-experience-story a:hover,
+.home-editorial .home-link:hover{
+  text-decoration-thickness: .15em;
 }
 
-.home-focus-card:hover .home-focus-card__action span{
-  transform: translateX(3px);
+.home-milestones-heading{
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .7fr);
+  align-items: end;
+  gap: clamp(1rem, 4vw, 3rem);
+  margin-bottom: 1.6rem;
 }
 
-.home-inline-links{
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 1.5rem;
+.home-milestones-heading h2{
+  font-size: clamp(1.85rem, 3.7vw, 3.25rem);
+  line-height: 1.05;
+}
+
+.home-milestones .home-facts{
+  border: 1px solid var(--home-line);
 }
 
 .home-split{
@@ -601,6 +600,14 @@
   color: #fff;
 }
 
+.home-cta p:not(.home-kicker){
+  max-width: 62ch;
+  margin: 1rem 0 0;
+  color: rgba(255,255,255,.85);
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
 .home-cta .home-kicker{
   color: color-mix(in oklab, var(--home-accent) 60%, #fff);
 }
@@ -686,23 +693,15 @@ html[data-mode="dim"] .home-logo-grid img,
   }
 }
 
-@media (max-width: 820px){
-  .home-focus-heading{
+@media (max-width: 900px){
+  .home-experience-layout,
+  .home-milestones-heading{
     grid-template-columns: 1fr;
   }
 
-  .home-focus-grid{
-    grid-template-columns: 1fr;
-  }
-
-  .home-focus-card{
-    display: grid;
-    grid-template-columns: minmax(0, .82fr) minmax(0, 1fr);
-  }
-
-  .home-focus-card__media{
-    aspect-ratio: auto;
-    min-height: 215px;
+  .home-network{
+    width: min(100%, 560px);
+    justify-self: center;
   }
 }
 
@@ -718,19 +717,24 @@ html[data-mode="dim"] .home-logo-grid img,
 
   .home-hero__copy,
   .home-statement,
-  .home-focus,
+  .home-experience,
+  .home-milestones,
   .home-partners,
   .home-cta{
     padding-inline: 1rem;
   }
 
-  .home-focus-card{
-    display: flex;
+  .home-experience-heading h2{
+    font-size: clamp(2rem, 8vw, 3rem);
   }
 
-  .home-focus-card__media{
-    aspect-ratio: 16 / 10;
-    min-height: 0;
+  .home-network{
+    padding: .45rem;
+  }
+
+  .home-network figcaption{
+    padding-inline: .5rem;
+    font-size: .78rem;
   }
 
   .home-facts,
@@ -786,15 +790,11 @@ html[data-mode="dim"] .home-logo-grid img,
 }
 
 @media (prefers-reduced-motion: reduce){
-  .home-button,
-  .home-focus-card,
-  .home-focus-card__action span{
+  .home-button{
     transition: none;
   }
 
-  .home-button:hover,
-  .home-focus-card:hover,
-  .home-focus-card:hover .home-focus-card__action span{
+  .home-button:hover{
     transform: none;
   }
 }

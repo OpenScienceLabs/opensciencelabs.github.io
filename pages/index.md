@@ -56,29 +56,33 @@ initiatives:
       color-type: success
 ---
 
-Open Science Labs connects people and open-source projects to advance open
-science through collaboration and community engagement.
+# We grow by building together.
 
-## Projects
+Every conversation, every shared discovery, and every contribution can help us
+grow. Open Science Labs brings people and open-source projects together to
+advance science and technology through open collaboration.
 
-The [OSL Alliance](projects/alliance/index.md) brings independent open-source
-projects together to foster collaboration, visibility, and sustainability.
+## The OSL experience
 
-## Programs
+Connect across borders through our [community](discord/index.md). Stay curious,
+learn in the open, and practice
+[open collaboration](programs/guides/contribution/index.md). Create things
+together, share knowledge, and help others grow.
 
-We participate in external programs such as
-[Google Summer of Code](programs/external/gsoc/index.md), supporting meaningful,
-long-term open-source contributions.
+The [OSL Alliance](projects/alliance/index.md) and our participation in
+[Google Summer of Code](programs/external/gsoc/index.md) are ways to practice
+collaboration, not the only reasons to contribute. Discover the experiences and
+work of our community in the [blog](blog/index.md).
 
-## Learning
+## Small habits shape who we become
 
-Our [collaboration with FreeCampus](learning/index.md) connects people with
-accessible education and open learning resources.
+Over time, small improvements in communication, curiosity, technical skills,
+and relationships can have a lasting impact. Growth is about finding a rhythm
+we can sustain and helping one another move forward. Explore the
+[OSL Formula](about/formula/index.md#small-habits-lasting-impact).
 
-## Community
+## Start wherever you are
 
-We share updates through our [blog](blog/index.md), connect through our
-[community channels](discord/index.md), and take part in online and in-person
-events. Learn more [about Open Science Labs](about/index.md), our
-[Formula](about/formula/index.md), and our
-[partnerships](partnership/index.md).
+You do not need to apply to a program to become part of our community. Bring
+your curiosity, [connect with others](discord/index.md), and
+[explore our projects](projects/list/index.md).
