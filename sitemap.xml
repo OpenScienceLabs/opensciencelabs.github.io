@@ -351,6 +351,11 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
+         <loc>https://opensciencelabs.org/projects/alliance/coordinator/</loc>
+         <lastmod>2026-12-13</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
          <loc>https://opensciencelabs.org/projects/list/</loc>
          <lastmod>2026-12-13</lastmod>
          <changefreq>daily</changefreq>
