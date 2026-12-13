@@ -131,7 +131,7 @@ projects:
     type: alliance
     maintainer_name: Ivan Ogasawara
     maintainer_email: ivan.ogasawara@gmail.com
-    url: https://github.com/sugar-org/sugar
+    url: https://github.com/sciops-org/sugar
     communication_channel:
       provider: discord
       url: https://opensciencelabs.org/discord
@@ -144,7 +144,7 @@ projects:
     type: alliance
     maintainer_name: Sai Sanjay
     maintainer_email: sanjay@nullvijayawada.org
-    url: https://sugar-org.github.io/swarm-external-secrets/
+    url: https://github.com/sciops-org/swarm-external-secrets
     communication_channel:
       provider: discord
       url: https://opensciencelabs.org/discord
