@@ -38,9 +38,17 @@ ask for explanations, explore concepts, understand error messages, compare
 approaches, or locate relevant documentation. Verify the answers against the
 software, its documentation, and other reliable sources.
 
-You may also use spelling and grammar assistance or translation of your own text
-where the project's policy permits it. Review the result yourself and preserve
-your meaning, technical reasoning, and personal voice.
+Where the project's policy permits it, you may use AI to get feedback on your
+own ideas and drafts, improve clarity, or assist with spelling, grammar, and
+translation. You may also use AI to help organize and refine experience and
+progress reports based on your own notes and actual work. Review the result
+yourself and preserve your meaning, technical reasoning, and personal voice.
+
+In line with Google's
+[official GSoC FAQ](https://developers.google.com/open-source/gsoc/faq), write
+your own GSoC proposal. Use AI for learning, feedback, and language assistance
+where permitted, not to write the proposal or develop its technical plan for
+you.
 
 AI-generated or AI-modified code, tests, documentation, and other submitted
 technical artifacts are allowed **only when the project explicitly permits that
@@ -51,10 +59,23 @@ especially for the core project logic.
 
 ## What Is Not Allowed?
 
-- Do not use AI to draft or rewrite the substantive content of a GSoC proposal,
-  newcomer experience report, or personal progress report. These must reflect
-  your own work, observations, reasoning, and plans. Language assistance as
-  described above does not authorize AI to write them for you.
+We encourage you to think about why you are participating in GSoC. The program
+is an opportunity to develop skills, explore ideas, build relationships, and
+make meaningful contributions. Use AI in ways that help you become a more
+capable and independent contributor, rather than in ways that take those
+opportunities away from you.
+
+Before submitting your work, ask yourself: What did I learn? Which decisions did
+I make? Can I explain, verify, and improve this work myself? Does it reflect my
+actual experience and understanding?
+
+- Do not submit AI-generated work as a substitute for your own involvement.
+  Copying and pasting generated code, reports, or other content without
+  meaningful human review, critical thinking, or appropriate verification is
+  not acceptable. When AI assistance is permitted, actively engage with the
+  problem, question the output, refine it where needed, and test code
+  thoroughly. Your work should reflect your own reasoning, experience, and
+  decisions, regardless of how much assistance you received.
 - Do not submit code, tests, explanations, or documentation you cannot
   independently explain, verify, and maintain.
 - Do not use agents to automatically open issues or pull requests, post review

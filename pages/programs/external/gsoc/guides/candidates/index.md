@@ -239,8 +239,9 @@ chosen project before using AI tools. Sub-organizations may establish stricter
 rules, including a complete prohibition.
 
 AI can support learning, but it must not replace your understanding or
-experience. Write your own proposal and experience report, independently verify
-any permitted AI-assisted work, and disclose material assistance as required.
+experience. Write your own proposal and base experience reports on your actual
+work and observations. Independently verify any permitted AI-assisted work and
+disclose material assistance as required.
 
 If you are unsure whether a particular use is permitted, ask the maintainers
 before proceeding.
@@ -355,8 +356,9 @@ agrees to support it.
 ### 6. Can I use AI to write code, reports, or my proposal?
 
 Follow the [OSL GSoC AI Policy](../../ai-policy/index.md) and the project's own
-rules. Write your own proposals and experience reports. Technical generation
-requires explicit project permission; disclose and verify permitted assistance.
+rules. Write your own proposal. Reports must reflect your actual work and
+observations, even when AI helps you refine them. Technical generation requires
+explicit project permission; disclose and verify permitted assistance.
 
 ### 7. What if I find many problems or have many ideas for improvements?
 
