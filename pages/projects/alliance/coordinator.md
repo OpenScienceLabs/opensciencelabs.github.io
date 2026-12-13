@@ -76,6 +76,67 @@ Record a **short, evidence-backed significance assessment** in the application i
 
 These practices are adapted to OSL's broader, language-agnostic Alliance from the software significance and statement-of-need principles used by [JOSS](https://joss.readthedocs.io/en/latest/review_criteria.html), the research-workflow and quality focus of [pyOpenSci](https://www.pyopensci.org/software-peer-review/about/package-scope.html), and rOpenSci's [scope, overlap, and maintenance considerations](https://devguide.ropensci.org/softwarereview_policies.html). **OSL is not a journal or a certification body**; it does not require a software paper, scholarly citations, minimum adoption, a particular package ecosystem, or a fixed development age.
 
+## Using the Alliance application bot
+
+The [Alliance Requests repository](https://github.com/OpenScienceLabs/alliance-requests/issues) provides an **Affiliation bot** (the historical workflow name, still used for Alliance applications). The bot acknowledges new requests, gathers a limited sample of public repository evidence, and publishes an **AI-assisted preliminary project review**. It helps the coordinator prioritize questions and gaps; **it never approves or declines membership, closes the issue, or changes decision labels automatically**.
+
+### 1. Read a new application and its automated report
+
+1. Open the [application issues](https://github.com/OpenScienceLabs/alliance-requests/issues) and locate the newly submitted `type: affiliation-request` issue. Older issues titled `Incubation application:` may also be recognized.
+2. The intake workflow normally applies `type: affiliation-request` and `status: needs-triage` where needed and posts an initial acknowledgment. Confirm the application has been detected and the [Affiliation bot workflow](https://github.com/OpenScienceLabs/alliance-requests/actions) completed.
+3. Find the bot's preliminary review comment. Read its **summary**, strengths, priority concerns, and **Your follow-up checklist**. Expand **Detailed findings, evidence, and review scope** to inspect the twelve rubric areas, evidence links, scope limitations, and tasks reserved for human reviewers.
+4. Compare the bot's observations against the actual application and repository. **Missing or inaccessible evidence means unknown, not necessarily a failed requirement**. A bot's `ready_for_human_review` assessment means there is enough evidence for a human to investigate, **not** that the project is ready to join OSL.
+5. Move the issue to `status: in-review` when beginning the human assessment, removing an outdated conflicting status label. Leave a concise human comment identifying the next steps and any questions.
+
+The preliminary report samples repository files and metadata, recent commit summaries, issues, releases, and CI. It **does not** independently run project software, inspect all source code, trace full development cycles, or validate scientific claims. The coordinator must make the deeper assessment described above, seeking specialist advice when appropriate.
+
+### 2. Request a fresh bot review
+
+To update the preliminary report after an applicant provides new evidence or changes their repository:
+
+- **Using labels:** On an open, recognized application issue, add `status: needs-triage`. If it is already present, **remove it and then re-add it** to trigger a new preliminary evaluation. Ensure the issue carries `type: affiliation-request` or a recognized application title. Remove conflicting status labels as appropriate; the bot does not reconcile them for you.
+- **Using GitHub Actions:** In the [Alliance Requests Actions tab](https://github.com/OpenScienceLabs/alliance-requests/actions), open **Affiliation bot → Run workflow**, select the repository's default branch, and enter the **issue number**. This is useful when you do not want to change status labels.
+
+**Editing the application issue alone is not sufficient to rerun the AI review**: edits may trigger intake, but not a fresh preliminary evaluation. The bot refreshes its existing review comment rather than creating a second full report, and it adds a short notification linking to the updated assessment. Read the latest report before continuing with human evaluation.
+
+If no new report appears, check the workflow run and its logs or summary. A missing `OPENAI_API_KEY`, provider or quota problem, malformed response, repository access failure, or permissions error can prevent a successful evaluation. A failed run leaves the previous public review in place, so **check the report date/revision** rather than assuming it is current. Ask a repository maintainer to resolve configuration or automation errors; do not paste secrets into issues or Discord.
+
+### 3. Use labels consistently
+
+Labels communicate *human workflow state*, not the AI's membership recommendation.
+
+| Label | Coordinator action |
+| --- | --- |
+| `type: affiliation-request` | Identifies the application and enables intake/review routing. |
+| `status: needs-triage` | Requests initial screening or explicitly triggers a fresh bot review when added. |
+| `status: in-review` | Human reviewer is assessing project evidence and fit. |
+| `status: needs-info` | Waiting for specific applicant answers or requested changes; post a clear checklist. |
+| `status: approved` | Use **only after an authorized human approval** and decision comment. |
+| `status: declined` | Use after an authorized human decision with respectful, specific reasons. |
+| `status: paused` / `status: at-risk` | Used when an existing member's participation or maintenance requires follow-up. |
+| `status: removed` / `status: reactivated` | Record authorized membership changes after the relevant process. |
+| `decision: accepted` / `decision: declined` / `decision: deferred` | Record the corresponding **human decision**, not a bot finding. |
+| `check: license`, `check: code-of-conduct`, `check: maintenance`, `check: links`, `check: security`, `check: metadata` | Flag concrete issues needing reviewer attention. |
+| `priority: low`, `priority: medium`, `priority: high` | Help organize the review queue; priority is not a quality score. |
+
+Other labels, including `check: acknowledgement`, `check: gsoc-readiness`, and `bot: stale`, are documented in the [repository's label reference](https://github.com/OpenScienceLabs/alliance-requests/blob/main/docs/labels.md). **GSoC readiness is separate from Alliance admission** and must not become an entry requirement.
+
+Use **one appropriate active status** rather than accumulating contradictory labels. The bot may add routine intake labels but **does not choose final statuses or decisions**. Pair final status and decision labels with a human comment explaining the outcome and the next steps.
+
+### 4. Handle applications awaiting responses
+
+When requesting information, use `status: needs-info` and explain precisely what is missing, why it matters, and how to demonstrate a satisfactory change. After the applicant responds, move the issue back to review and request a new bot evaluation if refreshed public evidence would help.
+
+The optional stale-reminder automation is **disabled by default** unless the repository enables it. When enabled, it may remind applicants after about **30 days** of inactivity on open issues with `type: affiliation-request` and `status: needs-info`; it adds `bot: stale` but **does not close applications**. Follow up with reasonable discretion rather than treating a bot reminder as grounds for automatic rejection.
+
+### 5. Use maintenance automation for existing members
+
+The separate **Maintenance** workflow supports manual project-health checks and reminders. Scheduled quarterly health checks are **opt-in** and require an enabled configuration and a populated project registry; do not assume they run automatically.
+
+A health report checks signals such as repository reachability, license, Code of Conduct, links, and activity, but does not make membership decisions or remove directory entries. When concerns arise, use the available **maintenance-review, removal-review, or reactivation-request** issue types, contact maintainers, document the evidence, and allow an appropriate opportunity to respond.
+
+For full operational details, consult the repository's [Bot Workflows](https://github.com/OpenScienceLabs/alliance-requests/blob/main/docs/bot-workflows.md), [Reviewer Guide](https://github.com/OpenScienceLabs/alliance-requests/blob/main/docs/reviewer-guide.md), and [Labels](https://github.com/OpenScienceLabs/alliance-requests/blob/main/docs/labels.md) documents. These remain the source of truth if automation details change.
+
 ### 3. Give helpful feedback and make a fair decision
 
 Use the application issue as the durable record for substantive feedback and outcomes. Explain what the project already does well, distinguish **blocking requirements** from optional improvements, and link to specific evidence where possible.
