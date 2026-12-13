@@ -55,10 +55,10 @@
       "name": "Sugar",
       "description": "Sugar simplifies the usage of containers and container stacks for reproducible development workflows.",
       "webpageUrl": {
-        "url": "https://sugar-org.github.io/sugar/"
+        "url": "https://github.com/sciops-org/sugar"
       },
       "repositoryUrl": {
-        "url": "https://github.com/sugar-org/sugar"
+        "url": "https://github.com/sciops-org/sugar"
       },
       "licenses": ["spdx:BSD-3-Clause"],
       "tags": ["devops", "cloud", "developer-tools"]
@@ -71,7 +71,7 @@
         "url": "http://docs.makim.org/"
       },
       "repositoryUrl": {
-        "url": "https://github.com/makim-org/makim"
+        "url": "https://github.com/sciops-org/makim"
       },
       "licenses": ["spdx:BSD-3-Clause"],
       "tags": ["developer-tools", "devops", "development"]
