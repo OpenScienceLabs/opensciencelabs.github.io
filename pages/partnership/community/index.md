@@ -178,6 +178,52 @@ learning, inclusivity, accessibility, ethical responsibility, community
 empowerment, sustainability, and constructive communication. You can learn more
 about these principles in the [Open Science Labs Formula](/about/formula/).
 
+## Independent organization and OSL support
+
+**Community initiatives are independently led activities, not official OSL
+events or programs.** The named organizers are solely responsible for planning,
+delivering, funding, communicating about, and managing their activities,
+including registrations and participant arrangements. OSL may recognize,
+connect, list, and amplify an initiative that aligns with its values, but this
+does not mean OSL organizes or guarantees it.
+
+### Communication, promotion, and branding
+
+- Organizers prepare and **publish announcements through their own accounts
+  and channels**. OSL may choose to repost or share them, rather than publish
+  every community activity directly through OSL's accounts.
+- Promotional materials must clearly name the independent organizer as the
+  responsible party. Descriptions must not imply that OSL is the organizer,
+  sponsor, operator, or guarantor unless separately and explicitly agreed.
+- When the OSL logo is used with permission, place it in a **Thanks** or
+  **Supporters** section alongside other supporting communities' logos, rather
+  than presenting it as the event organizer's logo.
+- Listing an initiative does not grant access to OSL social media accounts or
+  authority to make commitments on OSL's behalf.
+- Any request for official co-organization, funding, OSL account access, or
+  exceptional branding needs prior authorization from the Executive Director.
+
+**Suggested acknowledgment:** “This activity is independently organized by
+[organizer]. Open Science Labs supports its visibility through the Community
+Initiatives Program; responsibility for planning and delivery remains with
+the organizer.”
+
+These boundaries help the program remain accurate and sustainable as the number
+of community initiatives grows.
+
+### Current listings and review
+
+Organizers should keep participation links and activity information accurate
+and notify OSL when an initiative changes or ends. The volunteer coordinator
+periodically checks listings, approximately **every three months**, and may
+request an update before archiving or removing inactive opportunities.
+Completed events can be moved to past activities where useful; accessible
+evergreen resources need not be removed merely because they do not run
+regular sessions.
+
+See the [Community Initiatives Coordinator role](coordinator.md) for the
+review and maintenance process.
+
 ## Participation expectations
 
 Every opportunity listed here should provide clear information about the target
