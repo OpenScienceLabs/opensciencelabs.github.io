@@ -23,9 +23,6 @@ teams:
         github_url: "https://github.com/xmnlab"
         github_sponsor: "https://github.com/sponsors/xmnlab/button"
 
-
-
-
       - name: Anavelyz Perez
         bio: |
           Statistician and data analyst proficient in Python and R, currently
