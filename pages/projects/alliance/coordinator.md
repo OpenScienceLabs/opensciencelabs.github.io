@@ -57,6 +57,25 @@ Apply standards **proportionately**. A small, well-run project can be excellent.
 
 **Meeting minimum checks does not guarantee acceptance.** When a project has weak substance, unclear value, poor maintenance, or little credible commitment to collaboration, describe the concern with evidence and request improvements or recommend declining it. Avoid unsupported subjective judgments; explain what would demonstrate readiness.
 
+### Evaluating project relevance and significance
+
+**Relevance is a reasoned judgment, not a popularity contest or a bot score.** Before completing a full technical review, the coordinator should be able to explain, with supporting evidence, why this project's work is useful to an identifiable audience and why it belongs in the OSL Alliance.
+
+Ask six questions:
+
+1. **Who needs it, and why?** Identify the actual users, research, education, public-interest, or open-source workflows involved. A broad mission statement is not enough; seek one concrete scenario.
+2. **What works today?** Find a representative implemented use case, tutorial, demo, release, or reproducible example. Distinguish usable capabilities from plans and unsupported claims.
+3. **How does it relate to existing tools?** Identify relevant alternatives or adjacent projects. Look for a credible reason for this approach: underserved users, accessibility, different domain requirements, better interoperability, educational purpose, maintenance, or measurable improvements. Novelty is not required; unexplained duplication is a reason to ask questions.
+4. **What evidence supports its value?** Examples of genuine use, external feedback, contributions, integration into workflows, useful documentation, benchmarks, or a compelling demonstrable capability are all valid. Smaller or newer projects may have promising evidence without existing adoption. Stars, download counts, citations, and prestige are **not admission thresholds**.
+5. **Is the work maintainable and accountable?** Inspect whether someone understands the architecture and can explain, operate, test, fix, and evolve the project's core functionality. Evaluate tests and quality processes against risk and maturity, rather than enforcing arbitrary coverage or activity thresholds.
+6. **Why is joining OSL mutually valuable?** Confirm that maintainers understand the Alliance's shared responsibilities and can describe a realistic way to participate beyond simply seeking a logo, promotion, or GSoC opportunities.
+
+For borderline cases, request an example addressing a real user problem, a short comparison with alternatives, or a maintainer walkthrough. Ask a subject-matter expert to review substantive scientific claims when necessary. A publication, citation, prestigious affiliation, or polished AI-generated description does **not** by itself demonstrate value or correctness.
+
+Record a **short, evidence-backed significance assessment** in the application issue: intended audience and need; demonstrated use case; relationship to alternatives; strongest supporting evidence; remaining uncertainties; and human recommendation. Separate observations from maintainer claims and reviewer inferences. Do not assign an automatic numerical relevance score or make AI-generated findings determinative of membership.
+
+These practices are adapted to OSL's broader, language-agnostic Alliance from the software significance and statement-of-need principles used by [JOSS](https://joss.readthedocs.io/en/latest/review_criteria.html), the research-workflow and quality focus of [pyOpenSci](https://www.pyopensci.org/software-peer-review/about/package-scope.html), and rOpenSci's [scope, overlap, and maintenance considerations](https://devguide.ropensci.org/softwarereview_policies.html). **OSL is not a journal or a certification body**; it does not require a software paper, scholarly citations, minimum adoption, a particular package ecosystem, or a fixed development age.
+
 ### 3. Give helpful feedback and make a fair decision
 
 Use the application issue as the durable record for substantive feedback and outcomes. Explain what the project already does well, distinguish **blocking requirements** from optional improvements, and link to specific evidence where possible.
