@@ -27,6 +27,8 @@ Projects should have an OSI-approved open-source license, a public Code of Condu
 
 The Alliance is supported by a volunteer coordinator who helps applicants navigate the review process, ensures that automated checks receive meaningful human follow-up, gives constructive feedback, and maintains the member directory. Our goal is a timely and fair process that welcomes **relevant, well-maintained projects**, rather than approving every submission.
 
+Reviewers assess not just license and policy requirements but also **the project's actual usefulness**: who it serves, what software works today, how it relates to alternatives, the quality and maintainability of its implementation, and whether its maintainers can contribute meaningfully to OSL. Small and emerging projects are welcome when there is credible evidence of value; popularity, publications, and project size are not admission thresholds.
+
 We aim to acknowledge requests within a few working days and provide an initial review within approximately one week. For applications ready for human review, we aim to communicate a decision or specific next steps within **one to two weeks**, allowing additional time when maintainers need to make improvements or specialist advice is required.
 
 Read the [Alliance Coordinator guide](coordinator.md) for review standards, workflow, expectations, and ongoing member care.
