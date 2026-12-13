@@ -281,6 +281,11 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
+         <loc>https://opensciencelabs.org/programs/external/gsoc/ai-policy/</loc>
+         <lastmod>2026-12-13</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
          <loc>https://opensciencelabs.org/programs/external/gsoc/guides/candidates/</loc>
          <lastmod>2026-12-13</lastmod>
          <changefreq>daily</changefreq>
