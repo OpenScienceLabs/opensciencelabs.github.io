@@ -8,6 +8,7 @@ import sys
 
 # Some services block automated checks even when the URL works in a browser.
 EXCEPTION_URLS = ("https://www.linkedin.com/",)
+SERVER_ERROR_MIN = 500
 
 
 def main() -> int:
@@ -34,7 +35,12 @@ def main() -> int:
             continue
         if any(exception in url for exception in EXCEPTION_URLS):
             continue
-        if status in (403, 429) or isinstance(status, int) and status >= 500:
+        if isinstance(status, int) and 200 <= status < 300:
+            # Successful responses include 202 Accepted and other 2xx codes.
+            continue
+        if status in (403, 429) or (
+            isinstance(status, int) and status >= SERVER_ERROR_MIN
+        ):
             # Remote services may block bots, rate-limit, or fail temporarily.
             print(f"[WW] Inconclusive remote response ({status}): {url}")
             continue
