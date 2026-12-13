@@ -257,7 +257,7 @@
 </nav>
 
       <!-- ========================= MOBILE OFFCANVAS (Accordion) ========================= -->
-      <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNav" aria-labelledby="offcanvasNavLabel">
+      <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNav" data-bs-theme="dark" aria-labelledby="offcanvasNavLabel">
         <div class="offcanvas-header">
           <h5 class="offcanvas-title" id="offcanvasNavLabel">{{ config.site_name }}</h5>
           <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
@@ -286,18 +286,18 @@
             {% for nav_item in nav %}
               {% if not nav_item.children %}
                 <!-- Single page -->
-                <div class="accordion-item bg-transparent border-0">
-                  <h2 class="accordion-header" id="h-top-{{ loop.index }}">
-                    <a class="nav-link px-0 py-2 {% if nav_item.active %}active{% endif %}"
-                      href="{{ nav_item.url|url }}">{{ nav_item.title }}</a>
-                  </h2>
+                <div class="accordion-item bg-transparent">
+                  <div class="accordion-header">
+                    <a class="nav-link mobile-nav-top {% if nav_item.active %}active{% endif %}"
+                       href="{{ nav_item.url|url }}"{% if nav_item.active %} aria-current="page"{% endif %}>{{ nav_item.title }}</a>
+                  </div>
                 </div>
 
               {% else %}
                 {% set pid = 'p-' ~ loop.index %}
                 <div class="accordion-item bg-transparent">
                   <h2 class="accordion-header" id="h-{{ pid }}">
-                    <button class="accordion-button collapsed" type="button"
+                    <button class="accordion-button mobile-nav-top collapsed{% if nav_item.active %} active{% endif %}" type="button"
                             data-bs-toggle="collapse" data-bs-target="#c-{{ pid }}"
                             aria-expanded="false" aria-controls="c-{{ pid }}">
                       {{ nav_item.title }}

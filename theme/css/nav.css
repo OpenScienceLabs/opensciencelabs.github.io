@@ -135,28 +135,66 @@
 .offcanvas.text-bg-dark{
   background: #0e121a; /* stable dark under blur */
 }
+
+/* The drawer stays dark independently of the site's color mode. */
+#offcanvasNav{
+  --fg: #e7ecf4;
+  --heading: #f8fafc;
+  --muted: #a7b0c0;
+  --brand: #83d8ff;
+}
+
 .offcanvas .accordion{ --bs-accordion-bg: transparent; }
 .offcanvas .accordion-item{ background: transparent; border: 0; }
-.offcanvas .accordion-button{
+
+/* Direct links and accordion buttons are peers, not page headings. */
+#navAccordion > .accordion-item > .accordion-header{
+  margin: 0;
+  padding: 0;
+}
+
+#navAccordion .mobile-nav-top{
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  padding: var(--mobile-link-py) var(--mobile-link-px);
   background: transparent;
   color: var(--fg);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: normal;
+  text-align: left;
   box-shadow: none;
-  padding: var(--mobile-link-py) var(--mobile-link-px);
-  min-height: 42px;
 }
-.offcanvas .accordion-button:not(.collapsed){
-  background: rgba(255,255,255,.06);
-  color: var(--fg);
-}
-.offcanvas .accordion-body{ padding: .25rem 0 .5rem 0; }
-.offcanvas .accordion-body .nav-link{
-  color: var(--fg);
-  padding: var(--mobile-link-py) var(--mobile-link-px);
-  min-height: 42px;
-}
-.offcanvas .accordion-body .nav-link.active,
-.offcanvas .accordion-body .nav-link:hover{
+
+#navAccordion .mobile-nav-top.active,
+#navAccordion .mobile-nav-top:hover,
+#navAccordion .accordion-body .nav-link.active,
+#navAccordion .accordion-body .nav-link:hover{
   color: var(--brand);
+}
+
+#navAccordion .mobile-nav-top:hover,
+#navAccordion .accordion-button:not(.collapsed){
+  background: rgba(255,255,255,.06);
+}
+
+#navAccordion a:focus-visible,
+#navAccordion button:focus-visible{
+  outline: 2px solid var(--brand);
+  outline-offset: -2px;
+}
+
+.offcanvas .accordion-body{ padding: .25rem 0 .5rem 0; }
+#navAccordion .accordion-body .nav-link{
+  color: var(--fg);
+  padding: var(--mobile-link-py) var(--mobile-link-px);
+  min-height: 42px;
+  font-size: .95rem;
+  line-height: 1.4;
 }
 
 /* Back to top */
