@@ -12,7 +12,7 @@
     "opensciencelabs.org"
   ],
   "timezone": "America/La_Paz",
-  "generated_at": "2026-12-12T22:30:18.164823Z",
+  "generated_at": "2026-12-13T01:23:28.136665Z",
   "reporting_period": {
     "start": "2026-11-12",
     "end": "2026-12-11"
@@ -822,16 +822,8 @@
               "value": 401
             },
             {
-              "label": "/opportunities/gsoc/project-ideas/",
-              "value": 113
-            },
-            {
               "label": "/projects/",
               "value": 73
-            },
-            {
-              "label": "/opportunities/gsoc/guides/contributor/",
-              "value": 64
             },
             {
               "label": "/projects/list/",
@@ -846,20 +838,28 @@
               "value": 46
             },
             {
-              "label": "/opportunities/guides/contribution/",
-              "value": 45
-            },
-            {
               "label": "/blog/",
               "value": 44
             },
             {
-              "label": "/opportunities/gsoc/",
-              "value": 42
+              "label": "/about/",
+              "value": 40
+            },
+            {
+              "label": "/partnership/community/",
+              "value": 39
+            },
+            {
+              "label": "/about/team/",
+              "value": 33
+            },
+            {
+              "label": "/consulting/",
+              "value": 28
             }
           ],
-          "total": 1616,
-          "other": 687
+          "total": 1127,
+          "other": 322
         }
       }
     },
@@ -1050,20 +1050,8 @@
               "value": 132
             },
             {
-              "label": "/opportunities/gsoc/project-ideas/",
-              "value": 35
-            },
-            {
               "label": "/projects/",
               "value": 25
-            },
-            {
-              "label": "/opportunities/guides/contribution/",
-              "value": 22
-            },
-            {
-              "label": "/opportunities/gsoc/guides/contributor/",
-              "value": 21
             },
             {
               "label": "/blog/typer-a-python-library-for-building-cli-applications/",
@@ -1072,14 +1060,10 @@
             {
               "label": "/discord/",
               "value": 14
-            },
-            {
-              "label": "/opportunities/",
-              "value": 11
             }
           ],
-          "total": 478,
-          "other": 202
+          "total": 320,
+          "other": 133
         }
       }
     },
@@ -2298,14 +2282,6 @@
               "value": 1088
             },
             {
-              "label": "/opportunities/gsoc/project-ideas/",
-              "value": 432
-            },
-            {
-              "label": "/opportunities/gsoc/guides/contributor/",
-              "value": 267
-            },
-            {
               "label": "/projects/",
               "value": 235
             },
@@ -2326,16 +2302,24 @@
               "value": 157
             },
             {
-              "label": "/opportunities/",
-              "value": 117
+              "label": "/about/",
+              "value": 80
             },
             {
-              "label": "/opportunities/gsoc/",
-              "value": 114
+              "label": "/partnership/community/",
+              "value": 79
+            },
+            {
+              "label": "/analytics/",
+              "value": 78
+            },
+            {
+              "label": "/about/team/",
+              "value": 73
             }
           ],
-          "total": 4803,
-          "other": 1863
+          "total": 3381,
+          "other": 1061
         }
       }
     }
