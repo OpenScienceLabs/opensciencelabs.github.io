@@ -70,20 +70,14 @@ nav:
   - Consulting: consulting/index.md
   - About:
       - Overview: "about/index.md"
-      - About OSL:
-          - Overview: "about/index.md"
-          - Contact Us: about/contact/index.md
-          - Our Formula: "about/formula/index.md"
-          - Code Of Conduct: about/coc/index.md
-          - Governance: about/governance/index.md
+      - Contact Us: about/contact/index.md
+      - Our Formula: "about/formula/index.md"
+      - Code Of Conduct: about/coc/index.md
+      - Governance: about/governance/index.md
       - Team: about/team/index.md
       - Fiscal Sponsor: about/fiscal-sponsor/index.md
       - Sponsorship: about/sponsorship/index.md
       - Public Analytics: analytics/index.md
-      - Guidelines:
-          - Overview: about/guidelines/index.md
-          - Articles: about/guidelines/articles/index.md
-          - DEI: about/guidelines/dei/index.md
   - Donate: "donate/index.md"
 
 markdown_extensions:
