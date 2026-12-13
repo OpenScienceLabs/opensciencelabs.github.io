@@ -23,6 +23,28 @@ Publish the organization contact channel, selection timeline, and escalation
 route for candidates and mentors. Use OSL's coordination channels for matters
 across projects and each project's preferred community channel for its work.
 
+## Prepare the GSoC Application
+
+Before applying, confirm that participating projects are active, have released
+software under an OSI-approved license, and have the capacity to mentor.
+Google's mentoring organization guidance expects an established organization
+(at least 18 months old) with at least five active community members. Check the
+applicable umbrella organization requirements in the
+[official GSoC rules](https://summerofcode.withgoogle.com/rules), the
+[official GSoC timeline](https://developers.google.com/open-source/gsoc/timeline),
+and the [Mentor Guide](https://google.github.io/gsocguides/mentor/org-application).
+
+Ensure the public project ideas list is current, with realistic scope, expected
+outcomes, skills, mentors, and community contacts. Verify each project's public
+AI policy or explicit adoption of the mandatory
+[OSL GSoC AI Policy](../../ai-policy/index.md). Include the AI policy link in
+the organization's GSoC profile or contributor guidance, as requested by Google.
+Follow the
+[official ideas list guidance](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list)
+on the number and size of ideas and test all public links before applying.
+Collect evidence of previous GSoC outcomes, including how many past contributors
+remain active, for the organization application.
+
 ## Publish the Selection Framework
 
 Publish common selection criteria, the assessment rubric, and evaluation

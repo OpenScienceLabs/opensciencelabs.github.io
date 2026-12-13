@@ -234,42 +234,17 @@ mentor the work.
 
 ## AI Policy
 
-Each sub-organization defines its own AI policy, which may prohibit AI or
-allow different uses for code, proposals, reports, tests, and documentation.
-Read it first; if it is unclear, ask rather than assume permission. Google's
-official requirements take precedence.
+Read the [OSL GSoC AI Policy](../../ai-policy/index.md) and the policy of your
+chosen project before using AI tools. Sub-organizations may establish stricter
+rules, including a complete prohibition.
 
-AI may help you learn where permitted, but do not let it take away the
-opportunity to develop your own abilities. We want to understand your
-reasoning and potential, not the capabilities of your AI tool.
+AI can support learning, but it must not replace your understanding or
+experience. Write your own proposal and base experience reports on your actual
+work and observations. Independently verify any permitted AI-assisted work and
+disclose material assistance as required.
 
-**These baseline rules apply across OSL's GSoC projects:**
-
-- **Responsibility:** You remain legally responsible for your contributions,
-  including copyright, licensing, attribution, confidentiality, correctness,
-  and maintainability.
-- **Understanding:** **Never submit code you do not understand.** Be able to
-  explain your decisions, dependencies, and limitations and respond to
-  reviews yourself.
-- **Verification:** Independently check generated code, claims, references,
-  examples, and documentation. Run the appropriate tests.
-- **Disclosure:** Where AI-generated code is permitted, you must disclose its
-  use in the PR, explaining what was assisted and how you verified it.
-  Follow the project's format and other disclosure requirements.
-- **Scope and quality:** Remove unrelated changes, unnecessary complexity,
-  redundant comments, and decorative emojis inconsistent with project style.
-- **Meaningful work:** Never mass-produce issues, PRs, proposals, or feedback
-  merely to appear active. Find out what the project actually needs.
-- **Privacy and licensing:** Do not share credentials, confidential or
-  restricted code or data with AI services without authorization. Respect
-  applicable licenses and policies.
-
-Write your own proposals and experience reports based on actual work. AI
-must not replace your reasoning or experience. Disclosure does not make
-prohibited uses acceptable, and writing style alone is not evidence of AI use.
-
-See Google's [AI guidance for GSoC contributors](https://developers.google.com/open-source/gsoc/resources/ai_guidance)
-and OSL's [Coding Tips](../../../../guides/coding-tips/index.md#use-ai-tools-responsibly).
+If you are unsure whether a particular use is permitted, ask the maintainers
+before proceeding.
 
 ## Prepare Your Proposal
 
@@ -380,9 +355,10 @@ agrees to support it.
 
 ### 6. Can I use AI to write code, reports, or my proposal?
 
-Follow the project's AI policy. Disclose permitted code generation, verify
-it, and take responsibility for it. Never submit code you do not understand.
-Base proposals and reports on your own reasoning and experience.
+Follow the [OSL GSoC AI Policy](../../ai-policy/index.md) and the project's own
+rules. Write your own proposal. Reports must reflect your actual work and
+observations, even when AI helps you refine them. Technical generation requires
+explicit project permission; disclose and verify permitted assistance.
 
 ### 7. What if I find many problems or have many ideas for improvements?
 

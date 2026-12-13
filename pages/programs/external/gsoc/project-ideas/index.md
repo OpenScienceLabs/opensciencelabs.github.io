@@ -6,31 +6,30 @@ authors: ["OSL Team"]
 template: single-sidebar.html
 ---
 
-# OSL Project Ideas for GSoC 2026
+# OSL Project Ideas for GSoC
 
-> - **Note 1:** This is the list of projects we intend to propose for **GSoC
->   2026** (subject to change).
+## GSoC 2027
 
-Welcome to the Open Science Labs (OSL) project ideas page for Google Summer of
-Code 2026. As an umbrella organization, OSL hosts links to the ideas pages of
-each member organization. You can explore these projects here.
+Open Science Labs is preparing its mentoring organization application for GSoC
+2027. The list of proposed projects and their ideas is being prepared.
+Participation is not confirmed until Google announces the accepted mentoring
+organizations.
 
-At OSL, we've assembled a selection of project ideas that not only embody our
-mission but also provide enriching experiences for student and newcomers
-open-source developpers. These projects cover a variety of topics and
-technologies, catering to diverse interests. Below, we've outlined some
-potential project ideas we're considering for GSoC. We believe these projects
-provide students with a valuable chance to engage with open-source efforts and
-develop their skills under the mentorship of seasoned professionals.
+Affiliated projects planning to participate should prepare their ideas using the
+[project idea template](../templates/project-ideas.md), confirm mentor
+availability, and publish a project-specific AI policy or explicitly adopt the
+[OSL GSoC AI Policy](../ai-policy/index.md) with any additional rules. Contact
+<team@opensciencelabs.org> for coordination.
 
-This page details the sub-organizations available for GSoC 2026 participants.
-Applicants are welcome to reach out to us on our
-[Discord](https://opensciencelabs.org/discord).
+Candidates can read the
+[Contributor Candidates Guide](../guides/candidates/index.md) and
+[AI Policy](../ai-policy/index.md) to prepare. Use each project's preferred
+communication channel for technical discussions.
 
-## Sub-Organizations
+## GSoC 2026 Project Ideas (Archive)
 
-_Note: Each organization includes a designated list of mentors. Please get in
-touch with them directly if you have any inquiries._
+The list below is preserved from the 2026 edition for reference. These entries
+do not establish participation, mentor availability, or project ideas for 2027.
 
 ### Alpha One Labs
 

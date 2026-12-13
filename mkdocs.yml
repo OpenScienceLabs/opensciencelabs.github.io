@@ -54,6 +54,7 @@ nav:
           - Overview: programs/external/index.md
           - Google Summer of Code: "programs/external/gsoc/index.md"
           - Project Ideas: "programs/external/gsoc/project-ideas/index.md"
+          - AI Policy: "programs/external/gsoc/ai-policy/index.md"
           - "Guides Overview": "programs/external/gsoc/guides/contributor/index.md"
           - "Organization Admins Guide": "programs/external/gsoc/guides/organization-admins/index.md"
           - "Mentors Guide": "programs/external/gsoc/guides/mentors/index.md"

@@ -44,6 +44,8 @@ After selection, follow the guidance on
 
 ## Shared Guidance
 
+- [GSoC AI Policy](../../ai-policy/index.md): mandatory AI usage requirements
+  for candidates and contributors across the OSL umbrella.
 - [Contribution Guidelines](../../../../guides/contribution/index.md): community
   engagement, task coordination, and reviews.
 - [Coding Tips](../../../../guides/coding-tips/index.md): readable code, focused

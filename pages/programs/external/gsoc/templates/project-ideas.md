@@ -8,6 +8,17 @@ template: single-sidebar.html
 
 # GSoC Project Idea Template
 
+Publish your project's AI policy or explicitly adopt the
+[OSL GSoC AI Policy](../ai-policy/index.md) with any additional rules. Include
+the applicable policy and preferred communication channel in each project idea.
+
+Follow the
+[official ideas list guidance](https://google.github.io/gsocguides/mentor/defining-a-project-ideas-list).
+Describe the need and motivation in a few sentences. Define outcomes and
+appropriate scope, but leave implementation planning to the candidate. Consider
+the project's AI policy when estimating scope, and offer optional stretch goals
+where useful.
+
 <div class="alert alert-info" role="alert">
   <strong>Instructions:</strong>
   <ul>
@@ -41,7 +52,7 @@ template: single-sidebar.html
 
 ### Abstract
 
-{{ ABSTRACT }}
+{{ TWO OR THREE SENTENCES DESCRIBING THE NEED AND MOTIVATION }}
 
 ### License
 
@@ -51,17 +62,29 @@ template: single-sidebar.html
 
 {{ LINK TO THE CODE OF CONDUCT }}
 
+### AI Policy
+
+{{ LINK TO THE APPLICABLE PROJECT AI POLICY }}
+
+### Communication
+
+{{ PREFERRED COMMUNITY CHANNEL AND ONBOARDING INSTRUCTIONS }}
+
 ### Current State
 
 - {{ BRIEF EXPLANATION ABOUT THE CURRENT STATE OF THE PROJECT }}
 
-### Tasks
+### Scope
 
-- {{ LIST OF THE GITHUB/GITLAB ISSUES }}
+- {{ HIGH-LEVEL TASKS OR RELATED ISSUES, NOT A COMPLETE IMPLEMENTATION PLAN }}
 
 ### Expected Outcomes
 
 - {{ LIST OF THE EXPECTED OUTCOMES }}
+
+### Optional Stretch Goals
+
+- {{ OPTIONAL ADDITIONAL OUTCOMES IF TIME ALLOWS }}
 
 ### Details
 
