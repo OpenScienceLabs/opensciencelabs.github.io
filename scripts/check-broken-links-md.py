@@ -9,6 +9,8 @@ import sys
 # Some services block automated checks even when the URL works in a browser.
 EXCEPTION_URLS = ("https://www.linkedin.com/",)
 SERVER_ERROR_MIN = 500
+HTTP_SUCCESS_MIN = 200
+HTTP_SUCCESS_MAX = 300
 
 
 def main() -> int:
@@ -35,7 +37,7 @@ def main() -> int:
             continue
         if any(exception in url for exception in EXCEPTION_URLS):
             continue
-        if isinstance(status, int) and 200 <= status < 300:
+        if isinstance(status, int) and HTTP_SUCCESS_MIN <= status < HTTP_SUCCESS_MAX:
             # Successful responses include 202 Accepted and other 2xx codes.
             continue
         if status in (403, 429) or (
