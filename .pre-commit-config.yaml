@@ -21,7 +21,10 @@ repos:
   - repo: https://github.com/pre-commit/mirrors-prettier
     rev: "v3.0.2"
     hooks:
+      # Pin stable Node.js for the pre-commit-managed Prettier environment.
+      # Unpinned nodeenv may select a Node prerelease that it cannot parse.
       - id: prettier
+        language_version: 22.16.0
         exclude: "pages/blog|theme"
 
   - repo: local

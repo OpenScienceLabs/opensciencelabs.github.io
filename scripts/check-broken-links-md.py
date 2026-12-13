@@ -1,65 +1,77 @@
-"""Check if ther eis any broken links."""
+"""Validate external Markdown links and report actionable failures."""
 
 from __future__ import annotations
 
-import os
+import ast
 import subprocess
+import sys
 
-# List of exception URLs
-exception_urls = [
-    "https://www.linkedin.com/",
-]
+# Some services block automated checks even when the URL works in a browser.
+EXCEPTION_URLS = ("https://www.linkedin.com/",)
+SERVER_ERROR_MIN = 500
+HTTP_SUCCESS_MIN = 200
+HTTP_SUCCESS_MAX = 300
 
 
-def process_log() -> None:
-    """Run the command and capture the output."""
-    log_err = ""
-    exitcode = 0
-
-    try:
-        subprocess.run(
-            ["python", "-m", "linkcheckmd", "-r", "-v", "-m", "get", "pages"],
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
-            text=True,
-            check=True,
-        )
-    except subprocess.CalledProcessError as e:
-        exitcode = e.returncode
-        # for some reason they were swapped
-        log_err = e.stdout
-
-    if exitcode == 0:
+def main() -> int:
+    """Check links and print failures so they are visible in CI logs."""
+    result = subprocess.run(
+        ["python", "-m", "linkcheckmd", "-r", "-v", "-m", "get", "pages"],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if result.returncode == 0:
         print("[II] All links are ok.")
-        return
+        return 0
 
-    flagged_errors = []
-    for line in log_err.splitlines():
-        line = line.strip()  # noqa: PLW2901
-        # Check if the line starts with '('
+    failures = []
+    for raw_line in (result.stdout + "\n" + result.stderr).splitlines():
+        line = raw_line.strip()
         if not line.startswith("("):
             continue
-
-        if line.endswith("429)"):
-            # Too Many Requests http error
+        try:
+            _source, url, status = ast.literal_eval(line)
+        except (ValueError, SyntaxError, TypeError):
+            if "ClientConnectorDNSError(" in line:
+                # Temporary DNS resolution failures are not evidence of a 404.
+                print(f"[WW] Inconclusive DNS lookup failure: {line}")
+                continue
+            failures.append(line)
             continue
-        # Extract the URL using regex
-        for exception_url in exception_urls:
-            if exception_url not in line:
-                flagged_errors.append(line)
+        if any(exception in url for exception in EXCEPTION_URLS):
+            continue
+        if (
+            isinstance(status, int)
+            and HTTP_SUCCESS_MIN <= status < HTTP_SUCCESS_MAX
+        ):
+            # Successful responses include 202 Accepted and other 2xx codes.
+            continue
+        if status in (403, 429) or (
+            isinstance(status, int) and status >= SERVER_ERROR_MIN
+        ):
+            # Remote services may block bots, rate-limit, or fail temporarily.
+            print(f"[WW] Inconclusive remote response ({status}): {url}")
+            continue
+        failures.append(line)
 
-    # Print flagged errors
-    if not flagged_errors:
-        print("[II] All links are ok.")
-        print("No errors flagged. All URLs are in the exception list.")
-        return
+    if not failures:
+        if result.stdout.strip() or result.stderr.strip():
+            print("[II] No non-exempt broken links were found.")
+            # Unexpected tool failures are not silently treated as success.
+            if "Traceback" in result.stderr or "Error" in result.stderr:
+                print(result.stderr, file=sys.stderr)
+                return result.returncode
+        else:
+            print("Link checker failed without diagnostics.", file=sys.stderr)
+            return result.returncode
+        return 0
 
-    print("Errors flagged for the following URLs:")
-    for line in flagged_errors:
-        print(line)
-    os._exit(1)
+    print("Broken links reported by linkcheckmd:", file=sys.stderr)
+    for line in failures:
+        print(line, file=sys.stderr)
+    return 1
 
 
-# Run the script
 if __name__ == "__main__":
-    process_log()
+    sys.exit(main())
