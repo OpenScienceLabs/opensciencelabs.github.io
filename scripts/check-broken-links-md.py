@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import ast
 import subprocess
 import sys
 
@@ -22,14 +23,20 @@ def main() -> int:
         return 0
 
     failures = []
-    for line in (result.stdout + "\n" + result.stderr).splitlines():
-        line = line.strip()
+    for raw_line in (result.stdout + "\n" + result.stderr).splitlines():
+        line = raw_line.strip()
         if not line.startswith("("):
             continue
-        if line.endswith("429)"):
-            # Rate limiting is not evidence that a link is broken.
+        try:
+            _source, url, status = ast.literal_eval(line)
+        except (ValueError, SyntaxError, TypeError):
+            failures.append(line)
             continue
-        if any(url in line for url in EXCEPTION_URLS):
+        if any(exception in url for exception in EXCEPTION_URLS):
+            continue
+        if status in (403, 429) or isinstance(status, int) and status >= 500:
+            # Remote services may block bots, rate-limit, or fail temporarily.
+            print(f"[WW] Inconclusive remote response ({status}): {url}")
             continue
         failures.append(line)
 
