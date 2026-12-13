@@ -108,7 +108,11 @@ jobs:
           pre-commit install
           # Check files changed by this PR. Existing unrelated formatting debt
           # must not make every PR fail; repository-wide checks can run separately.
-          pre-commit run --from-ref origin/main --to-ref HEAD --verbose
+          if ! pre-commit run --from-ref origin/main --to-ref HEAD --verbose; then
+            echo "Changes suggested by formatting hooks:"
+            git diff -- . ':!pages/blog'
+            exit 1
+          fi
 
       # Every main deployment, including a merged PR, attempts a fresh export.
       # WIF must allow push, schedule and workflow_dispatch on this workflow.
