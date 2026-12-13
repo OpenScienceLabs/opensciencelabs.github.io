@@ -1,65 +1,55 @@
-"""Check if ther eis any broken links."""
+"""Validate external Markdown links and report actionable failures."""
 
 from __future__ import annotations
 
-import os
 import subprocess
+import sys
 
-# List of exception URLs
-exception_urls = [
-    "https://www.linkedin.com/",
-]
+# Some services block automated checks even when the URL works in a browser.
+EXCEPTION_URLS = ("https://www.linkedin.com/",)
 
 
-def process_log() -> None:
-    """Run the command and capture the output."""
-    log_err = ""
-    exitcode = 0
-
-    try:
-        subprocess.run(
-            ["python", "-m", "linkcheckmd", "-r", "-v", "-m", "get", "pages"],
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
-            text=True,
-            check=True,
-        )
-    except subprocess.CalledProcessError as e:
-        exitcode = e.returncode
-        # for some reason they were swapped
-        log_err = e.stdout
-
-    if exitcode == 0:
+def main() -> int:
+    """Check links and print failures so they are visible in CI logs."""
+    result = subprocess.run(
+        ["python", "-m", "linkcheckmd", "-r", "-v", "-m", "get", "pages"],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if result.returncode == 0:
         print("[II] All links are ok.")
-        return
+        return 0
 
-    flagged_errors = []
-    for line in log_err.splitlines():
-        line = line.strip()  # noqa: PLW2901
-        # Check if the line starts with '('
+    failures = []
+    for line in (result.stdout + "\n" + result.stderr).splitlines():
+        line = line.strip()
         if not line.startswith("("):
             continue
-
         if line.endswith("429)"):
-            # Too Many Requests http error
+            # Rate limiting is not evidence that a link is broken.
             continue
-        # Extract the URL using regex
-        for exception_url in exception_urls:
-            if exception_url not in line:
-                flagged_errors.append(line)
+        if any(url in line for url in EXCEPTION_URLS):
+            continue
+        failures.append(line)
 
-    # Print flagged errors
-    if not flagged_errors:
-        print("[II] All links are ok.")
-        print("No errors flagged. All URLs are in the exception list.")
-        return
+    if not failures:
+        if result.stdout.strip() or result.stderr.strip():
+            print("[II] No non-exempt broken links were found.")
+            # Unexpected tool failures are not silently treated as success.
+            if "Traceback" in result.stderr or "Error" in result.stderr:
+                print(result.stderr, file=sys.stderr)
+                return result.returncode
+        else:
+            print("Link checker failed without diagnostics.", file=sys.stderr)
+            return result.returncode
+        return 0
 
-    print("Errors flagged for the following URLs:")
-    for line in flagged_errors:
-        print(line)
-    os._exit(1)
+    print("Broken links reported by linkcheckmd:", file=sys.stderr)
+    for line in failures:
+        print(line, file=sys.stderr)
+    return 1
 
 
-# Run the script
 if __name__ == "__main__":
-    process_log()
+    sys.exit(main())
