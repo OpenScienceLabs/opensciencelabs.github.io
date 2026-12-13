@@ -37,7 +37,10 @@ def main() -> int:
             continue
         if any(exception in url for exception in EXCEPTION_URLS):
             continue
-        if isinstance(status, int) and HTTP_SUCCESS_MIN <= status < HTTP_SUCCESS_MAX:
+        if (
+            isinstance(status, int)
+            and HTTP_SUCCESS_MIN <= status < HTTP_SUCCESS_MAX
+        ):
             # Successful responses include 202 Accepted and other 2xx codes.
             continue
         if status in (403, 429) or (
