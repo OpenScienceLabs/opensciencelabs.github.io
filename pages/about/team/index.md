@@ -6,6 +6,14 @@ template: team.html
 teams:
   - name: Steering Council
     members:
+      - name: Gift David
+        bio: |
+          Data professional working across data science, data engineering,
+          and data analysis, with experience in software engineering,
+          cloud infrastructure, and machine learning.
+        image_url: https://avatars.githubusercontent.com/u/55253725?v=4
+        github_url: https://github.com/giftdavid101
+
       - name: Ivan Ogasawara
         bio: |
           Enthusiast of compilers, data science and
@@ -14,31 +22,6 @@ teams:
         image_url: https://avatars.githubusercontent.com/u/5209757?v=4
         github_url: "https://github.com/xmnlab"
         github_sponsor: "https://github.com/sponsors/xmnlab/button"
-
-      - name: Ever Vino
-        bio: |
-          Bioprocess & Chemical processes Mathematical Modelling Developer,
-          Python & JavaScript lover, R user, self-taught person, with experience
-          in data wrangling, data visualization and Wastewater Treatment.
-        image_url: https://avatars.githubusercontent.com/u/23527527?v=4
-        github_url: https://github.com/evervino
-        github_sponsor: https://github.com/sponsors/evervino/button
-
-      - name: Yuvi Mittal
-        bio: |
-          Software Engineer and open-source contributor with a strong interest in compilers,
-          systems programming, and backend development. Experienced in JavaScript, C, and Python,
-          with hands-on work in LLVM-IR generation, APIs, and collaborative open-source projects.
-        github_url: https://github.com/yuvimittal
-        github_sponsor: https://github.com/sponsors/yuvimittal
-
-      - name: Aniket Kumar
-        bio: |
-          Machine learning Engineer passionate about Open Science and Open Source.
-          Experienced in python development, data science and collaborative research.
-        image_url: https://avatars.githubusercontent.com/u/116947102?v=4
-        github_url: https://github.com/whitewolf2000ani
-        github_sponsor: https://github.com/sponsors/whitewolf2000ani
 
       - name: Anavelyz Perez
         bio: |
@@ -57,6 +40,9 @@ teams:
       we thank each of them for helping OSL grow.
     display: compact
     members:
+      - name: Ever Vino
+        github_url: https://github.com/evervino
+
       - name: Luis Gago
         bio: |
           CEO and Owner at AyPhu.
@@ -115,6 +101,12 @@ teams:
       your contributions.
     display: compact
     members:
+      - name: Aniket Kumar
+        github_url: https://github.com/whitewolf2000ani
+
+      - name: Yuvi Mittal
+        github_url: https://github.com/yuvimittal
+
       - name: Saransh Chopra
         github_url: https://github.com/Saransh-cpp
 
