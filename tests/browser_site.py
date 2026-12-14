@@ -31,6 +31,7 @@ def check_section_navigation(page, base: str, mobile: bool) -> None:
         ("programs/guides/coding-tips/", "Coding Tips"),
         ("programs/external/gsoc/", "GSoC Overview"),
         ("programs/external/gsoc/guides/mentors/", "Mentors Guide"),
+        ("programs/external/gsoc/templates/project-ideas/", "Project Idea"),
     ):
         page.goto(urljoin(base, path))
         if mobile:
@@ -45,6 +46,14 @@ def check_section_navigation(page, base: str, mobile: bool) -> None:
         for guide in ("Contribution Guidelines", "Coding Tips"):
             expect(section.get_by_text(guide, exact=True)).to_have_count(1)
         if path.startswith("programs/external/gsoc/"):
+            groups = section.locator(
+                ".osl-mobile-section-nav__group-summary"
+                if mobile
+                else ".osl-side-nav__group-title"
+            )
+            expect(groups).to_have_text(
+                ["Guides", "Templates", "Contributor Guides"]
+            )
             for label in ("Overview", "External Programs", "OSL Alliance"):
                 expect(section.get_by_text(label, exact=True)).to_have_count(0)
         else:
