@@ -42,14 +42,6 @@
     /* 2) Copyright year */
     document.querySelectorAll('.year').forEach(n => n.textContent = String(new Date().getFullYear()));
 
-    /* 3) MkDocs search (desktop + mobile) if available */
-    if (typeof window.initSearch === 'function') {
-      const desktopSearch = document.getElementById('mkdocs-search');
-      const mobileSearch  = document.getElementById('mkdocs-search-mobile');
-      if (desktopSearch) window.initSearch(desktopSearch);
-      if (mobileSearch)  window.initSearch(mobileSearch);
-    }
-
     /* 4) Close offcanvas after selecting a link (not when toggling accordions) */
     const offcanvasEl = document.getElementById('offcanvasNav');
     if (offcanvasEl) {
@@ -112,7 +104,7 @@
     } catch (_) {}
   });
 
-  // B) small “copy code” buttons for pygments blocks (MkDocs default markup)
+  // B) small “copy code” buttons for pygments blocks
   document.querySelectorAll('div.highlight > pre').forEach((pre, i) => {
     // container for the button
     const wrap = pre.parentElement; // .highlight
@@ -154,7 +146,7 @@
   const contentRoot = document.querySelector('main .content-inner') || document.querySelector('main');
   if (contentRoot) {
     contentRoot.querySelectorAll('h2[id], h3[id], h4[id]').forEach(h => {
-      if (h.querySelector('a.anchor-link')) return; // idempotent
+      if (h.querySelector('a.anchor-link, a.heading-permalink')) return; // idempotent
       const a = document.createElement('a');
       a.href = `#${h.id}`;
       a.className = 'anchor-link ms-2';
@@ -168,48 +160,4 @@
     });
   }
 
-})();
-
-
-// --- Search results link absolutizer ---
-(function () {
-  // Which containers might hold search result links?
-  const candidates = [
-    '.mk-search-results',
-    '.search-results',
-    '#mkdocs-search-results'
-  ];
-
-  function absolutize(href) {
-    if (!href) return href;
-    if (/^([a-z]+:)?\/\//i.test(href)) return href;      // already absolute URL
-    if (href.startsWith('/')) return href;                // already site-absolute
-    return '/' + href.replace(/^\/+/, '');                // make it site-absolute
-  }
-
-  function fixLinks(root = document) {
-    candidates.forEach(sel => {
-      root.querySelectorAll(`${sel} a[href]`).forEach(a => {
-        const fixed = absolutize(a.getAttribute('href'));
-        if (fixed && fixed !== a.getAttribute('href')) a.setAttribute('href', fixed);
-      });
-    });
-  }
-
-  // 1) Run once after DOM ready (in case results render immediately)
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => fixLinks());
-  } else {
-    fixLinks();
-  }
-
-  // 2) Watch for results being (re)rendered
-  const obs = new MutationObserver(muts => {
-    for (const m of muts) {
-      if (m.type === 'childList' && (m.addedNodes && m.addedNodes.length)) {
-        fixLinks(document);
-      }
-    }
-  });
-  obs.observe(document.body, { childList: true, subtree: true });
 })();

@@ -2,75 +2,41 @@ groups:
   pages:
     tasks:
       pre-build:
-        help: pre-build step
+        help: Render Quarto and stage all website inputs outside pages
         backend: bash
-        run: |
-          set -e
-          mkdir -p build
-          # Directory to search for blog sources
-          export SEARCH_DIR="pages/blog"
-
-          # 1) Convert legacy .ipynb posts to Markdown (for now)
-          #    This keeps existing notebook-based posts working while we
-          #    migrate everything to Quarto.
-          find "$SEARCH_DIR" -path "*/.ipynb_checkpoints/*" -prune -o -name \
-            "*.ipynb" -exec sh -c \
-            'jupyter nbconvert --to markdown --template=theme/custom-markdown.tpl --output-dir "$(dirname "$0")" --output "index" "$0"' {} \;
-
-          # 2) Convert .qmd blog posts to Markdown using Quarto
-          #    Run quarto render from inside each blog folder (Quarto rejects --output path).
-          if ! command -v quarto >/dev/null 2>&1; then
-            echo "[EE] Quarto CLI is required but not found on PATH. Install it (e.g. conda install quarto) and retry."
-            exit 1
-          fi
-          mapfile -d "" qmd_files < <(find "$SEARCH_DIR" -name "*.qmd" -print0)
-          for qmd_path in "${qmd_files[@]}"; do
-            dir=$(dirname "$qmd_path")
-            base=$(basename "$qmd_path" .qmd)
-            (
-              cd "$dir"
-              quarto render "$base.qmd" --to gfm -M template=default
-            )
-          done
-
-          # 3) Ensure generated index.md have YAML from .qmd (Quarto may drop it)
-          python scripts/inject-qmd-yaml-into-md.py
-
-          # 4) Remove console colors from generated md files
-          find "$SEARCH_DIR" -name "index.md" -exec sh -c \
-            'cat "$(dirname "$0")/index.md" | python scripts/clean-output.py > "$(dirname "$0")/temp_index.md" && mv "$(dirname "$0")/temp_index.md" "$(dirname "$0")/index.md"' {} \;
+        run: python -m scripts.prepare --render
 
       build:
-        help: build the static page
+        help: Prepare and build the public website
         backend: bash
         hooks:
           pre-run:
             - task: pages.pre-build
         run: |
-          find build -mindepth 1 -maxdepth 1 -exec rm -rf {} +
-          mkdocs build --verbose --clean
-          mkdir -p build/.well-known
-          cp pages/.well-known/funding-manifest-urls \
-            build/.well-known/funding-manifest-urls
+          set -e
+          unset ANALYTICS_PREVIEW_FIXTURE
+          doukimd build
+          python -m scripts.analytics.audit
 
       preview:
-        help: preview the website with synthetic analytics by default
+        help: Serve a private local preview with synthetic analytics by default
         backend: bash
         args:
           run-pre-build:
-            help: Run pre-build task
+            help: Re-render Quarto instead of using existing Markdown
             type: bool
             action: store_true
           no-analytics-fixture:
-            help: Use saved analytics data or the unavailable state, not fixtures
+            help: Show the saved snapshot or unavailable state
             type: bool
             action: store_true
-        hooks:
-          pre-run:
-            - task: pages.pre-build
-              if: ${{ args.run_pre_build }}
         run: |
           set -e
+          if [[ "${{ args.run_pre_build | lower }}" == "true" ]]; then
+            python -m scripts.prepare --render
+          else
+            python -m scripts.prepare
+          fi
           if [[ "${{ args.no_analytics_fixture | lower }}" == "true" ]]; then
             unset ANALYTICS_PREVIEW_FIXTURE
             echo "Analytics: saved snapshot, or unavailable if none exists."
@@ -78,4 +44,5 @@ groups:
             export ANALYTICS_PREVIEW_FIXTURE=tests/fixtures/analytics-explorer.json
             echo "Analytics: TEST FIXTURE (synthetic data, local preview only)."
           fi
-          mkdocs serve --watch pages --watch theme
+          doukimd build --config .preview.yaml
+          python -m http.server 8000 --bind 127.0.0.1 --directory .cache/preview

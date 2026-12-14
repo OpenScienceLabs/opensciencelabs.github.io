@@ -97,7 +97,7 @@ if __name__ == "__main__":
         "--port", "-p", default=8000, type=int, help="Port for HTTP server."
     )
     parser.add_argument(
-        "--folder", "-f", default="build", type=str, help="Folder to serve."
+        "--folder", "-f", default="site", type=str, help="Folder to serve."
     )
     args = parser.parse_args()
 

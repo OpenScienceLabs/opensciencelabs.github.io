@@ -1,8 +1,9 @@
 # opensciencelabs.github.io
 
-A blog page for OpenScienceLabs with mkdocs site generator.
+The Open Science Labs website uses DoukiMD 1.5.0, an independent Jinja theme,
+and locally served Bootstrap and multilingual Lunr assets.
 
-## To deploy locally
+## Build and preview locally
 
 Clone the repository
 
@@ -15,13 +16,14 @@ cd opensciencelabs.github.io
 mamba env create -f conda/dev.yaml --yes
 conda activate osl-web
 poetry install
+npm ci --ignore-scripts
 ```
 
 ```bash
 makim pages.preview
 ```
 
-Open `http://localhost:8000/analytics/` to explore the dashboard with clearly
+Open `http://127.0.0.1:8000/analytics/` to explore the dashboard with clearly
 labeled synthetic data. Local preview includes this TEST FIXTURE by default; no
 Google credentials are needed. To use the saved real analytics snapshot (or show
 the unavailable state if none exists):
@@ -32,6 +34,30 @@ makim pages.preview --no-analytics-fixture
 
 Fixtures do not overwrite the saved snapshot or affect `makim pages.build` or
 production deployments. Either preview mode supports `--run-pre-build`.
+
+Run `makim pages.build` for a production-style build. Use a full Git checkout
+for creation and revision dates. Quarto renders the blog without executing code
+in an ignored copy under `.cache/pages`. DoukiMD publishes the site to `site/`.
+It refuses to replace unrelated files. The old `build/` directory can stay in
+place.
+
+Preview serves `.cache/preview` on the loopback interface. Restart it after
+edits. Use `--run-pre-build` to refresh Quarto sources when matching Markdown
+already exists.
+
+To preview a new page before its first commit, include a `date: YYYY-MM-DD` in
+its front matter. This supplies both feed dates until Git history exists. The
+staging step maps the original metadata into DoukiMD and enables HTML for
+trusted site content. Page bodies do not run Jinja.
+
+With preview running, optionally check mobile and desktop navigation, local
+search and blog controls in a separate terminal using Playwright:
+
+```bash
+python -m pip install playwright
+python -m playwright install chromium
+python tests/browser_site.py
+```
 
 ## Linter
 

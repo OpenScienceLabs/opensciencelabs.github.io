@@ -13,6 +13,8 @@ from pathlib import Path
 from types import SimpleNamespace as Obj
 from unittest.mock import patch
 
+from doukimd.config import load_config
+from doukimd.plugins import PluginInput, collect_plugin_contributions
 from jsonschema import Draft202012Validator, ValidationError
 
 from scripts.analytics import export, hook, report, restore
@@ -486,28 +488,34 @@ class ContractTests(unittest.TestCase):
 
     def test_hook_emits_same_report_and_blocks_ci_fixtures(self):
         """HTML context and JSON use the identical validated snapshot."""
-        with tempfile.TemporaryDirectory() as folder:
-            config = Obj(extra={}, site_dir=folder)
-            with patch.dict(
+        config = load_config(Path("doukimd.yaml")).model_copy(
+            update={"plugins": ["analytics"], "output_dir": ".cache/preview"}
+        )
+        plan = PluginInput(config, Path.cwd(), (), {}, {})
+        with patch.dict(
+            "os.environ",
+            {"ANALYTICS_PREVIEW_FIXTURE": str(FIXTURE)},
+            clear=True,
+        ):
+            production = load_config(Path("doukimd.yaml"))
+            with self.assertRaisesRegex(ValueError, "preview output"):
+                hook.doukimd_contribute(
+                    PluginInput(production, Path.cwd(), (), {}, {})
+                )
+            contribution = collect_plugin_contributions(plan)
+        (artifact,) = contribution.artifacts
+        self.assertEqual(artifact.path, "analytics/data.json")
+        result = json.loads(artifact.content)
+        self.assertEqual(result, contribution.context["analytics"]["report"])
+        with (
+            patch.dict(
                 "os.environ",
-                {"ANALYTICS_PREVIEW_FIXTURE": str(FIXTURE)},
+                {"CI": "true", "ANALYTICS_PREVIEW_FIXTURE": str(FIXTURE)},
                 clear=True,
-            ):
-                hook.on_config(config)
-                hook.on_post_build(config)
-            self.assertEqual(
-                json.loads((Path(folder) / "analytics/data.json").read_text()),
-                config.extra["analytics_report"],
-            )
-            with (
-                patch.dict(
-                    "os.environ",
-                    {"CI": "true", "ANALYTICS_PREVIEW_FIXTURE": str(FIXTURE)},
-                    clear=True,
-                ),
-                self.assertRaises(ValueError),
-            ):
-                hook.on_config(config)
+            ),
+            self.assertRaises(ValueError),
+        ):
+            hook.doukimd_contribute(plan)
 
     def test_credential_audit(self):
         """Detect accidentally copied credential files before publishing."""

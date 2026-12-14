@@ -29,10 +29,10 @@ repos:
 
   - repo: local
     hooks:
-      - id: mkdocs-build
-        name: mkdocs-build
+      - id: doukimd-build
+        name: doukimd-build
         entry: makim pages.build
-        files: pages
+        files: ^(pages/|theme/|scripts/|doukimd\.yaml)
         language: system
         pass_filenames: false
 
@@ -45,6 +45,7 @@ repos:
       - id: check-internal-links
         name: check-internal-links
         entry: python scripts/check-broken-links-internal.py
+        files: ^(pages/|theme/|scripts/|doukimd\.yaml)
         language: system
         pass_filenames: false
 

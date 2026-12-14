@@ -8,12 +8,12 @@
 {% set groups = page.meta.get("teams", []) %}
 {% set page_title = page.meta.get("title", page.title) %}
 {% set page_description = page.meta.get("description", "Meet the people helping Open Science Labs grow as a caring, practical, open community.") %}
-{% set section_slug = page.url.split("/")[0] %}
+{% set section_slug = page.public_path.split("/")[1] %}
 {% if not section_slug %}{% set section_slug = "about" %}{% endif %}
 {% set page_theme = page.meta.get("page_theme", "people") %}
 {% set hero_words = page.meta.get("hero_words", ["Mentor", "Review", "Care"]) %}
 
-<section class="osl-page osl-page--team osl-page--section-{{ section_slug }} osl-page--theme-{{ page_theme }}">
+<section data-doukimd-search class="osl-page osl-page--team osl-page--section-{{ section_slug }} osl-page--theme-{{ page_theme }}">
   <div class="osl-page-shell">
     <header class="osl-page-hero">
       <div class="osl-page-hero__content">
@@ -34,9 +34,9 @@
       </div>
     </header>
 
-    {% if page.content|trim %}
+    {% if content|trim %}
     <article class="osl-markdown">
-      {{ page.content }}
+      {{ content | safe }}
     </article>
     {% endif %}
 
@@ -48,15 +48,15 @@
           <h2>{{ group.name }}</h2>
         </div>
 
-        {% if group.description %}
+        {% if group.get("description") %}
         <p class="team-group__description">{{ group.description }}</p>
         {% endif %}
 
-        {% if group.display == "compact" %}
+        {% if group.get("display") == "compact" %}
         <ul class="team-compact-list">
           {% for member in group.members %}
           <li>
-            {% if member.github_url %}
+            {% if member.get("github_url") %}
             <a href="{{ member.github_url }}" target="_blank" rel="noopener">{{ member.name }}</a>
             {% else %}
             <span>{{ member.name }}</span>
@@ -69,7 +69,7 @@
           {% for member in group.members %}
           <article class="team-card">
             <div class="team-card__media">
-              {% if member.image_url %}
+              {% if member.get("image_url") %}
                 <img src="{{ member.image_url }}" alt="{{ member.name }}" loading="lazy" decoding="async" width="400" height="400">
               {% else %}
                 <div class="team-card__avatar" aria-hidden="true">{{ member.name[:1] }}</div>
@@ -79,14 +79,14 @@
             <div class="team-card__body">
               <div class="team-card__header">
                 <h3>{{ member.name }}</h3>
-                {% if member.github_url %}
+                {% if member.get("github_url") %}
                 <a class="team-card__social" href="{{ member.github_url }}" target="_blank" rel="noopener" aria-label="{{ member.name }} on GitHub">
                   <svg class="icon"><use xlink:href="#github"/></svg>
                 </a>
                 {% endif %}
               </div>
 
-              {% if member.bio %}
+              {% if member.get("bio") %}
                 <p>{{ member.bio }}</p>
               {% endif %}
 

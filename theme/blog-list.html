@@ -1,15 +1,19 @@
 {# theme/blog-list.html #}
 {% extends "blog-list-base.html" %}
 
-{% macro render_blog(title, description, time, url, page) -%}
+{% block card scoped %}
+  {% set page = post %}
+  {% set url = page_url(post.identity) %}
+  {% set title = post.title %}
+  {% set description = post.meta.get("description", "")|truncate %}
 {% if title != "Blog" %}
   {# Thumbnail path (fallback if missing) #}
   {% set thumb = 'https://fastly.picsum.photos/id/866/600/300.jpg?hmac=Zlb4VEJZKg8E6U7UZGt9Mq8Ly0cZsb8ZloMpw_5WB2M' %}
-  {% if page.meta and page.meta.slug and page.meta.thumbnail %}
-    {% set thumb = '/blog/' ~ page.meta.slug ~ page.meta.thumbnail %}
+  {% if page.meta.get("image") %}
+    {% set thumb = asset_url(page.meta.image) %}
   {% endif %}
 
-  <li class="post-card">
+  <li class="post-card" data-tags="{{ page.meta.get('tags', [])|tojson|forceescape }}">
     <article class="excerpt glass">
       <a class="post-thumb" href="{{ url }}" aria-label="{{ title }}">
         <img loading="lazy" decoding="async" src="{{ thumb }}" alt="{{ title }}">
@@ -31,17 +35,17 @@
           {% if "date" in page.meta %}
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
-              <time class="post_date" datetime="{{ page.meta["date"].strftime('%Y-%m-%d') }}">
-                {{ page.meta["date"].strftime('%b') }} {{ page.meta["date"].day }}, {{ page.meta["date"].strftime('%Y') }}
+              <time class="post_date" datetime="{{ page.meta.date }}">
+                {{ page.meta.date }}
               </time>
             </span>
           {% endif %}
         </div>
 
-        {% if show_tags and "tags" in page.meta %}
+        {% if "tags" in page.meta %}
           <div class="post_tags">
             {% for tag in page.meta["tags"] %}
-              <a href="#{{ tag }}" title="{{ tag }}" class="post_tag button button_translucent">{{ tag }}</a>
+              <a href="{{ page_url('blog/index.md') }}#tag={{ tag|urlencode }}" title="{{ tag }}" class="post_tag button button_translucent">{{ tag }}</a>
             {% endfor %}
           </div>
         {% endif %}
@@ -55,18 +59,18 @@
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text={{ title }}&url={{ url }}&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text={{ title }}&url={{ post.canonical_url|urlencode }}&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u={{ url }}&t={{ title }}"
+            <a href="https://www.facebook.com/sharer.php?u={{ post.canonical_url|urlencode }}&t={{ title }}"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
             <a href="#linkedinshare" class="linkedin" title="Share on LinkedIn" rel="nofollow">
               <svg class="icon"><use xlink:href="#linkedin"/></svg>
             </a>
-            <a href="{{ url }}" title="Copy Link" class="link link_yank">
+            <a href="{{ post.canonical_url }}" title="Copy Link" class="link link_yank">
               <svg class="icon"><use xlink:href="#copy"/></svg>
             </a>
           </div>
@@ -74,8 +78,7 @@
       </div>
     </article>
   </li>
-  {{ caller() }}
 {% endif %}
-{%- endmacro %}
+{% endblock %}
 
 {# no inline CSS; rely on /css/blog.css #}

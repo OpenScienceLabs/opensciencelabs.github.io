@@ -26,6 +26,8 @@ Set up the Conda environment to manage the dependencies for the blog:
 # Create and activate the Conda environment
 $ mamba env create --file conda/dev.yaml
 $ conda activate osl-web
+$ poetry install
+$ npm ci --ignore-scripts
 ```
 
 This will create a new Conda environment named `osl-web` with all necessary
@@ -85,30 +87,17 @@ dependencies and activate it.
   ---
   ```
 
-  The body of the file uses standard Markdown plus any Quarto features you need
-  (code chunks, figures, etc.). During the build, `makim pages.build` will
-  render `index.qmd` to `index.md` using Quarto so that MkDocs can consume the
-  generated Markdown.
+  The blog accepts Markdown or Quarto. Run `makim pages.preview --run-pre-build`
+  after editing a Quarto article. Production builds render with `--no-execute`,
+  so include the saved figures and outputs that readers need.
 
-3. **Building and Viewing:**
-   - Run `makim pages.build` to render `index.qmd` to `index.md` and build the
-     site. The generated `index.md` is used to render the webpage.
+3. **Building and viewing**
 
-### Regenerating blog Markdown (for CI)
-
-CI expects the rendered `index.md` files under `pages/blog/*/` to be committed.
-If you change `.qmd` content or metadata, regenerate and push the markdown:
-
-```bash
-# From repo root with conda env active (e.g. on WSL or Linux)
-$ makim pages.pre-build
-$ git add pages/blog/*/index.md
-$ git commit -m "chore: sync rendered blog index.md from qmd"
-$ git push
-```
-
-On Windows, use WSL or a Linux environment so `makim pages.pre-build` (Quarto)
-runs correctly.
+   Run `makim pages.build` from a full checkout. The preparation step stages
+   Markdown under `.cache/pages`, restores the original metadata and records the
+   source path for Git history. Commit the source and its assets. Generated
+   Markdown stays in the staging directory. Do not edit a tracked Markdown copy
+   when the matching Quarto source exists.
 
 ### Commit messages
 
@@ -132,7 +121,7 @@ Before submitting your blog post:
 
 - Ensure all files are added to your repository.
 - For new or migrated posts, confirm that `index.qmd` exists and that
-  `makim pages.build` successfully generates the corresponding `index.md`.
+  `makim pages.build` renders it successfully in `site/`.
 - Submit a pull request to the main `opensciencelabs.github.io` repository for
   review.
 

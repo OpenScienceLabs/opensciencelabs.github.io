@@ -39,5 +39,5 @@ def audit(directory: Path) -> None:
 
 
 if __name__ == "__main__":
-    audit(Path("build"))
+    audit(Path("site"))
     print("Public endpoint validated; build credential audit passed.")

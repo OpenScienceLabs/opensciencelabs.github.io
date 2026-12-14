@@ -1,0 +1,149 @@
+site:
+  title: Open Science Labs
+  description: An open science community for sharing knowledge
+  base_url: https://opensciencelabs.org
+  image: images/logos/osl-color-horizontal.png
+project:
+  name: oslweb
+docs_dir: .cache/pages
+output_dir: site
+routing:
+  style: directory
+content:
+  exclude: ["**/.ipynb_checkpoints/**", "**/.*", "**/.*/**"]
+theme:
+  directory: theme
+  framework: none
+  bundled: false
+  heading_permalinks: true
+  assets: [css, fonts, icons, images, js]
+assets:
+  - CNAME
+  - .nojekyll
+  - .well-known/funding-manifest-urls
+  - funding.json
+  - robots.txt
+  - analytics/schema.json
+  - vendor
+  - "blog/**/*.png"
+  - "blog/**/*.jpg"
+  - "blog/**/*.jpeg"
+  - "blog/**/*.svg"
+  - "blog/**/*.py"
+
+git_metadata:
+  enabled: true
+  creation: true
+collections:
+  posts:
+    include: ["blog/**/*.md", "blog/**/*.ipynb"]
+    exclude: [blog/index.md]
+    sort: { field: meta.date, descending: true }
+  created:
+    sort: { field: meta.date, descending: true }
+  revised:
+    sort: { field: meta.updated, descending: true }
+feeds:
+  - collection: created
+    output: feed_rss_created.xml
+    timezone: Europe/Paris
+    time: "09:30"
+    url_parameters:
+      {
+        utm_source: documentation,
+        utm_medium: RSS,
+        utm_campaign: feed-syndication,
+      }
+  - collection: revised
+    output: feed_rss_updated.xml
+    date_field: updated
+    timezone: Europe/Paris
+    time: "09:30"
+    url_parameters:
+      {
+        utm_source: documentation,
+        utm_medium: RSS,
+        utm_campaign: feed-syndication,
+      }
+sitemap:
+  enabled: true
+plugins: [analytics, downloads]
+
+navigation:
+  navbar:
+    - title: Blog
+      path: blog/index.md
+    - title: Projects
+      children:
+        - title: Overview
+          path: projects/index.md
+        - title: OSL Alliance
+          path: projects/alliance/index.md
+        - title: Alliance Coordinator
+          path: projects/alliance/coordinator.md
+        - title: Alliance Projects
+          path: projects/list/index.md
+    - title: Programs
+      children:
+        - title: Overview
+          path: programs/index.md
+        - title: External Programs
+          children:
+            - title: Overview
+              path: programs/external/index.md
+            - title: Google Summer of Code
+              path: programs/external/gsoc/index.md
+            - title: Project Ideas
+              path: programs/external/gsoc/project-ideas/index.md
+            - title: AI Policy
+              path: programs/external/gsoc/ai-policy/index.md
+            - title: Guides Overview
+              path: programs/external/gsoc/guides/contributor/index.md
+            - title: Organization Admins Guide
+              path: programs/external/gsoc/guides/organization-admins/index.md
+            - title: Mentors Guide
+              path: programs/external/gsoc/guides/mentors/index.md
+            - title: Contributor Candidates Guide
+              path: programs/external/gsoc/guides/candidates/index.md
+            - title: "Template: Project Idea"
+              path: programs/external/gsoc/templates/project-ideas.md
+            - title: "Template: Candidates Project Proposal"
+              path: programs/external/gsoc/templates/contributor-proposal.md
+        - title: Contributor Guides
+          children:
+            - title: Contribution Guidelines
+              path: programs/guides/contribution/index.md
+            - title: Coding Tips
+              path: programs/guides/coding-tips/index.md
+    - title: Partnership
+      children:
+        - title: Overview
+          path: partnership/index.md
+        - title: Partners
+          path: partnership/partners/index.md
+        - title: Community Partners
+          path: partnership/community/index.md
+    - title: Consulting
+      path: consulting/index.md
+    - title: About
+      children:
+        - title: Overview
+          path: about/index.md
+        - title: Contact Us
+          path: about/contact/index.md
+        - title: Our Formula
+          path: about/formula/index.md
+        - title: Code Of Conduct
+          path: about/coc/index.md
+        - title: Governance
+          path: about/governance/index.md
+        - title: Team
+          path: about/team/index.md
+        - title: Fiscal Sponsor
+          path: about/fiscal-sponsor/index.md
+        - title: Sponsorship
+          path: about/sponsorship/index.md
+        - title: Public Analytics
+          path: analytics/index.md
+    - title: Donate
+      path: donate/index.md

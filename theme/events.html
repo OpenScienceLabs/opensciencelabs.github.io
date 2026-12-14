@@ -6,12 +6,12 @@
 {% set past_events = events.get("past_events", []) %}
 {% set page_title = page.meta.get("title", page.title) %}
 {% set page_description = page.meta.get("description", "Workshops, talks, study sessions, and community gatherings from Open Science Labs.") %}
-{% set section_slug = page.url.split("/")[0] %}
+{% set section_slug = page.public_path.split("/")[1] %}
 {% if not section_slug %}{% set section_slug = "learning" %}{% endif %}
 {% set page_theme = page.meta.get("page_theme", "learning") %}
 {% set hero_words = page.meta.get("hero_words", ["Meet", "Practice", "Grow"]) %}
 
-<section class="osl-page osl-page--events osl-page--section-{{ section_slug }} osl-page--theme-{{ page_theme }}">
+<section data-doukimd-search class="osl-page osl-page--events osl-page--section-{{ section_slug }} osl-page--theme-{{ page_theme }}">
   <div class="osl-page-shell">
     <header class="osl-page-hero">
       <div class="osl-page-hero__content">
@@ -33,7 +33,7 @@
     </header>
 
     <article class="osl-markdown">
-      {{ page.content }}
+      {{ content | safe }}
     </article>
 
     <section class="event-section" aria-labelledby="upcoming-events">
@@ -47,21 +47,21 @@
         {% for event in upcoming_events %}
         <article class="event-card event-card--upcoming">
           <div class="event-card__media">
-            {% if event.url %}
+            {% if event.get("url") %}
             <a href="{{ event.url }}" target="_blank" rel="noopener">
-              <img src="{{ event.thumbnail }}" alt="{{ event.name }}" loading="lazy" decoding="async" />
+              <img src="{{ event.get("thumbnail") }}" alt="{{ event.name }}" loading="lazy" decoding="async" />
             </a>
             {% else %}
-              <img src="{{ event.thumbnail }}" alt="{{ event.name }}" loading="lazy" decoding="async" />
+              <img src="{{ event.get("thumbnail") }}" alt="{{ event.name }}" loading="lazy" decoding="async" />
             {% endif %}
           </div>
           <div class="event-card__body">
             <p class="event-card__date">
-              {{ event.date_start }}{% if event.date_end and event.date_end != event.date_start %} — {{ event.date_end }}{% endif %}
+              {{ event.get("date_start") }}{% if event.get("date_end") and event.get("date_end") != event.get("date_start") %} — {{ event.get("date_end") }}{% endif %}
             </p>
             <h3>{{ event.name }}</h3>
-            <p>{{ event.description }}</p>
-            {% if event.url %}
+            <p>{{ event.get("description") }}</p>
+            {% if event.get("url") %}
               <a href="{{ event.url }}" class="osl-inline-button" target="_blank" rel="noopener">
                 More information
               </a>
@@ -89,21 +89,21 @@
         {% for event in past_events %}
         <article class="event-card">
           <div class="event-card__media">
-            {% if event.url %}
+            {% if event.get("url") %}
             <a href="{{ event.url }}" target="_blank" rel="noopener">
-              <img src="{{ event.thumbnail }}" alt="{{ event.name }}" loading="lazy" decoding="async" />
+              <img src="{{ event.get("thumbnail") }}" alt="{{ event.name }}" loading="lazy" decoding="async" />
             </a>
             {% else %}
-              <img src="{{ event.thumbnail }}" alt="{{ event.name }}" loading="lazy" decoding="async" />
+              <img src="{{ event.get("thumbnail") }}" alt="{{ event.name }}" loading="lazy" decoding="async" />
             {% endif %}
           </div>
           <div class="event-card__body">
             <p class="event-card__date">
-              {{ event.date_start }}{% if event.date_end and event.date_end != event.date_start %} — {{ event.date_end }}{% endif %}
+              {{ event.get("date_start") }}{% if event.get("date_end") and event.get("date_end") != event.get("date_start") %} — {{ event.get("date_end") }}{% endif %}
             </p>
             <h3>{{ event.name }}</h3>
-            <p>{{ event.description }}</p>
-            {% if event.url %}
+            <p>{{ event.get("description") }}</p>
+            {% if event.get("url") %}
               <a href="{{ event.url }}" class="osl-inline-button osl-inline-button--subtle" target="_blank" rel="noopener">
                 More information
               </a>

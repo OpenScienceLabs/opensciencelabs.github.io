@@ -116,17 +116,17 @@ remain exact projections of `windows["30"]`, validated against it. Root
 must check `schema_version` and `status`; v1/v2 reports have no `windows` map.
 
 **Public-page safety:** `scripts/analytics/routes.py` derives canonical public
-routes from MkDocs' file collection and URL rules. The exporter combines those
-exact, case-sensitive routes with the Web/hostname filters in a `pagePath`
-allowlist on every page of the request. It also rejects returned paths outside
-that list. No arbitrary visitor path, query string, full URL, GA-supplied title,
-referrer or identifier is published. Only simple canonical route syntax is
-accepted; hidden files and non-document assets are excluded. Unknown paths,
-noncanonical aliases and routes no longer in the current site are excluded, so
-page totals can be lower than headline pageviews. Query parameters on visits to
-known pages are not published; GA4's `pagePath` dimension excludes them. The
-route catalog has a 500-route safety limit; review the scope rather than
-silently truncating if that limit is reached.
+routes from DoukiMD's `page_catalog()` using the prepared `doukimd.yaml` inputs.
+The exporter combines those exact, case-sensitive routes with the Web/hostname
+filters in a `pagePath` allowlist on every page of the request. It also rejects
+returned paths outside that list. No arbitrary visitor path, query string, full
+URL, GA-supplied title, referrer or identifier is published. Only simple
+canonical route syntax is accepted; hidden files and non-document assets are
+excluded. Unknown paths, noncanonical aliases and routes no longer in the
+current site are excluded, so page totals can be lower than headline pageviews.
+Query parameters on visits to known pages are not published; GA4's `pagePath`
+dimension excludes them. The route catalog has a 500-route safety limit; review
+the scope rather than silently truncating if that limit is reached.
 
 Each breakdown includes `status`, `metric`, `minimum_active_users`, `total`,
 `other` and `rows` (`label`, `value`). The exporter uses per-category
@@ -199,9 +199,8 @@ workflow run**, including `schedule`. The branch commit is storage, not a
 request for a second workflow. This explicitly avoids depending on
 `GITHUB_TOKEN` pushes triggering another workflow. Set Pages' source to **GitHub
 Actions** once, below. All production writers must use this workflow/lock; do
-not run `mkdocs gh-deploy` or a separate publishing workflow against this
-branch. Existing Netlify settings are not used for this GitHub Pages production
-deployment.
+not run a separate publishing workflow against this branch. Existing Netlify
+settings are not used for this GitHub Pages production deployment.
 
 Production runs are not canceled in progress. GitHub may replace pending runs;
 each surviving run checks out the latest `main`, and loads the current snapshot
@@ -634,6 +633,8 @@ In the existing `osl-web` environment:
 
 ```bash
 poetry install
+npm ci --ignore-scripts
+makim pages.pre-build
 python -m pip install -r requirements-analytics.txt
 python -m unittest discover -s tests -v
 python tests/render_analytics_dom.py
@@ -654,8 +655,8 @@ throughout, including its daily users and public-page counts.
 The Google SDK compatibility test is skipped only if the SDK is unavailable
 locally; CI installs the pinned extras and runs it. Offline tests use synthetic
 SDK-shaped responses, not recordings or credentials. The website already
-receives `jsonschema` through its locked notebook dependencies; the extras file
-also declares that dependency explicitly and pins it to the existing lock.
+declares `jsonschema` directly; the extras file also declares that dependency
+explicitly and pins it to the existing lock.
 
 ### Local dashboard preview
 
@@ -684,18 +685,19 @@ opt-out explicitly clears it, including an inherited value. Neither mode
 overwrites the saved snapshot or fetches data from Google. `makim pages.build`
 and production deployments do **not** enable fixtures by default.
 
-For a **static fixture preview**, use a separate output directory:
+For a **static fixture preview**, run `makim pages.pre-build` first and use the
+separate preview configuration:
 
 ```bash
 ANALYTICS_PREVIEW_FIXTURE=tests/fixtures/analytics-explorer.json \
-  mkdocs build --site-dir .cache/analytics-preview
-python -m http.server 8000 --directory .cache/analytics-preview
+  doukimd build --config .preview.yaml
+python -m http.server 8000 --bind 127.0.0.1 --directory .cache/preview
 ```
 
 The TEST FIXTURE banner and `data_kind: fixture` must be present in this mode
 too. Never deploy this preview directory. CI rejects the preview environment
 variable, and the publication audit rejects fixture JSON even if copied to
-`build/`. Without the variable, normal builds use only the ignored restored
+`site/`. Without the variable, normal builds use only the ignored restored
 snapshot or the unavailable state. The live exporter refuses to authenticate
 outside trusted CI.
 
@@ -718,7 +720,7 @@ focus, date/metric switching, report navigation, table search/sort, CSV
 downloads and JavaScript-disabled pages, and writes screenshots under
 `.cache/analytics-screenshots/fixture/`. It blocks Google tracking requests in
 its color-mode checks, and accepts only localhost URLs. Stop the fixture server,
-serve the normal `build/` with `python -m http.server 8000 --directory build`,
+serve the normal `site/` with `python -m http.server 8000 --directory site`,
 then run the smoke check again with
 `--output .cache/analytics-screenshots/normal`. When no restored snapshot
 exists, this covers the honest unavailable state. Inspect the PNGs rather than
@@ -742,7 +744,7 @@ raw API responses, or private account information in those records.
 - [ ] Python/JavaScript tests, lint, the full `makim pages.build`, and the
       whole-build credential audit pass. CI must run the real Google SDK
       compatibility test, not skip it.
-- [ ] Normal build includes `build/analytics/index.html`, `data.json` and
+- [ ] Normal build includes `site/analytics/index.html`, `data.json` and
       `schema.json`, with no fixture values. The explicit fixture preview is
       clearly labeled and cannot pass the production audit.
 - [ ] Desktop/mobile, light/dark, keyboard, zoom, horizontal scrolling and
@@ -777,12 +779,12 @@ replace missing evidence with fixture statistics or an assumed successful run.
 | Snapshot restore or validation failure                       | Stop publication. Check repository access and `gh-pages:analytics/data.json`. Recover a known valid report from that branch's Git history through an authorized maintenance change. Never delete the snapshot simply to make CI green.                                                                                                               |
 | Pages deployment failed                                      | Check Pages source is GitHub Actions, environment permits `main`, custom domain, and `pages: write`. A successfully archived report remains recoverable; rerun publication.                                                                                                                                                                          |
 | Schedule stopped / report stale                              | Check default branch, Actions enabled, inactivity auto-disable, queue delays and failed runs. Re-enable and dispatch manually. The old timestamp is intentionally retained.                                                                                                                                                                          |
-| Local Quarto failure                                         | Repair the local Quarto installation; `mkdocs build` can separately verify committed Markdown and the analytics page, but does not replace the full blog pre-build check.                                                                                                                                                                            |
+| Local Quarto failure                                         | Repair the local Quarto installation; `python -m scripts.prepare` followed by `doukimd check` can verify committed Markdown and the analytics page, but does not replace the full blog pre-build check.                                                                                                                                              |
 
 The exporter logs an exception **class**, never a potentially sensitive raw
 error message. Avoid `set -x`, SDK debug logging, or artifact uploads of the
 repository root, `.cache`, environment variables, credentials, or raw API
-responses. Only `build/` is published, after the aggregate schema and credential
+responses. Only `site/` is published, after the aggregate schema and credential
 audit pass. The audit is defense in depth, not permission to place secrets in
 content.
 
@@ -842,10 +844,9 @@ DENO_DIR="$PWD/.cache/deno" XDG_CACHE_HOME="$PWD/.cache" \
 python -m scripts.analytics.audit
 ```
 
-The full build re-renders blog Markdown. Review `git diff` afterward and do not
-include unrelated generated blog changes in an analytics/documentation change.
-`mkdocs build --clean` can check the static site separately, but does not verify
-the Quarto pre-build step.
+The full build re-renders blog Markdown only in the ignored staging directory.
+`doukimd check` validates the prepared tree without publishing it. Run
+`makim pages.pre-build` first to regenerate all Quarto articles.
 
 ## Official references
 

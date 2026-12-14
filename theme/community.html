@@ -21,13 +21,13 @@
 
 {% macro card_media(item, fallback) -%}
   <div class="community-card__media">
-    {% if item.thumbnail %}
-      {% if item.url %}
+    {% if item.get("thumbnail") %}
+      {% if item.get("url") %}
       <a href="{{ item.url }}" target="_blank" rel="noopener" aria-label="Open {{ item.name }}">
-        <img src="{{ item.thumbnail }}" alt="{{ item.name }}" loading="lazy" decoding="async" />
+        <img src="{{ item.get("thumbnail") }}" alt="{{ item.name }}" loading="lazy" decoding="async" />
       </a>
       {% else %}
-        <img src="{{ item.thumbnail }}" alt="{{ item.name }}" loading="lazy" decoding="async" />
+        <img src="{{ item.get("thumbnail") }}" alt="{{ item.name }}" loading="lazy" decoding="async" />
       {% endif %}
     {% else %}
       <div class="community-card__placeholder" aria-hidden="true">
@@ -38,9 +38,9 @@
 {%- endmacro %}
 
 {% macro primary_cta(item, subtle=False) -%}
-  {% if item.url %}
+  {% if item.get("url") %}
   <a href="{{ item.url }}" class="osl-inline-button{% if subtle %} osl-inline-button--subtle{% endif %}" target="_blank" rel="noopener">
-    {{ item.action or "Learn more" }}
+    {{ item.get("action") or "Learn more" }}
   </a>
   {% endif %}
 {%- endmacro %}
@@ -50,9 +50,9 @@
   <div>
     <dt>Location</dt>
     <dd>
-      {% if location.name %}{{ location.name }}{% endif %}{% if location.city %}{% if location.name %}, {% endif %}{{ location.city }}{% endif %}{% if location.country %}{% if location.name or location.city %}, {% endif %}{{ location.country }}{% endif %}
-      {% if location.map_url %}
-      <a class="community-map-link" href="{{ location.map_url }}" target="_blank" rel="noopener">Open map</a>
+      {% if location.get("name") %}{{ location.name }}{% endif %}{% if location.get("city") %}{% if location.get("name") %}, {% endif %}{{ location.get("city") }}{% endif %}{% if location.get("country") %}{% if location.name or location.get("city") %}, {% endif %}{{ location.get("country") }}{% endif %}
+      {% if location.get("map_url") %}
+      <a class="community-map-link" href="{{ location.get("map_url") }}" target="_blank" rel="noopener">Open map</a>
       {% endif %}
     </dd>
   </div>
@@ -61,27 +61,27 @@
 
 {% macro render_feature(item) -%}
 <article class="community-card community-card--feature">
-  {{ card_media(item, item.category or item.type or "Community") }}
+  {{ card_media(item, item.get("category") or item.get("type") or "Community") }}
   <div class="community-card__body">
     <p class="community-card__eyebrow">
-      {{ item.category or item.type or "Community opportunity" }}{% if item.status %}<span>·</span>{{ item.status }}{% endif %}
+      {{ item.get("category") or item.get("type") or "Community opportunity" }}{% if item.get("status") %}<span>·</span>{{ item.get("status") }}{% endif %}
     </p>
     <h3>{{ item.name }}</h3>
-    {% if item.partner %}
-    <p class="community-card__partner">By {{ item.partner }}</p>
+    {% if item.get("partner") %}
+    <p class="community-card__partner">By {{ item.get("partner") }}</p>
     {% endif %}
-    {% if item.description %}
-    <p class="community-card__description">{{ item.description }}</p>
+    {% if item.get("description") %}
+    <p class="community-card__description">{{ item.get("description") }}</p>
     {% endif %}
     <dl class="community-meta community-meta--feature">
-      {{ meta_entry("Format", item.format) }}
-      {{ meta_entry("Schedule", item.schedule or item.recurrence) }}
-      {{ meta_entry("Date", item.date_label or item.date_start) }}
-      {{ meta_entry("Duration", item.duration) }}
-      {{ meta_entry("Level", item.level) }}
-      {{ meta_entry("Audience", item.audience) }}
+      {{ meta_entry("Format", item.get("format")) }}
+      {{ meta_entry("Schedule", item.get("schedule") or item.get("recurrence")) }}
+      {{ meta_entry("Date", item.get("date_label") or item.get("date_start")) }}
+      {{ meta_entry("Duration", item.get("duration")) }}
+      {{ meta_entry("Level", item.get("level")) }}
+      {{ meta_entry("Audience", item.get("audience")) }}
     </dl>
-    {{ tag_list(item.topics) }}
+    {{ tag_list(item.get("topics")) }}
     <div class="community-card__actions">
       {{ primary_cta(item) }}
     </div>
@@ -92,47 +92,47 @@
 {% macro render_event(event, state="upcoming") -%}
 <article class="community-card community-event-card{% if state == 'past' %} community-card--muted{% endif %}">
   <div class="community-event-card__date">
-    {% if event.recurrence %}
+    {% if event.get("recurrence") %}
       <span>Schedule</span>
-      <strong>{{ event.recurrence }}</strong>
+      <strong>{{ event.get("recurrence") }}</strong>
     {% else %}
       <span>{% if state == 'past' %}Past event{% else %}Event date{% endif %}</span>
-      <time{% if event.date_start %} datetime="{{ event.date_start }}"{% endif %}>{{ event.date_label or event.date_start or "Date TBA" }}</time>
-      {% if event.date_end and event.date_end != event.date_start %}
-      <small>until {{ event.date_end }}</small>
+      <time{% if event.get("date_start") %} datetime="{{ event.get("date_start") }}"{% endif %}>{{ event.get("date_label") or event.get("date_start") or "Date TBA" }}</time>
+      {% if event.get("date_end") and event.get("date_end") != event.get("date_start") %}
+      <small>until {{ event.get("date_end") }}</small>
       {% endif %}
     {% endif %}
   </div>
   <div class="community-event-card__body">
     <p class="community-card__eyebrow">
-      {{ event.category or "Event" }}{% if event.status %}<span>·</span>{{ event.status }}{% endif %}
+      {{ event.get("category") or "Event" }}{% if event.get("status") %}<span>·</span>{{ event.get("status") }}{% endif %}
     </p>
     <h3>{{ event.name }}</h3>
-    {% if event.partner %}
-    <p class="community-card__partner">By {{ event.partner }}</p>
+    {% if event.get("partner") %}
+    <p class="community-card__partner">By {{ event.get("partner") }}</p>
     {% endif %}
-    {% if event.description %}
-    <p class="community-card__description">{{ event.description }}</p>
+    {% if event.get("description") %}
+    <p class="community-card__description">{{ event.get("description") }}</p>
     {% endif %}
     <dl class="community-meta community-meta--inline">
-      {{ meta_entry("Format", event.format) }}
-      {{ meta_entry("Time", event.time) }}
-      {{ meta_entry("Timezone", event.timezone) }}
-      {{ meta_entry("Audience", event.audience) }}
-      {{ location_meta(event.location) }}
+      {{ meta_entry("Format", event.get("format")) }}
+      {{ meta_entry("Time", event.get("time")) }}
+      {{ meta_entry("Timezone", event.get("timezone")) }}
+      {{ meta_entry("Audience", event.get("audience")) }}
+      {{ location_meta(event.get("location")) }}
     </dl>
-    {{ tag_list(event.topics) }}
+    {{ tag_list(event.get("topics")) }}
     <div class="community-card__actions">
       {{ primary_cta(event, state == 'past') }}
-      {% set details_url = event.details_url or event.more_details_url %}
+      {% set details_url = event.get("details_url") or event.get("more_details_url") %}
       {% if details_url %}
       <a href="{{ details_url }}" class="osl-inline-button osl-inline-button--subtle" target="_blank" rel="noopener">More details</a>
       {% endif %}
-      {% if event.recording_url %}
-      <a href="{{ event.recording_url }}" class="osl-inline-button osl-inline-button--subtle" target="_blank" rel="noopener">Watch recording</a>
+      {% if event.get("recording_url") %}
+      <a href="{{ event.get("recording_url") }}" class="osl-inline-button osl-inline-button--subtle" target="_blank" rel="noopener">Watch recording</a>
       {% endif %}
-      {% if event.notes_url %}
-      <a href="{{ event.notes_url }}" class="osl-inline-button osl-inline-button--subtle" target="_blank" rel="noopener">Read notes</a>
+      {% if event.get("notes_url") %}
+      <a href="{{ event.get("notes_url") }}" class="osl-inline-button osl-inline-button--subtle" target="_blank" rel="noopener">Read notes</a>
       {% endif %}
     </div>
   </div>
@@ -144,28 +144,28 @@
   {{ card_media(course, "Course") }}
   <div class="community-card__body">
     <p class="community-card__eyebrow">
-      {{ course.category or "Course" }}{% if course.status %}<span>·</span>{{ course.status }}{% endif %}
+      {{ course.get("category") or "Course" }}{% if course.get("status") %}<span>·</span>{{ course.get("status") }}{% endif %}
     </p>
     <h3>{{ course.name }}</h3>
-    {% if course.partner %}
-    <p class="community-card__partner">By {{ course.partner }}</p>
+    {% if course.get("partner") %}
+    <p class="community-card__partner">By {{ course.get("partner") }}</p>
     {% endif %}
-    {% if course.description %}
-    <p class="community-card__description">{{ course.description }}</p>
+    {% if course.get("description") %}
+    <p class="community-card__description">{{ course.get("description") }}</p>
     {% endif %}
     <dl class="community-meta">
-      {{ meta_entry("Level", course.level) }}
-      {{ meta_entry("Mode", course.mode or course.format) }}
-      {{ meta_entry("Duration", course.duration) }}
-      {{ meta_entry("Workload", course.workload) }}
-      {{ meta_entry("Language", course.language) }}
-      {{ meta_entry("Prerequisites", course.prerequisites) }}
+      {{ meta_entry("Level", course.get("level")) }}
+      {{ meta_entry("Mode", course.get("mode") or course.get("format")) }}
+      {{ meta_entry("Duration", course.get("duration")) }}
+      {{ meta_entry("Workload", course.get("workload")) }}
+      {{ meta_entry("Language", course.get("language")) }}
+      {{ meta_entry("Prerequisites", course.get("prerequisites")) }}
     </dl>
-    {{ tag_list(course.topics) }}
+    {{ tag_list(course.get("topics")) }}
     <div class="community-card__actions">
       {{ primary_cta(course) }}
-      {% if course.syllabus_url %}
-      <a href="{{ course.syllabus_url }}" class="osl-inline-button osl-inline-button--subtle" target="_blank" rel="noopener">View syllabus</a>
+      {% if course.get("syllabus_url") %}
+      <a href="{{ course.get("syllabus_url") }}" class="osl-inline-button osl-inline-button--subtle" target="_blank" rel="noopener">View syllabus</a>
       {% endif %}
     </div>
   </div>
@@ -176,27 +176,27 @@
 <article class="community-resource-card">
   <div class="community-resource-card__top">
     <p class="community-card__eyebrow">
-      {{ resource.type or "Resource" }}{% if resource.status %}<span>·</span>{{ resource.status }}{% endif %}
+      {{ resource.get("type") or "Resource" }}{% if resource.get("status") %}<span>·</span>{{ resource.get("status") }}{% endif %}
     </p>
     <h3>{{ resource.name }}</h3>
   </div>
-  {% if resource.partner %}
-  <p class="community-card__partner">By {{ resource.partner }}</p>
+  {% if resource.get("partner") %}
+  <p class="community-card__partner">By {{ resource.get("partner") }}</p>
   {% endif %}
-  {% if resource.description %}
-  <p class="community-card__description">{{ resource.description }}</p>
+  {% if resource.get("description") %}
+  <p class="community-card__description">{{ resource.get("description") }}</p>
   {% endif %}
   <dl class="community-meta community-meta--inline">
-    {{ meta_entry("Language", resource.language) }}
-    {{ meta_entry("License", resource.license) }}
-    {{ meta_entry("Updated", resource.updated) }}
-    {{ meta_entry("Maintainer", resource.maintainer) }}
+    {{ meta_entry("Language", resource.get("language")) }}
+    {{ meta_entry("License", resource.get("license")) }}
+    {{ meta_entry("Updated", resource.get("updated")) }}
+    {{ meta_entry("Maintainer", resource.get("maintainer")) }}
   </dl>
-  {{ tag_list(resource.topics) }}
+  {{ tag_list(resource.get("topics")) }}
   <div class="community-card__actions">
     {{ primary_cta(resource, True) }}
-    {% if resource.repository_url %}
-    <a href="{{ resource.repository_url }}" class="osl-inline-button osl-inline-button--subtle" target="_blank" rel="noopener">View repository</a>
+    {% if resource.get("repository_url") %}
+    <a href="{{ resource.get("repository_url") }}" class="osl-inline-button osl-inline-button--subtle" target="_blank" rel="noopener">View repository</a>
     {% endif %}
   </div>
 </article>
@@ -207,27 +207,27 @@
   {{ card_media(item, "Mentoring") }}
   <div class="community-card__body">
     <p class="community-card__eyebrow">
-      {{ item.category or "Mentoring" }}{% if item.status %}<span>·</span>{{ item.status }}{% endif %}
+      {{ item.get("category") or "Mentoring" }}{% if item.get("status") %}<span>·</span>{{ item.get("status") }}{% endif %}
     </p>
     <h3>{{ item.name }}</h3>
-    {% if item.partner %}
-    <p class="community-card__partner">By {{ item.partner }}</p>
+    {% if item.get("partner") %}
+    <p class="community-card__partner">By {{ item.get("partner") }}</p>
     {% endif %}
-    {% if item.description %}
-    <p class="community-card__description">{{ item.description }}</p>
+    {% if item.get("description") %}
+    <p class="community-card__description">{{ item.get("description") }}</p>
     {% endif %}
     <dl class="community-meta">
-      {{ meta_entry("Format", item.format) }}
-      {{ meta_entry("Schedule", item.schedule or item.recurrence) }}
-      {{ meta_entry("Timezone", item.timezone) }}
-      {{ meta_entry("Audience", item.audience) }}
-      {{ meta_entry("Capacity", item.capacity) }}
+      {{ meta_entry("Format", item.get("format")) }}
+      {{ meta_entry("Schedule", item.get("schedule") or item.get("recurrence")) }}
+      {{ meta_entry("Timezone", item.get("timezone")) }}
+      {{ meta_entry("Audience", item.get("audience")) }}
+      {{ meta_entry("Capacity", item.get("capacity")) }}
     </dl>
-    {{ tag_list(item.topics) }}
+    {{ tag_list(item.get("topics")) }}
     <div class="community-card__actions">
       {{ primary_cta(item) }}
-      {% if item.booking_url %}
-      <a href="{{ item.booking_url }}" class="osl-inline-button osl-inline-button--subtle" target="_blank" rel="noopener">Book a slot</a>
+      {% if item.get("booking_url") %}
+      <a href="{{ item.get("booking_url") }}" class="osl-inline-button osl-inline-button--subtle" target="_blank" rel="noopener">Book a slot</a>
       {% endif %}
     </div>
   </div>
@@ -249,14 +249,14 @@
 {% set page_title = page.meta.get("title", page.title) %}
 {% set page_description = page.meta.get("description", "Community-led events, resources, courses, mentoring, and other opportunities shared by OSL community members.") %}
 {% set section_label = page.meta.get("section_label", "Partnership") %}
-{% set section_slug = page.url.split("/")[0] %}
+{% set section_slug = page.public_path.split("/")[1] %}
 {% if not section_slug %}{% set section_slug = "partnership" %}{% endif %}
 {% set page_theme = page.meta.get("page_theme", "partnership") %}
 {% set hero_words = page.meta.get("hero_words", ["Discover", "Participate", "Contribute"]) %}
 {% set submission_channel = submission.get("channel", "community-initiatives") %}
 {% set submission_url = submission.get("discord_url", "/discord/") %}
 
-<section class="osl-page osl-page--community osl-page--section-{{ section_slug }} osl-page--theme-{{ page_theme }}">
+<section data-doukimd-search class="osl-page osl-page--community osl-page--section-{{ section_slug }} osl-page--theme-{{ page_theme }}">
   <div class="osl-page-shell">
     <header class="osl-page-hero">
       <div class="osl-page-hero__content">
@@ -278,7 +278,7 @@
     </header>
 
     <article class="osl-markdown community-intro">
-      {{ page.content }}
+      {{ content | safe }}
     </article>
 
     <nav class="community-switchboard" aria-label="Community partner opportunity types">

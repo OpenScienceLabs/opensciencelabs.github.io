@@ -1,17 +1,17 @@
 {% extends "base.html" %}
 
-{% set hero_image    = page.meta.hero_image    or "/images/home/header.jpg" %}
-{% set hero_title    = page.meta.hero_title    or "We grow by building together." %}
-{% set hero_blurb    = page.meta.hero_blurb    or "Every conversation, every shared discovery, and every contribution can help us grow. We bring people and open-source projects together to advance science and technology through open collaboration." %}
-{% set cta_primary   = page.meta.cta_primary   or {"label":"Discover our community", "href":"/discord/"} %}
-{% set cta_secondary = page.meta.cta_secondary or {"label":"Explore our philosophy", "href":"/about/formula/"} %}
+{% set hero_image    = page.meta.get("hero_image") or "/images/home/header.jpg" %}
+{% set hero_title    = page.meta.get("hero_title") or "We grow by building together." %}
+{% set hero_blurb    = page.meta.get("hero_blurb") or "Every conversation, every shared discovery, and every contribution can help us grow. We bring people and open-source projects together to advance science and technology through open collaboration." %}
+{% set cta_primary   = page.meta.get("cta_primary") or {"label":"Discover our community", "href":"/discord/"} %}
+{% set cta_secondary = page.meta.get("cta_secondary") or {"label":"Explore our philosophy", "href":"/about/formula/"} %}
 
 {% block header_extra %}
   <link rel="stylesheet" href="/css/home.css">
 {% endblock header_extra %}
 
 {% block content %}
-<div class="home-editorial">
+<div data-doukimd-search class="home-editorial">
   <section class="home-hero" style="--hero-image: url('{{ hero_image }}')" aria-labelledby="home-title">
     <div class="home-hero__copy">
       <p class="home-kicker">Open Science Labs</p>
@@ -39,7 +39,7 @@
     <div class="home-feature-row__image" style="--section-image: url('/images/home/Formula-pana.png')" aria-hidden="true"></div>
   </section>
 
-  <section class="home-experience" aria-labelledby="home-experience-title">
+  <section id="the-osl-experience" class="home-experience" aria-labelledby="home-experience-title">
     <header class="home-experience-heading">
       <p class="home-kicker">The OSL experience</p>
       <h2 id="home-experience-title">Small actions. Meaningful connections. Lasting impact.</h2>
@@ -162,7 +162,7 @@
     </div>
   </section>
 
-  <section class="home-split" aria-labelledby="home-habits-title">
+  <section id="small-habits-shape-who-we-become" class="home-split" aria-labelledby="home-habits-title">
     <div class="home-split__image" style="--split-image: url('/images/home/International cooperation-bro.png')" aria-hidden="true"></div>
     <div class="home-split__content">
       <p class="home-kicker">A lifelong investment</p>
@@ -254,7 +254,7 @@
     </ul>
   </section>
 
-  <section class="home-cta">
+  <section id="start-wherever-you-are" class="home-cta">
     <div>
       <p class="home-kicker">Join the community</p>
       <h2>Start wherever you are.</h2>

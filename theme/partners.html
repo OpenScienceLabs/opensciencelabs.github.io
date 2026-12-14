@@ -5,9 +5,9 @@
 {% endblock header_extra %}
 
 {% block content_inner %}
-{{ page.content }}
+{{ content | safe }}
 
-<section class="partners-directory" aria-label="Partner organizations">
+<section data-doukimd-search class="partners-directory" aria-label="Partner organizations">
   <div class="directory-heading directory-heading--inside">
     <p class="directory-eyebrow">{{ page.meta["partners"]|length }} partners</p>
     <h2>Organizations collaborating with OSL</h2>

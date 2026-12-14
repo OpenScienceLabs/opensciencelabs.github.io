@@ -131,7 +131,7 @@ class ExplorerTests(unittest.TestCase):
             with self.subTest(path=unsafe), self.assertRaises(ValueError):
                 export.collect(client, SETTINGS, NOW)
 
-    def test_route_catalog_uses_mkdocs_urls_not_visitor_input(self):
+    def test_route_catalog_uses_catalog_urls_not_visitor_input(self):
         """Exclude hidden files, assets and unsafe route syntax."""
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
@@ -145,13 +145,15 @@ class ExplorerTests(unittest.TestCase):
                 "image.svg",
             ):
                 (pages / name).write_text("# Synthetic route fixture")
-            config = root / "mkdocs.yml"
-            config.write_text("site_name: Synthetic\ndocs_dir: pages\n")
-            self.assertEqual(public_routes(config), ["/", "/project/"])
-            config.write_text(
-                "site_name: Synthetic\ndocs_dir: pages\n"
-                "use_directory_urls: false\n"
+            config = root / "doukimd.yaml"
+            base = (
+                "site: {title: Synthetic}\nproject: {name: fixture}\n"
+                "docs_dir: pages\ncontent: {exclude: [excluded.md]}\n"
             )
+            (pages / "excluded.md").write_text("# Excluded")
+            config.write_text(base + "routing: {style: directory}\n")
+            self.assertEqual(public_routes(config), ["/", "/project/"])
+            config.write_text(base)
             self.assertEqual(
                 public_routes(config), ["/index.html", "/project.html"]
             )

@@ -4,7 +4,7 @@
 {% set page_title = page.meta.get("title", page.title) %}
 {% set page_description = page.meta.get("description") %}
 {% set section_label = page.meta.get("section_label", "Open Science Labs") %}
-{% set section_slug = page.url.split("/")[0] %}
+{% set section_slug = page.public_path.split("/")[1] %}
 {% if not section_slug %}{% set section_slug = "general" %}{% endif %}
 {% set page_theme = page.meta.get("page_theme", section_slug) %}
 {% set hero_words = page.meta.get("hero_words", ["Learn", "Build", "Share"]) %}
@@ -14,7 +14,7 @@
     <header class="osl-page-hero">
       <div class="osl-page-hero__content">
         <p class="osl-page-kicker">{{ section_label }}</p>
-        <h1>{{ page_title or config.site_name }}</h1>
+        <h1>{{ page_title or site.title }}</h1>
         {% if page_description and page_description != page_title %}
           <p class="osl-page-description">{{ page_description }}</p>
         {% endif %}
@@ -32,7 +32,7 @@
 
     <article class="osl-markdown">
       {% block content_inner %}
-        {{ page.content }}
+        {{ content | safe }}
       {% endblock content_inner %}
     </article>
   </div>

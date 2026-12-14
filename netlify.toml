@@ -1,5 +1,8 @@
+[build.environment]
+PYTHON_VERSION = "3.11"
+
 [build]
-publish = "build"
+publish = "site"
 command = """
 QUARTO_VERSION="1.11.9" &&
 mkdir -p "$HOME/.local/opt" &&
@@ -10,6 +13,7 @@ python -m pip install --upgrade pip &&
 python -m pip install poetry &&
 poetry check &&
 poetry install &&
-poetry run python -m nltk.downloader punkt &&
+npm ci --ignore-scripts --no-audit --no-fund &&
+if [ "$(git rev-parse --is-shallow-repository)" = true ]; then git fetch --unshallow; fi &&
 poetry run makim pages.build
 """
