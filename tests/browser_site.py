@@ -22,6 +22,25 @@ def with_portuguese(route):
     route.fulfill(response=response, json=records)
 
 
+def check_section_navigation(page, base: str, mobile: bool) -> None:
+    """Verify that each section menu selects only the current page."""
+    for path, title in (
+        ("projects/alliance/coordinator/", "Alliance Coordinator"),
+        ("projects/list/", "Alliance Projects"),
+        ("programs/external/gsoc/guides/mentors/", "Mentors Guide"),
+    ):
+        page.goto(urljoin(base, path))
+        if mobile:
+            page.locator(".osl-mobile-section-nav__summary").click()
+        section = page.locator(
+            ".osl-mobile-section-nav" if mobile else ".osl-side-nav"
+        )
+        current = section.locator('a[aria-current="page"]')
+        expect(current).to_be_visible()
+        expect(current).to_have_text(title)
+        expect(section.locator("a.active")).to_have_count(1)
+
+
 def check_site(browser, base: str, mobile: bool) -> None:
     """Use navigation, local index, blog controls and article pages."""
     width = 390 if mobile else 1440
@@ -53,21 +72,7 @@ def check_site(browser, base: str, mobile: bool) -> None:
     search.press("ArrowDown")
     search.press("Enter")
     expect(page.locator(".team-card").first).to_be_visible()
-    for path, title in (
-        ("projects/alliance/coordinator/", "Alliance Coordinator"),
-        ("projects/list/", "Alliance Projects"),
-        ("programs/external/gsoc/guides/mentors/", "Mentors Guide"),
-    ):
-        page.goto(urljoin(base, path))
-        if mobile:
-            page.locator(".osl-mobile-section-nav__summary").click()
-        section = page.locator(
-            ".osl-mobile-section-nav" if mobile else ".osl-side-nav"
-        )
-        current = section.locator('a[aria-current="page"]')
-        expect(current).to_be_visible()
-        expect(current).to_have_text(title)
-        expect(section.locator("a.active")).to_have_count(1)
+    check_section_navigation(page, base, mobile)
     for path, card in (
         ("partnership/partners/", ".partner-card"),
         ("projects/list/", ".project-card"),
