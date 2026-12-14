@@ -46,6 +46,7 @@ def check_section_navigation(page, base: str, mobile: bool) -> None:
         for guide in ("Contribution Guidelines", "Coding Tips"):
             expect(section.get_by_text(guide, exact=True)).to_have_count(1)
         if path.startswith("programs/external/gsoc/"):
+            expect(section.get_by_text("Guides Overview")).to_have_count(0)
             groups = section.locator(
                 ".osl-mobile-section-nav__group-summary"
                 if mobile
@@ -60,9 +61,12 @@ def check_section_navigation(page, base: str, mobile: bool) -> None:
             expect(
                 section.get_by_text("OSL Alliance", exact=True)
             ).to_have_count(1)
-    for legacy in ("programs/", "programs/external/"):
+    old_guide = "programs/external/gsoc/guides/contributor/"
+    for legacy in ("programs/", "programs/external/", old_guide):
         page.goto(urljoin(base, legacy))
         expect(page).to_have_url(urljoin(base, "programs/external/gsoc/"))
+    page.goto(urljoin(base, old_guide + "#review-process"))
+    expect(page.locator("#review-process")).to_be_visible()
 
 
 def check_site(browser, base: str, mobile: bool) -> None:

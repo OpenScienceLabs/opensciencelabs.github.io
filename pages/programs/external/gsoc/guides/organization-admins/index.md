@@ -27,12 +27,13 @@ across projects and each project's preferred community channel for its work.
 
 Before applying, confirm that participating projects are active, have released
 software under an OSI-approved license, and have the capacity to mentor.
-Google's mentoring organization guidance expects an established organization
-(at least 18 months old) with at least five active community members. Check the
+Google's mentoring organization guidance expects an established organization (at
+least 18 months old) with at least five active community members. Check the
 applicable umbrella organization requirements in the
 [official GSoC rules](https://summerofcode.withgoogle.com/rules), the
 [official GSoC timeline](https://developers.google.com/open-source/gsoc/timeline),
-and the [Mentor Guide](https://google.github.io/gsocguides/mentor/org-application).
+and the
+[Mentor Guide](https://google.github.io/gsocguides/mentor/org-application).
 
 Ensure the public project ideas list is current, with realistic scope, expected
 outcomes, skills, mentors, and community contacts. Verify each project's public
@@ -91,7 +92,3 @@ Review concerns and evaluation decisions with mentors, including evidence of
 missed expectations, support provided, and feedback shared with the contributor.
 Address gaps in mentoring support as well as contributor engagement. Follow the
 current GSoC evaluation process and communicate decisions clearly.
-
----
-
-See the [GSoC guide overview](../contributor/index.md) for all roles.

@@ -101,8 +101,6 @@ navigation:
               path: programs/external/gsoc/ai-policy/index.md
             - title: Guides
               children:
-                - title: Guides Overview
-                  path: programs/external/gsoc/guides/contributor/index.md
                 - title: Organization Admins Guide
                   path: programs/external/gsoc/guides/organization-admins/index.md
                 - title: Mentors Guide
