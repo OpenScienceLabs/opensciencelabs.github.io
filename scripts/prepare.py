@@ -128,7 +128,11 @@ def prepare(render: bool) -> None:
         raise ValueError("Refusing to stage symlinks in pages")
     DESTINATION.parent.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=DESTINATION.parent) as folder:
-        staged = Path(folder) / "pages"
+        # Quarto may stop project discovery at the hidden cache directory.
+        project = Path(folder)
+        shutil.copyfile(ROOT / "_quarto.yml", project / "_quarto.yml")
+        shutil.copytree(ROOT / "scripts/quarto", project / "scripts/quarto")
+        staged = project / "pages"
         shutil.copytree(
             PAGES, staged, ignore=shutil.ignore_patterns(".ipynb_checkpoints")
         )

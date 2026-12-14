@@ -10,6 +10,9 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 from doukimd.build import page_catalog
+from markdown_it import MarkdownIt
+
+from scripts.prepare import split_document
 
 SITE = Path("site")
 DOMAIN = "https://opensciencelabs.org/"
@@ -42,6 +45,32 @@ class SiteChecks(unittest.TestCase):
                 (SITE / source.relative_to("pages")).read_bytes(),
                 source.read_bytes(),
             )
+
+    def test_quarto_root_links(self) -> None:
+        """Check root links from the final URL, including index-en/."""
+        markdown = MarkdownIt()
+        for page in self.catalog:
+            if not page.origin or not page.origin.endswith(".qmd"):
+                continue
+            _, body = split_document(Path(page.origin))
+            targets = {
+                urljoin(DOMAIN, href)
+                for token in markdown.parse(body)
+                for link in token.children or []
+                if link.type == "link_open"
+                and (href := link.attrGet("href")).startswith("/")
+            }
+            if not targets:
+                continue
+            output = SITE / page.public_path.lstrip("/") / "index.html"
+            html = BeautifulSoup(output.read_text(), "html.parser")
+            published = {
+                urljoin(page.canonical_url, link["href"])
+                for link in html.select(".post_body a[href]")
+            }
+            with self.subTest(article=page.origin):
+                for target in targets:
+                    self.assertIn(target, published)
 
     def test_publishing(self):
         """Keep both RSS feeds and both sitemap representations consistent."""

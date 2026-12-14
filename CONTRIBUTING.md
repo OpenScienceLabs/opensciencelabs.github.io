@@ -91,6 +91,11 @@ dependencies and activate it.
   after editing a Quarto article. Production builds render with `--no-execute`,
   so include the saved figures and outputs that readers need.
 
+  In Markdown and Quarto, start site links at the root of `pages/` and keep the
+  trailing slash for directories. For example, use `[About](/about/)` or
+  `[Projects](/projects/list/)` from any article. DoukiMD adjusts the published
+  URL for the page's location.
+
 3. **Building and viewing**
 
    Run `makim pages.build` from a full checkout. The preparation step stages

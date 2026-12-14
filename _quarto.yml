@@ -3,3 +3,8 @@
 format:
   gfm:
     variant: +yaml_metadata_block
+
+filters:
+  - scripts/quarto/preserve-root-links.lua
+  - quarto
+  - scripts/quarto/restore-root-links.lua
