@@ -27,7 +27,9 @@ def restore(path=SNAPSHOT, run=git):
         raise RuntimeError(
             "Cannot inspect snapshot branch; refusing to deploy"
         )
-    fetched = run("fetch", "--no-tags", "--depth=1", "origin", "gh-pages")
+    # A depth limit on gh-pages makes the whole checkout shallow, so
+    # DoukiMD would skip Git dates for the site collections on main.
+    fetched = run("fetch", "--no-tags", "origin", "gh-pages")
     if fetched.returncode:
         raise RuntimeError("Cannot fetch snapshot branch; refusing to deploy")
     listing = run(
