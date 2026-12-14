@@ -14,10 +14,12 @@
 covering how to avoid dependency resolution issues.
 ">
     <meta name="keywords" content="open science,data science,latam">
-    <meta name="last-modified" content="2026-12-13">
-    <meta name="DC.date.modified" content="2026-12-13">
-    <meta property="og:updated_time" content="2026-12-13T00:00:00Z">
+    
+    <meta name="last-modified" content="2026-04-29">
+    <meta name="DC.date.modified" content="2026-04-29">
+    <meta property="og:updated_time" content="2026-04-29T00:00:00Z">
 
+    
     <meta property="og:locale" content="es">
     <meta property="og:locale:alternate" content="pt">
     <meta property="og:type" content="website">
@@ -26,11 +28,11 @@ covering how to avoid dependency resolution issues.
     <meta property="og:description" content="A step-by-step guide to packaging and publishing VS Code extensions with pnpm and vsce, 
 covering how to avoid dependency resolution issues.
 ">
-    <meta property="og:image" content="/images/thumbnail.png">
+    <meta property="og:image" content="https://opensciencelabs.org/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/header.png">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Packaging a VS Code Extension Using pnpm and VSCE">
-    <meta name="twitter:image" content="/images/thumbnail.png">
+    <meta name="twitter:image" content="https://opensciencelabs.org/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/header.png">
     <meta name="twitter:creator" content="">
 
     <script type="application/ld+json">
@@ -38,7 +40,7 @@ covering how to avoid dependency resolution issues.
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "Packaging a VS Code Extension Using pnpm and VSCE",
-        "dateModified": "2026-12-13T00:00:00Z",
+        "dateModified": "2026-04-29T00:00:00Z",
         "url": "https://opensciencelabs.org/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/"
       }
     </script>
@@ -57,32 +59,33 @@ covering how to avoid dependency resolution issues.
 
     <link rel="canonical" href="https://opensciencelabs.org/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/">
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
-    <link rel="manifest" href="/icons/site.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
+    <link rel="manifest" href="../../icons/site.webmanifest">
 
-    <link rel="alternate" type="application/rss+xml" href="/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_updated.xml" title="Open Science Labs">
+    
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-          crossorigin="anonymous">
+    <link rel="stylesheet" href="../../vendor/bootstrap/dist/css/bootstrap.min.css">
 
     <!-- Icons -->
     <link rel="preconnect" href="https://use.fontawesome.com" crossorigin>
     <link rel="stylesheet" href="https://use.fontawesome.com/aa402b3835.css">
 
     <!-- Your theme CSS (order matters) -->
-    <link rel="stylesheet" href="/css/tokens.css">
-    <link rel="stylesheet" href="/css/base.css">
-    <link rel="stylesheet" href="/css/nav.css">
-    <link rel="stylesheet" href="/css/search.css">
-    <link rel="stylesheet" href="/css/content.css">
-    <link rel="stylesheet" href="/css/code.css">
-    <link rel="stylesheet" href="/css/footer.css">
-    <link rel="stylesheet" href="/css/utilities.css">
-    <link rel="stylesheet" href="/css/blog.css">
+    <link rel="stylesheet" href="../../css/tokens.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/nav.css">
+    <link rel="stylesheet" href="../../css/search.css">
+    <link rel="stylesheet" href="../../css/content.css">
+    <link rel="stylesheet" href="../../css/code.css">
+    <link rel="stylesheet" href="../../css/footer.css">
+    <link rel="stylesheet" href="../../css/utilities.css">
+    <link rel="stylesheet" href="../../css/blog.css">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-213158050-1"></script>
     <script>
@@ -91,8 +94,7 @@ covering how to avoid dependency resolution issues.
       gtag("js", new Date); gtag("config", "UA-213158050-1");
     </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <script src="../../vendor/bootstrap/dist/js/bootstrap.bundle.min.js" defer></script>
 
     
     
@@ -133,7 +135,7 @@ covering how to avoid dependency resolution issues.
 
           <!-- Brand -->
           <a class="navbar-brand d-flex align-items-center gap-2" href="/" title="Open Science Labs">
-            <img src="/images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
+            <img src="../../images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
           </a>
 
           <!-- Mobile toggler (offcanvas) -->
@@ -152,10 +154,10 @@ covering how to avoid dependency resolution issues.
 
                 
                   <!-- Top-level single page -->
-                  <li class="nav-item ">
-                    <a class="nav-link "
+                  <li class="nav-item nav_active">
+                    <a class="nav-link active"
                       href="../"
-                      aria-current="false">
+                      aria-current="page">
                       Blog
                     </a>
                   </li>
@@ -734,7 +736,7 @@ covering how to avoid dependency resolution issues.
 
           <!-- Desktop search (RIGHT side) -->
           <form class="d-none d-lg-block ms-lg-auto order-lg-2 position-relative" role="search">
-            <label for="mkdocs-search" class="visually-hidden">Search</label>
+            <label for="osl-search" class="visually-hidden">Search</label>
             <div class="input-group input-group-sm searchbar flex-nowrap">
               <span class="input-group-text bg-transparent border-0 pe-2">
                 <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -742,7 +744,7 @@ covering how to avoid dependency resolution issues.
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search"
+              <input id="osl-search"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -772,7 +774,7 @@ covering how to avoid dependency resolution issues.
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search-mobile"
+              <input id="osl-search-mobile"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -787,8 +789,8 @@ covering how to avoid dependency resolution issues.
                 <!-- Single page -->
                 <div class="accordion-item bg-transparent">
                   <div class="accordion-header">
-                    <a class="nav-link mobile-nav-top "
-                       href="../">Blog</a>
+                    <a class="nav-link mobile-nav-top active"
+                       href="../" aria-current="page">Blog</a>
                   </div>
                 </div>
 
@@ -1154,19 +1156,33 @@ covering how to avoid dependency resolution issues.
         <span class="meta_item">
           <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
           <time class="post_date" datetime="2025-08-31">
-            Aug 31, 2025
+            2025-08-31
           </time>
         </span>
         
       </div>
 
       
+        <div class="post_tags">
+          
+            <a href="../#tag=Makim" title="Makim" class="post_tag button button_translucent">Makim</a>
+          
+            <a href="../#tag=Automation" title="Automation" class="post_tag button button_translucent">Automation</a>
+          
+            <a href="../#tag=VSCode" title="VSCode" class="post_tag button button_translucent">VSCode</a>
+          
+            <a href="../#tag=pnpm" title="pnpm" class="post_tag button button_translucent">pnpm</a>
+          
+            <a href="../#tag=esbuild" title="esbuild" class="post_tag button button_translucent">esbuild</a>
+          
+        </div>
+      
     </div>
 
     
     <figure class="blog-hero__media">
       <img loading="lazy" decoding="async"
-           src="/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/header.png"
+           src="header.png"
            alt="Packaging a VS Code Extension Using pnpm and VSCE">
     </figure>
     
@@ -1192,77 +1208,80 @@ covering how to avoid dependency resolution issues.
     </aside>
 
     <div class="post_body osl-markdown">
-      <h1 id="packaging-a-vs-code-extension-using-pnpm-and-vsce">Packaging a VS Code Extension Using pnpm and VSCE<a class="headerlink" href="#packaging-a-vs-code-extension-using-pnpm-and-vsce" title="Permanent link"> #</a></h1>
+      <h1 id="packaging-a-vs-code-extension-using-pnpm-and-vsce">Packaging a VS Code Extension Using pnpm and VSCE <a class="heading-permalink" href="#packaging-a-vs-code-extension-using-pnpm-and-vsce" aria-label="Permalink to Packaging a VS Code Extension Using pnpm and VSCE">#</a></h1>
 <p>VS Code’s <code>vsce</code> tool doesn’t play nicely with <code>pnpm</code> out of the box;
 here’s a proven workaround using bundling and the <code>--no-dependencies</code>
 flag to get things running smoothly.</p>
 <hr />
-<h2 id="why-pnpm-vsce-can-be-problematic">Why pnpm + vsce can be problematic<a class="headerlink" href="#why-pnpm-vsce-can-be-problematic" title="Permanent link"> #</a></h2>
+<h2 id="why-pnpm-vsce-can-be-problematic">Why pnpm + vsce can be problematic <a class="heading-permalink" href="#why-pnpm-vsce-can-be-problematic" aria-label="Permalink to Why pnpm + vsce can be problematic">#</a></h2>
 <p><code>vsce</code> relies on <code>npm list --production --parseable --depth=99999</code>,
 which fails under pnpm’s symlink-based dependency management, often
-throwing <code>npm ERR! missing:</code> errors.\
+throwing <code>npm ERR! missing:</code> errors.<br />
 (<a href="https://github.com/microsoft/vscode-vsce/issues/421">github.com</a>,
 <a href="https://daydreamer-riri.me/posts/compatibility-issues-between-vsce-and-pnpm/">daydreamer-riri.me</a>)</p>
 <hr />
-<h2 id="solution-overview">Solution Overview<a class="headerlink" href="#solution-overview" title="Permanent link"> #</a></h2>
+<h2 id="solution-overview">Solution Overview <a class="heading-permalink" href="#solution-overview" aria-label="Permalink to Solution Overview">#</a></h2>
 <ol>
 <li><strong>Bundle your extension</strong> using a bundler such as <strong>esbuild</strong> or
-    <strong>Webpack</strong></li>
+<strong>Webpack</strong></li>
 <li><strong>Use <code>--no-dependencies</code></strong> when running <code>vsce package</code> and
-    <code>vsce publish</code></li>
+<code>vsce publish</code></li>
 </ol>
 <p>Because all dependencies are bundled, <code>vsce</code> no longer needs to resolve
 them from <code>node_modules</code>.</p>
 <hr />
-<h2 id="step-by-step-setup">Step-by-Step Setup<a class="headerlink" href="#step-by-step-setup" title="Permanent link"> #</a></h2>
-<h3 id="1-install-tools">1. Install Tools<a class="headerlink" href="#1-install-tools" title="Permanent link"> #</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pnpm<span class="w"> </span>add<span class="w"> </span>-D<span class="w"> </span>@vscode/vsce<span class="w"> </span>esbuild
-</span></code></pre></div>
+<h2 id="step-by-step-setup">Step-by-Step Setup <a class="heading-permalink" href="#step-by-step-setup" aria-label="Permalink to Step-by-Step Setup">#</a></h2>
+<h3 id="1-install-tools">1. Install Tools <a class="heading-permalink" href="#1-install-tools" aria-label="Permalink to 1. Install Tools">#</a></h3>
+<pre class="highlight"><code>pnpm<span class="w"> </span>add<span class="w"> </span>-D<span class="w"> </span>@vscode/vsce<span class="w"> </span>esbuild
+</code></pre>
 <p>@vscode/vsce` is the CLI for packaging and publishing VSCode
 extensions. Recent versions (e.g., v3.6.0) support npm (≥6) and Yarn
 (1.x), but don’t officially support pnpm.</p>
-<h3 id="2-configure-packagejson">2. Configure <code>package.json</code><a class="headerlink" href="#2-configure-packagejson" title="Permanent link"> #</a></h3>
+<div id="2-configure-packagejson"></div>
+<h3 id="2-configure-package-json">2. Configure <code>package.json</code> <a class="heading-permalink" href="#2-configure-package-json" aria-label="Permalink to 2. Configure `package.json`">#</a></h3>
 <p>Scripts Add build and packaging commands: jsonc Copy code</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">&quot;scripts&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="nt">&quot;vscode:prepublish&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;pnpm run bundle&quot;</span><span class="p">,</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="nt">&quot;bundle&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;esbuild ./src/extension.ts --bundle --outfile=out/main.js --external:vscode --format=cjs --platform=node --minify&quot;</span><span class="p">,</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="nt">&quot;package&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;pnpm vsce package --no-dependencies&quot;</span><span class="p">,</span>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">    </span><span class="nt">&quot;publish&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;pnpm vsce publish --no-dependencies&quot;</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">  </span><span class="p">}</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="p">}</span>
-</span></code></pre></div>
+<pre class="highlight"><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;scripts&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;vscode:prepublish&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;pnpm run bundle&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;bundle&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;esbuild ./src/extension.ts --bundle --outfile=out/main.js --external:vscode --format=cjs --platform=node --minify&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;package&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;pnpm vsce package --no-dependencies&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;publish&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;pnpm vsce publish --no-dependencies&quot;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre>
 <ul>
 <li><code>vscode:prepublish</code>: runs before packaging; bundles source using
-  esbuild</li>
+esbuild</li>
 <li><code>bundle</code>: compiles <code>extension.ts</code> into <code>out/main.js</code> and excludes the
-  <code>vscode</code> module</li>
+<code>vscode</code> module</li>
 <li><code>package</code> / <code>publish</code>: calls VSCE via pnpm, skipping dependency
-  resolution</li>
+resolution</li>
 </ul>
-<h3 id="3-why-it-works">3. Why It Works<a class="headerlink" href="#3-why-it-works" title="Permanent link"> #</a></h3>
+<h3 id="3-why-it-works">3. Why It Works <a class="heading-permalink" href="#3-why-it-works" aria-label="Permalink to 3. Why It Works">#</a></h3>
 <p>By bundling dependencies manually, <code>vsce</code> doesn’t need to resolve them
 during packaging or publishing. The <code>--no-dependencies</code> option avoids
 pnpm’s symlink issues entirely.</p>
-<h2 id="sample-packagejson-snippet">Sample <code>package.json</code> Snippet<a class="headerlink" href="#sample-packagejson-snippet" title="Permanent link"> #</a></h2>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">&quot;devDependencies&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="nt">&quot;@vscode/vsce&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;^3.6.0&quot;</span><span class="p">,</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span><span class="nt">&quot;esbuild&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;^0.XX.X&quot;</span>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">  </span><span class="p">},</span>
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">  </span><span class="nt">&quot;scripts&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="nt">&quot;vscode:prepublish&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;pnpm run bundle&quot;</span><span class="p">,</span>
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="nt">&quot;bundle&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;esbuild ./src/extension.ts --bundle --outfile=out/main.js --external:vscode --format=cjs --platform=node --minify&quot;</span><span class="p">,</span>
-</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="nt">&quot;package&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;pnpm vsce package --no-dependencies&quot;</span><span class="p">,</span>
-</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">    </span><span class="nt">&quot;publish&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;pnpm vsce publish --no-dependencies&quot;</span>
-</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">  </span><span class="p">}</span>
-</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="p">}</span>
-</span></code></pre></div>
-<h3 id="wrap-up"><strong>Wrap-Up</strong><a class="headerlink" href="#wrap-up" title="Permanent link"> #</a></h3>
+<div id="sample-packagejson-snippet"></div>
+<h2 id="sample-package-json-snippet">Sample <code>package.json</code> Snippet <a class="heading-permalink" href="#sample-package-json-snippet" aria-label="Permalink to Sample `package.json` Snippet">#</a></h2>
+<pre class="highlight"><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">&quot;devDependencies&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;@vscode/vsce&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;^3.6.0&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;esbuild&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;^0.XX.X&quot;</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">&quot;scripts&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">&quot;vscode:prepublish&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;pnpm run bundle&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;bundle&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;esbuild ./src/extension.ts --bundle --outfile=out/main.js --external:vscode --format=cjs --platform=node --minify&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;package&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;pnpm vsce package --no-dependencies&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">&quot;publish&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;pnpm vsce publish --no-dependencies&quot;</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre>
+<h3 id="wrap-up"><strong>Wrap-Up</strong> <a class="heading-permalink" href="#wrap-up" aria-label="Permalink to **Wrap-Up**">#</a></h3>
 <p>Using <strong>pnpm</strong> with VS Code extensions involves a few extra steps
 because <code>vsce</code> doesn’t support pnpm’s dependency structure directly. The
-ideal workflow: <strong><em>Bundle your extension first</em><em>, then</em> </strong>Use
-<code>--no-dependencies</code>** to package and publish safely.</p>
+ideal workflow: <em><strong>Bundle your extension first</strong>, then</em> <strong>Use
+<code>--no-dependencies</code></strong> to package and publish safely.</p>
+
     </div>
   </div>
 </article>
@@ -1271,8 +1290,10 @@ ideal workflow: <strong><em>Bundle your extension first</em><em>, then</em> </st
           <div class="mt-4">
             <small class="badge-updated">
               
-                Last update: <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2026-04-29</span>
+                Last update: 2026-04-29
               
+              
+                &nbsp;•&nbsp;Created: 2025-08-31
               
             </small>
           </div>
@@ -1359,7 +1380,7 @@ ideal workflow: <strong><em>Bundle your extension first</em><em>, then</em> </st
       <div class="container-xxl">
         <div class="footer_inner">
           <div class="d-flex align-items-center gap-3">
-            <img src="/icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
+            <img src="../../icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
             <div class="d-flex align-items-center gap-3">
               <a href="https://github.com/OpenScienceLabs" target="_blank" aria-label="GitHub">
                 <svg class="icon"><use xlink:href="#github"/></svg>
@@ -1409,17 +1430,17 @@ ideal workflow: <strong><em>Bundle your extension first</em><em>, then</em> </st
     </footer>
 
     <!-- Lunr core -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr@2.3.9/lunr.min.js" defer></script>
+    <script src="../../vendor/lunr/lunr.js" defer></script>
 
     <!-- OPTIONAL: language support (Spanish/Portuguese); keep only what you need -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.stemmer.support.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.es.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.pt.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.multi.min.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.stemmer.support.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.es.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.pt.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.multi.js" defer></script>
 
     <!-- Your search UI/logic (must come after Lunr) -->
-    <script src="/js/osl-search.js" defer></script>
-    <script src="/js/theme.js" defer></script>
+    <script src="../../js/osl-search.js" data-index="../../search.json" defer></script>
+    <script src="../../js/theme.js" defer></script>
 
     
 

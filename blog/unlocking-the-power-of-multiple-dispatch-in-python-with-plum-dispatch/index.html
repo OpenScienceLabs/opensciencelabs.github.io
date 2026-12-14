@@ -17,10 +17,12 @@ differently based on the type of their arguments. This is where plum-dispatch
 comes into play.
 ">
     <meta name="keywords" content="open science,data science,latam">
-    <meta name="last-modified" content="2026-12-13">
-    <meta name="DC.date.modified" content="2026-12-13">
-    <meta property="og:updated_time" content="2026-12-13T00:00:00Z">
+    
+    <meta name="last-modified" content="2026-04-29">
+    <meta name="DC.date.modified" content="2026-04-29">
+    <meta property="og:updated_time" content="2026-04-29T00:00:00Z">
 
+    
     <meta property="og:locale" content="es">
     <meta property="og:locale:alternate" content="pt">
     <meta property="og:type" content="website">
@@ -32,11 +34,11 @@ paradigm is multiple dispatch (or multimethods), which allows functions to behav
 differently based on the type of their arguments. This is where plum-dispatch
 comes into play.
 ">
-    <meta property="og:image" content="/images/thumbnail.png">
+    <meta property="og:image" content="https://opensciencelabs.org/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/header.png">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch">
-    <meta name="twitter:image" content="/images/thumbnail.png">
+    <meta name="twitter:image" content="https://opensciencelabs.org/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/header.png">
     <meta name="twitter:creator" content="">
 
     <script type="application/ld+json">
@@ -44,7 +46,7 @@ comes into play.
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch",
-        "dateModified": "2026-12-13T00:00:00Z",
+        "dateModified": "2026-04-29T00:00:00Z",
         "url": "https://opensciencelabs.org/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/"
       }
     </script>
@@ -63,32 +65,33 @@ comes into play.
 
     <link rel="canonical" href="https://opensciencelabs.org/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/">
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
-    <link rel="manifest" href="/icons/site.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
+    <link rel="manifest" href="../../icons/site.webmanifest">
 
-    <link rel="alternate" type="application/rss+xml" href="/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_updated.xml" title="Open Science Labs">
+    
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-          crossorigin="anonymous">
+    <link rel="stylesheet" href="../../vendor/bootstrap/dist/css/bootstrap.min.css">
 
     <!-- Icons -->
     <link rel="preconnect" href="https://use.fontawesome.com" crossorigin>
     <link rel="stylesheet" href="https://use.fontawesome.com/aa402b3835.css">
 
     <!-- Your theme CSS (order matters) -->
-    <link rel="stylesheet" href="/css/tokens.css">
-    <link rel="stylesheet" href="/css/base.css">
-    <link rel="stylesheet" href="/css/nav.css">
-    <link rel="stylesheet" href="/css/search.css">
-    <link rel="stylesheet" href="/css/content.css">
-    <link rel="stylesheet" href="/css/code.css">
-    <link rel="stylesheet" href="/css/footer.css">
-    <link rel="stylesheet" href="/css/utilities.css">
-    <link rel="stylesheet" href="/css/blog.css">
+    <link rel="stylesheet" href="../../css/tokens.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/nav.css">
+    <link rel="stylesheet" href="../../css/search.css">
+    <link rel="stylesheet" href="../../css/content.css">
+    <link rel="stylesheet" href="../../css/code.css">
+    <link rel="stylesheet" href="../../css/footer.css">
+    <link rel="stylesheet" href="../../css/utilities.css">
+    <link rel="stylesheet" href="../../css/blog.css">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-213158050-1"></script>
     <script>
@@ -97,8 +100,7 @@ comes into play.
       gtag("js", new Date); gtag("config", "UA-213158050-1");
     </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <script src="../../vendor/bootstrap/dist/js/bootstrap.bundle.min.js" defer></script>
 
     
     
@@ -139,7 +141,7 @@ comes into play.
 
           <!-- Brand -->
           <a class="navbar-brand d-flex align-items-center gap-2" href="/" title="Open Science Labs">
-            <img src="/images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
+            <img src="../../images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
           </a>
 
           <!-- Mobile toggler (offcanvas) -->
@@ -158,10 +160,10 @@ comes into play.
 
                 
                   <!-- Top-level single page -->
-                  <li class="nav-item ">
-                    <a class="nav-link "
+                  <li class="nav-item nav_active">
+                    <a class="nav-link active"
                       href="../"
-                      aria-current="false">
+                      aria-current="page">
                       Blog
                     </a>
                   </li>
@@ -740,7 +742,7 @@ comes into play.
 
           <!-- Desktop search (RIGHT side) -->
           <form class="d-none d-lg-block ms-lg-auto order-lg-2 position-relative" role="search">
-            <label for="mkdocs-search" class="visually-hidden">Search</label>
+            <label for="osl-search" class="visually-hidden">Search</label>
             <div class="input-group input-group-sm searchbar flex-nowrap">
               <span class="input-group-text bg-transparent border-0 pe-2">
                 <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -748,7 +750,7 @@ comes into play.
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search"
+              <input id="osl-search"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -778,7 +780,7 @@ comes into play.
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search-mobile"
+              <input id="osl-search-mobile"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -793,8 +795,8 @@ comes into play.
                 <!-- Single page -->
                 <div class="accordion-item bg-transparent">
                   <div class="accordion-header">
-                    <a class="nav-link mobile-nav-top "
-                       href="../">Blog</a>
+                    <a class="nav-link mobile-nav-top active"
+                       href="../" aria-current="page">Blog</a>
                   </div>
                 </div>
 
@@ -1160,19 +1162,29 @@ comes into play.
         <span class="meta_item">
           <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
           <time class="post_date" datetime="2024-01-05">
-            Jan 05, 2024
+            2024-01-05
           </time>
         </span>
         
       </div>
 
       
+        <div class="post_tags">
+          
+            <a href="../#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+          
+            <a href="../#tag=multiple-dispatch" title="multiple-dispatch" class="post_tag button button_translucent">multiple-dispatch</a>
+          
+            <a href="../#tag=python" title="python" class="post_tag button button_translucent">python</a>
+          
+        </div>
+      
     </div>
 
     
     <figure class="blog-hero__media">
       <img loading="lazy" decoding="async"
-           src="/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/header.png"
+           src="header.png"
            alt="Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch">
     </figure>
     
@@ -1207,90 +1219,90 @@ incredibly powerful, particularly in complex applications such as
 mathematical computations, data processing, or when working with
 abstract syntax trees (ASTs). This is where <code>plum-dispatch</code> comes into
 play.</p>
-<h2 id="what-is-multiple-dispatch">What is Multiple Dispatch?<a class="headerlink" href="#what-is-multiple-dispatch" title="Permanent link"> #</a></h2>
+<h2 id="what-is-multiple-dispatch">What is Multiple Dispatch? <a class="heading-permalink" href="#what-is-multiple-dispatch" aria-label="Permalink to What is Multiple Dispatch?">#</a></h2>
 <p>Multiple dispatch is a feature where the function to be executed is
 determined by the types of multiple arguments. This is different from
 single dispatch (which Python supports natively via the
 <code>functools.singledispatch</code> decorator), where the function called depends
 only on the type of the first argument.</p>
-<h2 id="introducing-plum-dispatch">Introducing Plum-Dispatch<a class="headerlink" href="#introducing-plum-dispatch" title="Permanent link"> #</a></h2>
+<h2 id="introducing-plum-dispatch">Introducing Plum-Dispatch <a class="heading-permalink" href="#introducing-plum-dispatch" aria-label="Permalink to Introducing Plum-Dispatch">#</a></h2>
 <p><code>plum-dispatch</code> is a Python library that provides an efficient and
 easy-to-use implementation of multiple dispatch. It allows you to define
 multiple versions of a function, each tailored to different types of
 input arguments.</p>
-<h3 id="installation">Installation<a class="headerlink" href="#installation" title="Permanent link"> #</a></h3>
+<h3 id="installation">Installation <a class="heading-permalink" href="#installation" aria-label="Permalink to Installation">#</a></h3>
 <p>First things first, let’s install <code>plum-dispatch</code>:</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="err">!</span><span class="n">pip</span> <span class="n">install</span> <span class="n">plum</span><span class="o">-</span><span class="n">dispatch</span> <span class="o">-</span><span class="n">q</span>
-</span></code></pre></div>
-<h3 id="basic-usage">Basic Usage<a class="headerlink" href="#basic-usage" title="Permanent link"> #</a></h3>
+<pre class="highlight"><code><span class="err">!</span><span class="n">pip</span> <span class="n">install</span> <span class="n">plum</span><span class="o">-</span><span class="n">dispatch</span> <span class="o">-</span><span class="n">q</span>
+</code></pre>
+<h3 id="basic-usage">Basic Usage <a class="heading-permalink" href="#basic-usage" aria-label="Permalink to Basic Usage">#</a></h3>
 <p>To demonstrate the basic usage of <code>plum-dispatch</code>, let’s start with a
 simple example. Suppose we have a function that needs to behave
 differently when passed an integer versus when it’s passed a string.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span> <span class="nn">plum</span> <span class="kn">import</span> <span class="n">dispatch</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="k">class</span> <span class="nc">Processor</span><span class="p">:</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="nd">@dispatch</span>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="k">def</span> <span class="nf">process</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="nb">int</span><span class="p">):</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;Processing integer: </span><span class="si">{</span><span class="n">data</span><span class="si">}</span><span class="s2">&quot;</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="nd">@dispatch</span>
-</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>    <span class="k">def</span> <span class="nf">process</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="nb">str</span><span class="p">):</span>
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;Processing string: </span><span class="si">{</span><span class="n">data</span><span class="si">}</span><span class="s2">&quot;</span>
-</span></code></pre></div>
+<pre class="highlight"><code><span class="kn">from</span> <span class="nn">plum</span> <span class="kn">import</span> <span class="n">dispatch</span>
+
+
+<span class="k">class</span> <span class="nc">Processor</span><span class="p">:</span>
+    <span class="nd">@dispatch</span>
+    <span class="k">def</span> <span class="nf">process</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="nb">int</span><span class="p">):</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;Processing integer: </span><span class="si">{</span><span class="n">data</span><span class="si">}</span><span class="s2">&quot;</span>
+
+    <span class="nd">@dispatch</span>
+    <span class="k">def</span> <span class="nf">process</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="nb">str</span><span class="p">):</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;Processing string: </span><span class="si">{</span><span class="n">data</span><span class="si">}</span><span class="s2">&quot;</span>
+</code></pre>
 <p>In this example, <code>Processor</code> has two <code>process</code> methods, one for integers
 and one for strings. <code>plum-dispatch</code> takes care of determining which
 method to call based on the type of <code>data</code>.</p>
-<h3 id="advanced-example-working-with-asts">Advanced Example: Working with ASTs<a class="headerlink" href="#advanced-example-working-with-asts" title="Permanent link"> #</a></h3>
+<h3 id="advanced-example-working-with-asts">Advanced Example: Working with ASTs <a class="heading-permalink" href="#advanced-example-working-with-asts" aria-label="Permalink to Advanced Example: Working with ASTs">#</a></h3>
 <p><code>plum-dispatch</code> shines in more complex scenarios, such as when working
 with different types of nodes in an abstract syntax tree. Let’s create a
 simple AST representation with different node types and a visitor class
 to process these nodes.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="k">class</span> <span class="nc">StringNode</span><span class="p">:</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="n">value</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="k">class</span> <span class="nc">NumberNode</span><span class="p">:</span>
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="n">value</span>
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>
-</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="k">class</span> <span class="nc">BaseASTVisitor</span><span class="p">:</span>
-</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="nd">@dispatch</span>
-</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>    <span class="k">def</span> <span class="nf">visit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">node</span><span class="p">:</span> <span class="n">StringNode</span><span class="p">):</span>
-</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>        <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="s2">&quot;Not implemented yet.&quot;</span><span class="p">)</span>
-</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>
-</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>    <span class="nd">@dispatch</span>
-</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>    <span class="k">def</span> <span class="nf">visit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">node</span><span class="p">:</span> <span class="n">NumberNode</span><span class="p">):</span>
-</span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>        <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="s2">&quot;Not implemented yet.&quot;</span><span class="p">)</span>
-</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a>
-</span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="k">class</span> <span class="nc">ASTVisitor</span><span class="p">(</span><span class="n">BaseASTVisitor</span><span class="p">):</span>
-</span><span id="__span-2-19"><a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a>    <span class="nd">@dispatch</span>
-</span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a>    <span class="k">def</span> <span class="nf">visit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">node</span><span class="p">:</span> <span class="n">StringNode</span><span class="p">):</span>
-</span><span id="__span-2-21"><a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a>        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;Visited StringNode with value: </span><span class="si">{</span><span class="n">node</span><span class="o">.</span><span class="n">value</span><span class="si">}</span><span class="s2">&quot;</span>
-</span><span id="__span-2-22"><a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a>
-</span><span id="__span-2-23"><a id="__codelineno-2-23" name="__codelineno-2-23" href="#__codelineno-2-23"></a>    <span class="nd">@dispatch</span>
-</span><span id="__span-2-24"><a id="__codelineno-2-24" name="__codelineno-2-24" href="#__codelineno-2-24"></a>    <span class="k">def</span> <span class="nf">visit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">node</span><span class="p">:</span> <span class="n">NumberNode</span><span class="p">):</span>
-</span><span id="__span-2-25"><a id="__codelineno-2-25" name="__codelineno-2-25" href="#__codelineno-2-25"></a>        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;Visited NumberNode with value: </span><span class="si">{</span><span class="n">node</span><span class="o">.</span><span class="n">value</span><span class="si">}</span><span class="s2">&quot;</span>
-</span></code></pre></div>
+<pre class="highlight"><code><span class="k">class</span> <span class="nc">StringNode</span><span class="p">:</span>
+    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="n">value</span>
+
+<span class="k">class</span> <span class="nc">NumberNode</span><span class="p">:</span>
+    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="n">value</span>
+
+<span class="k">class</span> <span class="nc">BaseASTVisitor</span><span class="p">:</span>
+    <span class="nd">@dispatch</span>
+    <span class="k">def</span> <span class="nf">visit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">node</span><span class="p">:</span> <span class="n">StringNode</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="s2">&quot;Not implemented yet.&quot;</span><span class="p">)</span>
+
+    <span class="nd">@dispatch</span>
+    <span class="k">def</span> <span class="nf">visit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">node</span><span class="p">:</span> <span class="n">NumberNode</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="s2">&quot;Not implemented yet.&quot;</span><span class="p">)</span>
+
+<span class="k">class</span> <span class="nc">ASTVisitor</span><span class="p">(</span><span class="n">BaseASTVisitor</span><span class="p">):</span>
+    <span class="nd">@dispatch</span>
+    <span class="k">def</span> <span class="nf">visit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">node</span><span class="p">:</span> <span class="n">StringNode</span><span class="p">):</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;Visited StringNode with value: </span><span class="si">{</span><span class="n">node</span><span class="o">.</span><span class="n">value</span><span class="si">}</span><span class="s2">&quot;</span>
+
+    <span class="nd">@dispatch</span>
+    <span class="k">def</span> <span class="nf">visit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">node</span><span class="p">:</span> <span class="n">NumberNode</span><span class="p">):</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;Visited NumberNode with value: </span><span class="si">{</span><span class="n">node</span><span class="o">.</span><span class="n">value</span><span class="si">}</span><span class="s2">&quot;</span>
+</code></pre>
 <p>With <code>plum-dispatch</code>, our <code>ASTVisitor</code> can have a single <code>visit</code> method
 that behaves differently depending on whether it’s visiting a
 <code>StringNode</code> or a <code>NumberNode</code>.</p>
-<h3 id="putting-it-all-together">Putting It All Together<a class="headerlink" href="#putting-it-all-together" title="Permanent link"> #</a></h3>
+<h3 id="putting-it-all-together">Putting It All Together <a class="heading-permalink" href="#putting-it-all-together" aria-label="Permalink to Putting It All Together">#</a></h3>
 <p>Now, let’s see <code>plum-dispatch</code> in action:</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">processor</span> <span class="o">=</span> <span class="n">Processor</span><span class="p">()</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nb">print</span><span class="p">(</span><span class="n">processor</span><span class="o">.</span><span class="n">process</span><span class="p">(</span><span class="mi">123</span><span class="p">))</span>  <span class="c1"># &quot;Processing integer: 123&quot;</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="nb">print</span><span class="p">(</span><span class="n">processor</span><span class="o">.</span><span class="n">process</span><span class="p">(</span><span class="s2">&quot;abc&quot;</span><span class="p">))</span>  <span class="c1"># &quot;Processing string: abc&quot;</span>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="n">visitor</span> <span class="o">=</span> <span class="n">ASTVisitor</span><span class="p">()</span>
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="nb">print</span><span class="p">(</span><span class="n">visitor</span><span class="o">.</span><span class="n">visit</span><span class="p">(</span><span class="n">StringNode</span><span class="p">(</span><span class="s2">&quot;Hello&quot;</span><span class="p">)))</span>  <span class="c1"># &quot;Visited StringNode with value: Hello&quot;</span>
-</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="nb">print</span><span class="p">(</span><span class="n">visitor</span><span class="o">.</span><span class="n">visit</span><span class="p">(</span><span class="n">NumberNode</span><span class="p">(</span><span class="mi">456</span><span class="p">)))</span>  <span class="c1"># &quot;Visited NumberNode with value: 456&quot;</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>Processing integer: 123
+<pre class="highlight"><code><span class="n">processor</span> <span class="o">=</span> <span class="n">Processor</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">processor</span><span class="o">.</span><span class="n">process</span><span class="p">(</span><span class="mi">123</span><span class="p">))</span>  <span class="c1"># &quot;Processing integer: 123&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">processor</span><span class="o">.</span><span class="n">process</span><span class="p">(</span><span class="s2">&quot;abc&quot;</span><span class="p">))</span>  <span class="c1"># &quot;Processing string: abc&quot;</span>
+
+<span class="n">visitor</span> <span class="o">=</span> <span class="n">ASTVisitor</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">visitor</span><span class="o">.</span><span class="n">visit</span><span class="p">(</span><span class="n">StringNode</span><span class="p">(</span><span class="s2">&quot;Hello&quot;</span><span class="p">)))</span>  <span class="c1"># &quot;Visited StringNode with value: Hello&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">visitor</span><span class="o">.</span><span class="n">visit</span><span class="p">(</span><span class="n">NumberNode</span><span class="p">(</span><span class="mi">456</span><span class="p">)))</span>  <span class="c1"># &quot;Visited NumberNode with value: 456&quot;</span>
+</code></pre>
+<pre><code>Processing integer: 123
 Processing string: abc
 Visited StringNode with value: Hello
 Visited NumberNode with value: 456
-</code></pre></div>
-<h2 id="conclusion">Conclusion<a class="headerlink" href="#conclusion" title="Permanent link"> #</a></h2>
+</code></pre>
+<h2 id="conclusion">Conclusion <a class="heading-permalink" href="#conclusion" aria-label="Permalink to Conclusion">#</a></h2>
 <p><code>plum-dispatch</code> offers a neat and powerful way to implement multiple
 dispatch in Python, making your code more modular, readable, and
 elegant. Whether you’re dealing with simple data types or complex
@@ -1298,6 +1310,7 @@ structures like ASTs, <code>plum-dispatch</code> can help you write more efficie
 and maintainable code.</p>
 <p>For more complex examples and advanced usage, check out the
 <a href="https://github.com/wesselb/plum">plum-dispatch documentation</a>.</p>
+
     </div>
   </div>
 </article>
@@ -1306,8 +1319,10 @@ and maintainable code.</p>
           <div class="mt-4">
             <small class="badge-updated">
               
-                Last update: <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2026-04-29</span>
+                Last update: 2026-04-29
               
+              
+                &nbsp;•&nbsp;Created: 2024-01-05
               
             </small>
           </div>
@@ -1394,7 +1409,7 @@ and maintainable code.</p>
       <div class="container-xxl">
         <div class="footer_inner">
           <div class="d-flex align-items-center gap-3">
-            <img src="/icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
+            <img src="../../icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
             <div class="d-flex align-items-center gap-3">
               <a href="https://github.com/OpenScienceLabs" target="_blank" aria-label="GitHub">
                 <svg class="icon"><use xlink:href="#github"/></svg>
@@ -1444,17 +1459,17 @@ and maintainable code.</p>
     </footer>
 
     <!-- Lunr core -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr@2.3.9/lunr.min.js" defer></script>
+    <script src="../../vendor/lunr/lunr.js" defer></script>
 
     <!-- OPTIONAL: language support (Spanish/Portuguese); keep only what you need -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.stemmer.support.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.es.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.pt.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.multi.min.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.stemmer.support.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.es.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.pt.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.multi.js" defer></script>
 
     <!-- Your search UI/logic (must come after Lunr) -->
-    <script src="/js/osl-search.js" defer></script>
-    <script src="/js/theme.js" defer></script>
+    <script src="../../js/osl-search.js" data-index="../../search.json" defer></script>
+    <script src="../../js/theme.js" defer></script>
 
     
 

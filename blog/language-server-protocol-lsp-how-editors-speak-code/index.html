@@ -14,10 +14,12 @@
 enabling real-time autocompletion, hover info, diagnostics, and more.
 ">
     <meta name="keywords" content="open science,data science,latam">
-    <meta name="last-modified" content="2026-12-13">
-    <meta name="DC.date.modified" content="2026-12-13">
-    <meta property="og:updated_time" content="2026-12-13T00:00:00Z">
+    
+    <meta name="last-modified" content="2026-04-29">
+    <meta name="DC.date.modified" content="2026-04-29">
+    <meta property="og:updated_time" content="2026-04-29T00:00:00Z">
 
+    
     <meta property="og:locale" content="es">
     <meta property="og:locale:alternate" content="pt">
     <meta property="og:type" content="website">
@@ -26,11 +28,11 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
     <meta property="og:description" content="The Language Server Protocol (LSP) powers modern code editors like VS Code by 
 enabling real-time autocompletion, hover info, diagnostics, and more.
 ">
-    <meta property="og:image" content="/images/thumbnail.png">
+    <meta property="og:image" content="https://opensciencelabs.org/blog/language-server-protocol-lsp-how-editors-speak-code/header.png">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Language Server Protocol (LSP): How Editors Speak Code">
-    <meta name="twitter:image" content="/images/thumbnail.png">
+    <meta name="twitter:image" content="https://opensciencelabs.org/blog/language-server-protocol-lsp-how-editors-speak-code/header.png">
     <meta name="twitter:creator" content="">
 
     <script type="application/ld+json">
@@ -38,7 +40,7 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "Language Server Protocol (LSP): How Editors Speak Code",
-        "dateModified": "2026-12-13T00:00:00Z",
+        "dateModified": "2026-04-29T00:00:00Z",
         "url": "https://opensciencelabs.org/blog/language-server-protocol-lsp-how-editors-speak-code/"
       }
     </script>
@@ -57,32 +59,33 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
 
     <link rel="canonical" href="https://opensciencelabs.org/blog/language-server-protocol-lsp-how-editors-speak-code/">
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
-    <link rel="manifest" href="/icons/site.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
+    <link rel="manifest" href="../../icons/site.webmanifest">
 
-    <link rel="alternate" type="application/rss+xml" href="/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_updated.xml" title="Open Science Labs">
+    
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-          crossorigin="anonymous">
+    <link rel="stylesheet" href="../../vendor/bootstrap/dist/css/bootstrap.min.css">
 
     <!-- Icons -->
     <link rel="preconnect" href="https://use.fontawesome.com" crossorigin>
     <link rel="stylesheet" href="https://use.fontawesome.com/aa402b3835.css">
 
     <!-- Your theme CSS (order matters) -->
-    <link rel="stylesheet" href="/css/tokens.css">
-    <link rel="stylesheet" href="/css/base.css">
-    <link rel="stylesheet" href="/css/nav.css">
-    <link rel="stylesheet" href="/css/search.css">
-    <link rel="stylesheet" href="/css/content.css">
-    <link rel="stylesheet" href="/css/code.css">
-    <link rel="stylesheet" href="/css/footer.css">
-    <link rel="stylesheet" href="/css/utilities.css">
-    <link rel="stylesheet" href="/css/blog.css">
+    <link rel="stylesheet" href="../../css/tokens.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/nav.css">
+    <link rel="stylesheet" href="../../css/search.css">
+    <link rel="stylesheet" href="../../css/content.css">
+    <link rel="stylesheet" href="../../css/code.css">
+    <link rel="stylesheet" href="../../css/footer.css">
+    <link rel="stylesheet" href="../../css/utilities.css">
+    <link rel="stylesheet" href="../../css/blog.css">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-213158050-1"></script>
     <script>
@@ -91,8 +94,7 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
       gtag("js", new Date); gtag("config", "UA-213158050-1");
     </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <script src="../../vendor/bootstrap/dist/js/bootstrap.bundle.min.js" defer></script>
 
     
     
@@ -133,7 +135,7 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
 
           <!-- Brand -->
           <a class="navbar-brand d-flex align-items-center gap-2" href="/" title="Open Science Labs">
-            <img src="/images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
+            <img src="../../images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
           </a>
 
           <!-- Mobile toggler (offcanvas) -->
@@ -152,10 +154,10 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
 
                 
                   <!-- Top-level single page -->
-                  <li class="nav-item ">
-                    <a class="nav-link "
+                  <li class="nav-item nav_active">
+                    <a class="nav-link active"
                       href="../"
-                      aria-current="false">
+                      aria-current="page">
                       Blog
                     </a>
                   </li>
@@ -734,7 +736,7 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
 
           <!-- Desktop search (RIGHT side) -->
           <form class="d-none d-lg-block ms-lg-auto order-lg-2 position-relative" role="search">
-            <label for="mkdocs-search" class="visually-hidden">Search</label>
+            <label for="osl-search" class="visually-hidden">Search</label>
             <div class="input-group input-group-sm searchbar flex-nowrap">
               <span class="input-group-text bg-transparent border-0 pe-2">
                 <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -742,7 +744,7 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search"
+              <input id="osl-search"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -772,7 +774,7 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search-mobile"
+              <input id="osl-search-mobile"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -787,8 +789,8 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
                 <!-- Single page -->
                 <div class="accordion-item bg-transparent">
                   <div class="accordion-header">
-                    <a class="nav-link mobile-nav-top "
-                       href="../">Blog</a>
+                    <a class="nav-link mobile-nav-top active"
+                       href="../" aria-current="page">Blog</a>
                   </div>
                 </div>
 
@@ -1154,19 +1156,29 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
         <span class="meta_item">
           <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
           <time class="post_date" datetime="2025-08-15">
-            Aug 15, 2025
+            2025-08-15
           </time>
         </span>
         
       </div>
 
       
+        <div class="post_tags">
+          
+            <a href="../#tag=Makim" title="Makim" class="post_tag button button_translucent">Makim</a>
+          
+            <a href="../#tag=Automation" title="Automation" class="post_tag button button_translucent">Automation</a>
+          
+            <a href="../#tag=Developer%20Experience" title="Developer Experience" class="post_tag button button_translucent">Developer Experience</a>
+          
+        </div>
+      
     </div>
 
     
     <figure class="blog-hero__media">
       <img loading="lazy" decoding="async"
-           src="/blog/language-server-protocol-lsp-how-editors-speak-code/header.png"
+           src="header.png"
            alt="Language Server Protocol (LSP): How Editors Speak Code">
     </figure>
     
@@ -1192,7 +1204,7 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
     </aside>
 
     <div class="post_body osl-markdown">
-      <h1 id="language-server-protocol-lsp-how-editors-speak-code">Language Server Protocol (LSP): How Editors Speak Code<a class="headerlink" href="#language-server-protocol-lsp-how-editors-speak-code" title="Permanent link"> #</a></h1>
+      <h1 id="language-server-protocol-lsp-how-editors-speak-code">Language Server Protocol (LSP): How Editors Speak Code <a class="heading-permalink" href="#language-server-protocol-lsp-how-editors-speak-code" aria-label="Permalink to Language Server Protocol (LSP): How Editors Speak Code">#</a></h1>
 <p>When you open a code file in VS Code and get real-time suggestions,
 hover tooltips, or error squiggles, have you ever wondered <strong>how</strong> your
 editor understands the language you’re writing in?</p>
@@ -1201,7 +1213,7 @@ often powered by something called the <strong>Language Server Protocol
 (LSP)</strong>.</p>
 <p>Let’s dive into what LSP is, why it exists, and how it powers modern
 development environments.</p>
-<h2 id="what-is-the-language-server-protocol">What is the Language Server Protocol?<a class="headerlink" href="#what-is-the-language-server-protocol" title="Permanent link"> #</a></h2>
+<h2 id="what-is-the-language-server-protocol">What is the Language Server Protocol? <a class="heading-permalink" href="#what-is-the-language-server-protocol" aria-label="Permalink to What is the Language Server Protocol?">#</a></h2>
 <p>The <strong>Language Server Protocol (LSP)</strong> is a standardized way for
 development tools (like VS Code, Vim, or Emacs) to communicate with
 language-specific services (called language servers).</p>
@@ -1210,11 +1222,11 @@ editor, <strong>LSP decouples the logic</strong>:</p>
 <ul>
 <li>The <strong>editor (client)</strong> handles the UI and editor behavior.</li>
 <li>The <strong>language server</strong> handles parsing, validation, completions, and
-  other language-specific logic.</li>
+other language-specific logic.</li>
 </ul>
 <p>They talk to each other via a common JSON-RPC protocol over standard
 input/output, TCP, or WebSockets.</p>
-<h2 id="why-was-lsp-created">Why was LSP created?<a class="headerlink" href="#why-was-lsp-created" title="Permanent link"> #</a></h2>
+<h2 id="why-was-lsp-created">Why was LSP created? <a class="heading-permalink" href="#why-was-lsp-created" aria-label="Permalink to Why was LSP created?">#</a></h2>
 <p>Before LSP, supporting multiple languages across editors was a mess:</p>
 <ul>
 <li>Each editor needed custom plugins.</li>
@@ -1224,9 +1236,9 @@ input/output, TCP, or WebSockets.</p>
 <p><strong>Microsoft introduced LSP in 2016</strong>, alongside VS Code, to fix this
 fragmentation. Now, language authors can focus on building a single LSP
 server, and editors can plug into it easily.</p>
-<p><img alt="LSP Languages and
-Editors" src="https://code.visualstudio.com/assets/api/language-extensions/language-server-extension-guide/lsp-languages-editors.png" /></p>
-<h2 id="core-features-of-lsp">Core Features of LSP<a class="headerlink" href="#core-features-of-lsp" title="Permanent link"> #</a></h2>
+<p><img src="https://code.visualstudio.com/assets/api/language-extensions/language-server-extension-guide/lsp-languages-editors.png" alt="LSP Languages and
+Editors" /></p>
+<h2 id="core-features-of-lsp">Core Features of LSP <a class="heading-permalink" href="#core-features-of-lsp" aria-label="Permalink to Core Features of LSP">#</a></h2>
 <p>Here are some features LSP enables out-of-the-box:</p>
 <ul>
 <li>Autocompletion</li>
@@ -1239,7 +1251,7 @@ Editors" src="https://code.visualstudio.com/assets/api/language-extensions/langu
 <li>Signature Help</li>
 </ul>
 <p>These features work <strong>consistently across any editor</strong> that supports!</p>
-<h2 id="how-does-it-work">How Does It Work?<a class="headerlink" href="#how-does-it-work" title="Permanent link"> #</a></h2>
+<h2 id="how-does-it-work">How Does It Work? <a class="heading-permalink" href="#how-does-it-work" aria-label="Permalink to How Does It Work?">#</a></h2>
 <p>Here’s a simplified lifecycle of how an editor (client) talks to a
 language server:</p>
 <ol>
@@ -1251,31 +1263,36 @@ language server:</p>
 </li>
 <li>
 <p>As you edit:</p>
-<p>- Sends <code>textDocument/didOpen</code>, <code>didChange</code>, or <code>didSave</code>.
-  - Receives back diagnostics or suggestions.</p>
+<ul>
+<li>Sends <code>textDocument/didOpen</code>, <code>didChange</code>, or <code>didSave</code>.</li>
+<li>Receives back diagnostics or suggestions.</li>
+</ul>
 </li>
 <li>
 <p>On hover, completion, or definition jumps:</p>
-<p>- Sends <code>textDocument/hover</code>, <code>completion</code>, or <code>definition</code>
-    requests.
-  - Displays server responses in the UI.</p>
+<ul>
+<li>Sends <code>textDocument/hover</code>, <code>completion</code>, or <code>definition</code>
+requests.</li>
+<li>Displays server responses in the UI.</li>
+</ul>
 </li>
 </ol>
 <p>All of this happens over a well-defined set of JSON-RPC messages.</p>
-<h3 id="anatomy-of-a-language-server">Anatomy of a Language Server<a class="headerlink" href="#anatomy-of-a-language-server" title="Permanent link"> #</a></h3>
+<h3 id="anatomy-of-a-language-server">Anatomy of a Language Server <a class="heading-permalink" href="#anatomy-of-a-language-server" aria-label="Permalink to Anatomy of a Language Server">#</a></h3>
 <p>A language server is just a <strong>program</strong> that:</p>
 <ul>
 <li>Parses the user’s code (possibly building an AST or symbol table).</li>
 <li>Responds to LSP method calls.</li>
 <li>Tracks open files and their versions.</li>
 </ul>
-<h2 id="final-thoughts">Final Thoughts<a class="headerlink" href="#final-thoughts" title="Permanent link"> #</a></h2>
+<h2 id="final-thoughts">Final Thoughts <a class="heading-permalink" href="#final-thoughts" aria-label="Permalink to Final Thoughts">#</a></h2>
 <p>The Language Server Protocol has quietly become the <strong>backbone of modern
 developer tooling</strong>. Whether you’re building an IDE, a DSL, or a
 configuration tool, LSP lets you ship a polished editing experience with
 far less effort.</p>
 <p>If you’re working on your own language, plugin, or platform, building an
 LSP server is one of the smartest investments you can make.</p>
+
     </div>
   </div>
 </article>
@@ -1284,8 +1301,10 @@ LSP server is one of the smartest investments you can make.</p>
           <div class="mt-4">
             <small class="badge-updated">
               
-                Last update: <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2026-04-29</span>
+                Last update: 2026-04-29
               
+              
+                &nbsp;•&nbsp;Created: 2025-08-15
               
             </small>
           </div>
@@ -1372,7 +1391,7 @@ LSP server is one of the smartest investments you can make.</p>
       <div class="container-xxl">
         <div class="footer_inner">
           <div class="d-flex align-items-center gap-3">
-            <img src="/icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
+            <img src="../../icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
             <div class="d-flex align-items-center gap-3">
               <a href="https://github.com/OpenScienceLabs" target="_blank" aria-label="GitHub">
                 <svg class="icon"><use xlink:href="#github"/></svg>
@@ -1422,17 +1441,17 @@ LSP server is one of the smartest investments you can make.</p>
     </footer>
 
     <!-- Lunr core -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr@2.3.9/lunr.min.js" defer></script>
+    <script src="../../vendor/lunr/lunr.js" defer></script>
 
     <!-- OPTIONAL: language support (Spanish/Portuguese); keep only what you need -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.stemmer.support.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.es.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.pt.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.multi.min.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.stemmer.support.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.es.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.pt.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.multi.js" defer></script>
 
     <!-- Your search UI/logic (must come after Lunr) -->
-    <script src="/js/osl-search.js" defer></script>
-    <script src="/js/theme.js" defer></script>
+    <script src="../../js/osl-search.js" data-index="../../search.json" defer></script>
+    <script src="../../js/theme.js" defer></script>
 
     
 

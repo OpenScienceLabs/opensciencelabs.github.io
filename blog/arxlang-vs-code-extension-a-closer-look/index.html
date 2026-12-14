@@ -12,21 +12,23 @@
 
     <meta name="description" content="A closer look at the ArxLang VS Code extension, its features, and how it is built.">
     <meta name="keywords" content="open science,data science,latam">
-    <meta name="last-modified" content="2026-12-13">
-    <meta name="DC.date.modified" content="2026-12-13">
-    <meta property="og:updated_time" content="2026-12-13T00:00:00Z">
+    
+    <meta name="last-modified" content="2026-06-12">
+    <meta name="DC.date.modified" content="2026-06-12">
+    <meta property="og:updated_time" content="2026-06-12T00:00:00Z">
 
+    
     <meta property="og:locale" content="es">
     <meta property="og:locale:alternate" content="pt">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://opensciencelabs.org/blog/arxlang-vs-code-extension-a-closer-look/">
     <meta property="og:title" content="ArxLang VS Code Extension: A Closer Look">
     <meta property="og:description" content="A closer look at the ArxLang VS Code extension, its features, and how it is built.">
-    <meta property="og:image" content="/images/thumbnail.png">
+    <meta property="og:image" content="https://opensciencelabs.org/blog/arxlang-vs-code-extension-a-closer-look/header.png">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="ArxLang VS Code Extension: A Closer Look">
-    <meta name="twitter:image" content="/images/thumbnail.png">
+    <meta name="twitter:image" content="https://opensciencelabs.org/blog/arxlang-vs-code-extension-a-closer-look/header.png">
     <meta name="twitter:creator" content="">
 
     <script type="application/ld+json">
@@ -34,7 +36,7 @@
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "ArxLang VS Code Extension: A Closer Look",
-        "dateModified": "2026-12-13T00:00:00Z",
+        "dateModified": "2026-06-12T00:00:00Z",
         "url": "https://opensciencelabs.org/blog/arxlang-vs-code-extension-a-closer-look/"
       }
     </script>
@@ -53,32 +55,33 @@
 
     <link rel="canonical" href="https://opensciencelabs.org/blog/arxlang-vs-code-extension-a-closer-look/">
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
-    <link rel="manifest" href="/icons/site.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
+    <link rel="manifest" href="../../icons/site.webmanifest">
 
-    <link rel="alternate" type="application/rss+xml" href="/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_updated.xml" title="Open Science Labs">
+    
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-          crossorigin="anonymous">
+    <link rel="stylesheet" href="../../vendor/bootstrap/dist/css/bootstrap.min.css">
 
     <!-- Icons -->
     <link rel="preconnect" href="https://use.fontawesome.com" crossorigin>
     <link rel="stylesheet" href="https://use.fontawesome.com/aa402b3835.css">
 
     <!-- Your theme CSS (order matters) -->
-    <link rel="stylesheet" href="/css/tokens.css">
-    <link rel="stylesheet" href="/css/base.css">
-    <link rel="stylesheet" href="/css/nav.css">
-    <link rel="stylesheet" href="/css/search.css">
-    <link rel="stylesheet" href="/css/content.css">
-    <link rel="stylesheet" href="/css/code.css">
-    <link rel="stylesheet" href="/css/footer.css">
-    <link rel="stylesheet" href="/css/utilities.css">
-    <link rel="stylesheet" href="/css/blog.css">
+    <link rel="stylesheet" href="../../css/tokens.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/nav.css">
+    <link rel="stylesheet" href="../../css/search.css">
+    <link rel="stylesheet" href="../../css/content.css">
+    <link rel="stylesheet" href="../../css/code.css">
+    <link rel="stylesheet" href="../../css/footer.css">
+    <link rel="stylesheet" href="../../css/utilities.css">
+    <link rel="stylesheet" href="../../css/blog.css">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-213158050-1"></script>
     <script>
@@ -87,8 +90,7 @@
       gtag("js", new Date); gtag("config", "UA-213158050-1");
     </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <script src="../../vendor/bootstrap/dist/js/bootstrap.bundle.min.js" defer></script>
 
     
     
@@ -129,7 +131,7 @@
 
           <!-- Brand -->
           <a class="navbar-brand d-flex align-items-center gap-2" href="/" title="Open Science Labs">
-            <img src="/images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
+            <img src="../../images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
           </a>
 
           <!-- Mobile toggler (offcanvas) -->
@@ -148,10 +150,10 @@
 
                 
                   <!-- Top-level single page -->
-                  <li class="nav-item ">
-                    <a class="nav-link "
+                  <li class="nav-item nav_active">
+                    <a class="nav-link active"
                       href="../"
-                      aria-current="false">
+                      aria-current="page">
                       Blog
                     </a>
                   </li>
@@ -730,7 +732,7 @@
 
           <!-- Desktop search (RIGHT side) -->
           <form class="d-none d-lg-block ms-lg-auto order-lg-2 position-relative" role="search">
-            <label for="mkdocs-search" class="visually-hidden">Search</label>
+            <label for="osl-search" class="visually-hidden">Search</label>
             <div class="input-group input-group-sm searchbar flex-nowrap">
               <span class="input-group-text bg-transparent border-0 pe-2">
                 <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -738,7 +740,7 @@
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search"
+              <input id="osl-search"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -768,7 +770,7 @@
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search-mobile"
+              <input id="osl-search-mobile"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -783,8 +785,8 @@
                 <!-- Single page -->
                 <div class="accordion-item bg-transparent">
                   <div class="accordion-header">
-                    <a class="nav-link mobile-nav-top "
-                       href="../">Blog</a>
+                    <a class="nav-link mobile-nav-top active"
+                       href="../" aria-current="page">Blog</a>
                   </div>
                 </div>
 
@@ -1150,19 +1152,29 @@
         <span class="meta_item">
           <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
           <time class="post_date" datetime="2026-06-09">
-            Jun 09, 2026
+            2026-06-09
           </time>
         </span>
         
       </div>
 
       
+        <div class="post_tags">
+          
+            <a href="../#tag=ArxLang" title="ArxLang" class="post_tag button button_translucent">ArxLang</a>
+          
+            <a href="../#tag=VS%20Code" title="VS Code" class="post_tag button button_translucent">VS Code</a>
+          
+            <a href="../#tag=Extension" title="Extension" class="post_tag button button_translucent">Extension</a>
+          
+        </div>
+      
     </div>
 
     
     <figure class="blog-hero__media">
       <img loading="lazy" decoding="async"
-           src="/blog/arxlang-vs-code-extension-a-closer-look/header.png"
+           src="header.png"
            alt="ArxLang VS Code Extension: A Closer Look">
     </figure>
     
@@ -1192,7 +1204,7 @@
 early days for the language, but when I got to know about the new
 version of the VS Code extension, I figured I’d actually sit down and
 try it properly. So here’s my honest take.</p>
-<h2 id="what-is-arx">What is Arx?<a class="headerlink" href="#what-is-arx" title="Permanent link"> #</a></h2>
+<h2 id="what-is-arx">What is Arx? <a class="heading-permalink" href="#what-is-arx" aria-label="Permalink to What is Arx?">#</a></h2>
 <p>Arx is a statically typed language with Python-like indentation, two
 spaces, strictly enforced. Tabs will throw an error. It has a more
 explicit type system than Python and comes with built-in support for
@@ -1202,7 +1214,7 @@ syntax is already coherent and well-structured.</p>
 <p>Without the extension, opening <code>.x</code> or <code>.arx</code> files in VS Code gives you
 a plain text experience – means no highlighting, no structure, no
 language recognition.</p>
-<h2 id="installing-the-extension">Installing the Extension<a class="headerlink" href="#installing-the-extension" title="Permanent link"> #</a></h2>
+<h2 id="installing-the-extension">Installing the Extension <a class="heading-permalink" href="#installing-the-extension" aria-label="Permalink to Installing the Extension">#</a></h2>
 <p>The extension registers both <code>.x</code> and <code>.arx</code> file extensions. Once
 installed, the language shows up as ArxLang in the VS Code status bar,
 and syntax highlighting activates immediately.</p>
@@ -1211,21 +1223,22 @@ highlighted as expected. The extension also correctly handles
 Arx-specific constructs like <code>@[public, static, constant]</code> for access
 modifiers and <code>&lt;T: i32 | f64&gt;</code> for template parameter blocks, which are
 fairly unusual compared to most languages.</p>
-<h2 id="docstring-highlighting">Docstring Highlighting<a class="headerlink" href="#docstring-highlighting" title="Permanent link"> #</a></h2>
+<h2 id="docstring-highlighting">Docstring Highlighting <a class="heading-permalink" href="#docstring-highlighting" aria-label="Permalink to Docstring Highlighting">#</a></h2>
 <p>Arx uses triple-backtick docstrings with a YAML-like format called
 Douki:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>class BaseCounter:
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>  &quot;&quot;&quot;
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>  ```douki
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>  title: BaseCounter
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>  summary: Stores one inherited seed value for derived counters.
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>  ```
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>  &quot;&quot;&quot;
-</span></code></pre></div>
+<pre class="highlight"><code>class BaseCounter:
+  &quot;&quot;&quot;
+  ```douki
+  title: BaseCounter
+  summary: Stores one inherited seed value for derived counters.
+  ```
+  &quot;&quot;&quot;
+</code></pre>
 <p>Keys are rendered in a muted dark gray, values in a lighter gray-blue.
 The result is readable without competing visually with the surrounding
 code.</p>
-<h2 id="how-its-built">How It’s Built<a class="headerlink" href="#how-its-built" title="Permanent link"> #</a></h2>
+<div id="how-its-built"></div>
+<h2 id="how-it-s-built">How It’s Built <a class="heading-permalink" href="#how-it-s-built" aria-label="Permalink to How It’s Built">#</a></h2>
 <p>Rather than hand-writing a TextMate grammar JSON file, which tends to
 become large, fragile, and hard to maintain, the extension uses a single
 source-of-truth manifest at <code>syntax/arx.syntax.json</code>. This file defines
@@ -1236,29 +1249,30 @@ in sync.</p>
 <p>This approach makes the extension easier to maintain as the language
 evolves. Updating the grammar is a matter of editing one file and
 regenerating, rather than manually patching a complex grammar file.</p>
-<h2 id="type-and-operator-coverage">Type and Operator Coverage<a class="headerlink" href="#type-and-operator-coverage" title="Permanent link"> #</a></h2>
+<h2 id="type-and-operator-coverage">Type and Operator Coverage <a class="heading-permalink" href="#type-and-operator-coverage" aria-label="Permalink to Type and Operator Coverage">#</a></h2>
 <p>The extension covers a broad range of Arx’s type system:</p>
 <ul>
 <li>Integer varieties: <code>i8</code> through <code>i64</code> (including <code>int8</code>–<code>int64</code> and
-  equivalent expanded aliases for boolean, string, and float categories)</li>
+equivalent expanded aliases for boolean, string, and float categories)</li>
 <li>Float types: <code>f16</code> to <code>f64</code></li>
 <li>Primitive types: <code>bool</code>, <code>str</code>, <code>char</code>, <code>datetime</code>, <code>timestamp</code>,
-  <code>date</code>, <code>time</code></li>
+<code>date</code>, <code>time</code></li>
 <li>Data types: <code>dataframe</code>, <code>series</code>, <code>tensor</code>, <code>list</code></li>
 </ul>
 <p>Both symbolic operators (<code>&amp;&amp;</code>, <code>||</code>, <code>-&gt;</code>, <code>!=</code>) and word operators
 (<code>and</code>, <code>or</code>) are supported.</p>
-<h2 id="current-limitations">Current Limitations<a class="headerlink" href="#current-limitations" title="Permanent link"> #</a></h2>
+<h2 id="current-limitations">Current Limitations <a class="heading-permalink" href="#current-limitations" aria-label="Permalink to Current Limitations">#</a></h2>
 <p>The extension is highlighting-only. There is no language server, meaning
 no hover documentation, go-to-definition, or autocomplete. Given that
 Arx is still in active development, this is a reasonable scope for now.
 An LSP would likely follow once the language stabilises.</p>
-<h2 id="summary">Summary<a class="headerlink" href="#summary" title="Permanent link"> #</a></h2>
+<h2 id="summary">Summary <a class="heading-permalink" href="#summary" aria-label="Permalink to Summary">#</a></h2>
 <p>The ArxLang extension provides solid syntax highlighting for a language
 still in its early stages. The architecture built around a single
 maintainable manifest means it should keep pace with the language as it
 evolves. For anyone working with Arx code in VS Code, it’s a
 straightforward install that meaningfully improves readability.</p>
+
     </div>
   </div>
 </article>
@@ -1267,8 +1281,10 @@ straightforward install that meaningfully improves readability.</p>
           <div class="mt-4">
             <small class="badge-updated">
               
-                Last update: <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2026-06-17</span>
+                Last update: 2026-06-12
               
+              
+                &nbsp;•&nbsp;Created: 2026-06-09
               
             </small>
           </div>
@@ -1355,7 +1371,7 @@ straightforward install that meaningfully improves readability.</p>
       <div class="container-xxl">
         <div class="footer_inner">
           <div class="d-flex align-items-center gap-3">
-            <img src="/icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
+            <img src="../../icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
             <div class="d-flex align-items-center gap-3">
               <a href="https://github.com/OpenScienceLabs" target="_blank" aria-label="GitHub">
                 <svg class="icon"><use xlink:href="#github"/></svg>
@@ -1405,17 +1421,17 @@ straightforward install that meaningfully improves readability.</p>
     </footer>
 
     <!-- Lunr core -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr@2.3.9/lunr.min.js" defer></script>
+    <script src="../../vendor/lunr/lunr.js" defer></script>
 
     <!-- OPTIONAL: language support (Spanish/Portuguese); keep only what you need -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.stemmer.support.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.es.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.pt.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.multi.min.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.stemmer.support.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.es.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.pt.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.multi.js" defer></script>
 
     <!-- Your search UI/logic (must come after Lunr) -->
-    <script src="/js/osl-search.js" defer></script>
-    <script src="/js/theme.js" defer></script>
+    <script src="../../js/osl-search.js" data-index="../../search.json" defer></script>
+    <script src="../../js/theme.js" defer></script>
 
     
 

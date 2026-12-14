@@ -16,10 +16,12 @@ Built on top of the well-known Click library, Typer leverages Python 3.6+ featur
 like type hints, to define CLI commands in a straightforward and intuitive way.
 ">
     <meta name="keywords" content="open science,data science,latam">
-    <meta name="last-modified" content="2026-12-13">
-    <meta name="DC.date.modified" content="2026-12-13">
-    <meta property="og:updated_time" content="2026-12-13T00:00:00Z">
+    
+    <meta name="last-modified" content="2026-04-29">
+    <meta name="DC.date.modified" content="2026-04-29">
+    <meta property="og:updated_time" content="2026-04-29T00:00:00Z">
 
+    
     <meta property="og:locale" content="es">
     <meta property="og:locale:alternate" content="pt">
     <meta property="og:type" content="website">
@@ -30,11 +32,11 @@ command-line interface (CLI) applications not just easier, but also more enjoyab
 Built on top of the well-known Click library, Typer leverages Python 3.6+ features,
 like type hints, to define CLI commands in a straightforward and intuitive way.
 ">
-    <meta property="og:image" content="/images/thumbnail.png">
+    <meta property="og:image" content="https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/header.svg">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Typer: A Python Library for Building CLI Applications">
-    <meta name="twitter:image" content="/images/thumbnail.png">
+    <meta name="twitter:image" content="https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/header.svg">
     <meta name="twitter:creator" content="">
 
     <script type="application/ld+json">
@@ -42,7 +44,7 @@ like type hints, to define CLI commands in a straightforward and intuitive way.
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "Typer: A Python Library for Building CLI Applications",
-        "dateModified": "2026-12-13T00:00:00Z",
+        "dateModified": "2026-04-29T00:00:00Z",
         "url": "https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/"
       }
     </script>
@@ -61,32 +63,33 @@ like type hints, to define CLI commands in a straightforward and intuitive way.
 
     <link rel="canonical" href="https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/">
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
-    <link rel="manifest" href="/icons/site.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
+    <link rel="manifest" href="../../icons/site.webmanifest">
 
-    <link rel="alternate" type="application/rss+xml" href="/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_updated.xml" title="Open Science Labs">
+    
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-          crossorigin="anonymous">
+    <link rel="stylesheet" href="../../vendor/bootstrap/dist/css/bootstrap.min.css">
 
     <!-- Icons -->
     <link rel="preconnect" href="https://use.fontawesome.com" crossorigin>
     <link rel="stylesheet" href="https://use.fontawesome.com/aa402b3835.css">
 
     <!-- Your theme CSS (order matters) -->
-    <link rel="stylesheet" href="/css/tokens.css">
-    <link rel="stylesheet" href="/css/base.css">
-    <link rel="stylesheet" href="/css/nav.css">
-    <link rel="stylesheet" href="/css/search.css">
-    <link rel="stylesheet" href="/css/content.css">
-    <link rel="stylesheet" href="/css/code.css">
-    <link rel="stylesheet" href="/css/footer.css">
-    <link rel="stylesheet" href="/css/utilities.css">
-    <link rel="stylesheet" href="/css/blog.css">
+    <link rel="stylesheet" href="../../css/tokens.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/nav.css">
+    <link rel="stylesheet" href="../../css/search.css">
+    <link rel="stylesheet" href="../../css/content.css">
+    <link rel="stylesheet" href="../../css/code.css">
+    <link rel="stylesheet" href="../../css/footer.css">
+    <link rel="stylesheet" href="../../css/utilities.css">
+    <link rel="stylesheet" href="../../css/blog.css">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-213158050-1"></script>
     <script>
@@ -95,8 +98,7 @@ like type hints, to define CLI commands in a straightforward and intuitive way.
       gtag("js", new Date); gtag("config", "UA-213158050-1");
     </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <script src="../../vendor/bootstrap/dist/js/bootstrap.bundle.min.js" defer></script>
 
     
     
@@ -137,7 +139,7 @@ like type hints, to define CLI commands in a straightforward and intuitive way.
 
           <!-- Brand -->
           <a class="navbar-brand d-flex align-items-center gap-2" href="/" title="Open Science Labs">
-            <img src="/images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
+            <img src="../../images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
           </a>
 
           <!-- Mobile toggler (offcanvas) -->
@@ -156,10 +158,10 @@ like type hints, to define CLI commands in a straightforward and intuitive way.
 
                 
                   <!-- Top-level single page -->
-                  <li class="nav-item ">
-                    <a class="nav-link "
+                  <li class="nav-item nav_active">
+                    <a class="nav-link active"
                       href="../"
-                      aria-current="false">
+                      aria-current="page">
                       Blog
                     </a>
                   </li>
@@ -738,7 +740,7 @@ like type hints, to define CLI commands in a straightforward and intuitive way.
 
           <!-- Desktop search (RIGHT side) -->
           <form class="d-none d-lg-block ms-lg-auto order-lg-2 position-relative" role="search">
-            <label for="mkdocs-search" class="visually-hidden">Search</label>
+            <label for="osl-search" class="visually-hidden">Search</label>
             <div class="input-group input-group-sm searchbar flex-nowrap">
               <span class="input-group-text bg-transparent border-0 pe-2">
                 <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -746,7 +748,7 @@ like type hints, to define CLI commands in a straightforward and intuitive way.
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search"
+              <input id="osl-search"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -776,7 +778,7 @@ like type hints, to define CLI commands in a straightforward and intuitive way.
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search-mobile"
+              <input id="osl-search-mobile"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -791,8 +793,8 @@ like type hints, to define CLI commands in a straightforward and intuitive way.
                 <!-- Single page -->
                 <div class="accordion-item bg-transparent">
                   <div class="accordion-header">
-                    <a class="nav-link mobile-nav-top "
-                       href="../">Blog</a>
+                    <a class="nav-link mobile-nav-top active"
+                       href="../" aria-current="page">Blog</a>
                   </div>
                 </div>
 
@@ -1158,19 +1160,29 @@ like type hints, to define CLI commands in a straightforward and intuitive way.
         <span class="meta_item">
           <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
           <time class="post_date" datetime="2024-01-11">
-            Jan 11, 2024
+            2024-01-11
           </time>
         </span>
         
       </div>
 
       
+        <div class="post_tags">
+          
+            <a href="../#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+          
+            <a href="../#tag=cli" title="cli" class="post_tag button button_translucent">cli</a>
+          
+            <a href="../#tag=python" title="python" class="post_tag button button_translucent">python</a>
+          
+        </div>
+      
     </div>
 
     
     <figure class="blog-hero__media">
       <img loading="lazy" decoding="async"
-           src="/blog/typer-a-python-library-for-building-cli-applications/header.svg"
+           src="header.svg"
            alt="Typer: A Python Library for Building CLI Applications">
     </figure>
     
@@ -1196,90 +1208,90 @@ like type hints, to define CLI commands in a straightforward and intuitive way.
     </aside>
 
     <div class="post_body osl-markdown">
-      <h1 id="typer-a-python-library-for-building-cli-applications">Typer: A Python Library for Building CLI Applications<a class="headerlink" href="#typer-a-python-library-for-building-cli-applications" title="Permanent link"> #</a></h1>
-<h2 id="what-is-typer">What is Typer?<a class="headerlink" href="#what-is-typer" title="Permanent link"> #</a></h2>
+      <h1 id="typer-a-python-library-for-building-cli-applications">Typer: A Python Library for Building CLI Applications <a class="heading-permalink" href="#typer-a-python-library-for-building-cli-applications" aria-label="Permalink to Typer: A Python Library for Building CLI Applications">#</a></h1>
+<h2 id="what-is-typer">What is Typer? <a class="heading-permalink" href="#what-is-typer" aria-label="Permalink to What is Typer?">#</a></h2>
 <p>Typer is an exciting library for Python developers, designed to make the
 creation of command-line interface (CLI) applications not just easier,
 but also more enjoyable. Built on top of the well-known Click library,
 Typer leverages Python 3.6+ features, like type hints, to define CLI
 commands in a straightforward and intuitive way.</p>
-<h2 id="why-choose-typer">Why Choose Typer?<a class="headerlink" href="#why-choose-typer" title="Permanent link"> #</a></h2>
+<h2 id="why-choose-typer">Why Choose Typer? <a class="heading-permalink" href="#why-choose-typer" aria-label="Permalink to Why Choose Typer?">#</a></h2>
 <ul>
 <li><strong>Simplicity</strong>: With Typer, you can create powerful CLI applications
-  using minimal code.</li>
+using minimal code.</li>
 <li><strong>Type Hints</strong>: Leverages Python’s type hints for parameter
-  declaration, reducing errors and improving code clarity.</li>
+declaration, reducing errors and improving code clarity.</li>
 <li><strong>Automatic Help</strong>: Generates help text and error messages based on
-  your code.</li>
+your code.</li>
 <li><strong>Subcommands</strong>: Supports nested commands, allowing complex CLI
-  applications.</li>
+applications.</li>
 </ul>
-<h2 id="getting-started-with-typer">Getting Started with Typer<a class="headerlink" href="#getting-started-with-typer" title="Permanent link"> #</a></h2>
-<h3 id="installation">Installation<a class="headerlink" href="#installation" title="Permanent link"> #</a></h3>
+<h2 id="getting-started-with-typer">Getting Started with Typer <a class="heading-permalink" href="#getting-started-with-typer" aria-label="Permalink to Getting Started with Typer">#</a></h2>
+<h3 id="installation">Installation <a class="heading-permalink" href="#installation" aria-label="Permalink to Installation">#</a></h3>
 <p>To begin using Typer, you first need to install it. You can easily do
 this using pip:</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="err">!</span><span class="n">pip</span> <span class="n">install</span> <span class="n">typer</span> <span class="o">-</span><span class="n">q</span>
-</span></code></pre></div>
-<h3 id="creating-your-first-typer-application">Creating Your First Typer Application<a class="headerlink" href="#creating-your-first-typer-application" title="Permanent link"> #</a></h3>
+<pre class="highlight"><code><span class="err">!</span><span class="n">pip</span> <span class="n">install</span> <span class="n">typer</span> <span class="o">-</span><span class="n">q</span>
+</code></pre>
+<h3 id="creating-your-first-typer-application">Creating Your First Typer Application <a class="heading-permalink" href="#creating-your-first-typer-application" aria-label="Permalink to Creating Your First Typer Application">#</a></h3>
 <p>Let’s start with a simple example. We’ll create an application that
 greets a user.</p>
 <p>First, import Typer and create an instance of it:</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">import</span> <span class="nn">typer</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">app</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Typer</span><span class="p">()</span>
-</span></code></pre></div>
+<pre class="highlight"><code><span class="kn">import</span> <span class="nn">typer</span>
+
+<span class="n">app</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Typer</span><span class="p">()</span>
+</code></pre>
 <p>Now, define a function that will act as your command. Use type hints for
 function arguments:</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nd">@app</span><span class="o">.</span><span class="n">command</span><span class="p">()</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="k">def</span> <span class="nf">greet</span><span class="p">(</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Option</span><span class="p">(</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>        <span class="s2">&quot;--name&quot;</span><span class="p">,</span>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>        <span class="s2">&quot;-n&quot;</span><span class="p">,</span>
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>        <span class="n">help</span><span class="o">=</span><span class="s2">&quot;The name of the person to greet.&quot;</span>
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="p">)</span>
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="sd">&quot;&quot;&quot;Greets the user by name.&quot;&quot;&quot;</span>
-</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="n">typer</span><span class="o">.</span><span class="n">echo</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Hello </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">!&quot;</span><span class="p">)</span>
-</span></code></pre></div>
+<pre class="highlight"><code><span class="nd">@app</span><span class="o">.</span><span class="n">command</span><span class="p">()</span>
+<span class="k">def</span> <span class="nf">greet</span><span class="p">(</span>
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Option</span><span class="p">(</span>
+        <span class="s2">&quot;--name&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;-n&quot;</span><span class="p">,</span>
+        <span class="n">help</span><span class="o">=</span><span class="s2">&quot;The name of the person to greet.&quot;</span>
+    <span class="p">)</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Greets the user by name.&quot;&quot;&quot;</span>
+    <span class="n">typer</span><span class="o">.</span><span class="n">echo</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Hello </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">!&quot;</span><span class="p">)</span>
+</code></pre>
 <p>To run this application, use the following code block at the end of your
 script:</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>    <span class="n">app</span><span class="p">()</span>
-</span></code></pre></div>
-<h3 id="running-the-application">Running the Application<a class="headerlink" href="#running-the-application" title="Permanent link"> #</a></h3>
+<pre class="highlight"><code><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
+    <span class="n">app</span><span class="p">()</span>
+</code></pre>
+<h3 id="running-the-application">Running the Application <a class="heading-permalink" href="#running-the-application" aria-label="Permalink to Running the Application">#</a></h3>
 <p>Save the script as <code>greet.py</code> and run it from the command line:</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="o">%%</span><span class="n">writefile</span> <span class="n">greet</span><span class="o">.</span><span class="n">py</span>
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="kn">import</span> <span class="nn">typer</span>
-</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>
-</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="n">app</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Typer</span><span class="p">()</span>
-</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>
-</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="nd">@app</span><span class="o">.</span><span class="n">command</span><span class="p">()</span>
-</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="k">def</span> <span class="nf">greet</span><span class="p">(</span>
-</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Option</span><span class="p">(</span>
-</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>        <span class="o">...</span><span class="p">,</span> 
-</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a>        <span class="s2">&quot;--name&quot;</span><span class="p">,</span>
-</span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>        <span class="n">help</span><span class="o">=</span><span class="s2">&quot;The name of the person to greet.&quot;</span>
-</span><span id="__span-4-13"><a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a>    <span class="p">)</span>
-</span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-</span><span id="__span-4-15"><a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a><span class="w">    </span><span class="sd">&quot;&quot;&quot;Greets the user by name.&quot;&quot;&quot;</span>
-</span><span id="__span-4-16"><a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a>    <span class="n">typer</span><span class="o">.</span><span class="n">echo</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Hello </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">!&quot;</span><span class="p">)</span>
-</span><span id="__span-4-17"><a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a>
-</span><span id="__span-4-18"><a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
-</span><span id="__span-4-19"><a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a>    <span class="n">app</span><span class="p">()</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>Overwriting greet.py
-</code></pre></div>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="err">!</span><span class="n">python</span> <span class="n">greet</span><span class="o">.</span><span class="n">py</span> <span class="o">--</span><span class="n">name</span> <span class="n">Alice</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>Hello Alice!
-</code></pre></div>
-<h3 id="help-documentation">Help Documentation<a class="headerlink" href="#help-documentation" title="Permanent link"> #</a></h3>
+<pre class="highlight"><code><span class="o">%%</span><span class="n">writefile</span> <span class="n">greet</span><span class="o">.</span><span class="n">py</span>
+
+<span class="kn">import</span> <span class="nn">typer</span>
+
+<span class="n">app</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Typer</span><span class="p">()</span>
+
+<span class="nd">@app</span><span class="o">.</span><span class="n">command</span><span class="p">()</span>
+<span class="k">def</span> <span class="nf">greet</span><span class="p">(</span>
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Option</span><span class="p">(</span>
+        <span class="o">...</span><span class="p">,</span> 
+        <span class="s2">&quot;--name&quot;</span><span class="p">,</span>
+        <span class="n">help</span><span class="o">=</span><span class="s2">&quot;The name of the person to greet.&quot;</span>
+    <span class="p">)</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Greets the user by name.&quot;&quot;&quot;</span>
+    <span class="n">typer</span><span class="o">.</span><span class="n">echo</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Hello </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">!&quot;</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
+    <span class="n">app</span><span class="p">()</span>
+</code></pre>
+<pre><code>Overwriting greet.py
+</code></pre>
+<pre class="highlight"><code><span class="err">!</span><span class="n">python</span> <span class="n">greet</span><span class="o">.</span><span class="n">py</span> <span class="o">--</span><span class="n">name</span> <span class="n">Alice</span>
+</code></pre>
+<pre><code>Hello Alice!
+</code></pre>
+<h3 id="help-documentation">Help Documentation <a class="heading-permalink" href="#help-documentation" aria-label="Permalink to Help Documentation">#</a></h3>
 <p>Typer automatically generates help documentation for your application.
 Try running:</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="err">!</span><span class="n">python</span> <span class="n">greet</span><span class="o">.</span><span class="n">py</span> <span class="o">--</span><span class="n">help</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>Usage: greet.py [OPTIONS]
+<pre class="highlight"><code><span class="err">!</span><span class="n">python</span> <span class="n">greet</span><span class="o">.</span><span class="n">py</span> <span class="o">--</span><span class="n">help</span>
+</code></pre>
+<pre><code>Usage: greet.py [OPTIONS]
 
   Greets the user by name.
 
@@ -1291,10 +1303,10 @@ Options:
                                   Show completion for the specified shell, to
                                   copy it or customize the installation.
   --help                          Show this message and exit.
-</code></pre></div>
+</code></pre>
 <p>You’ll get a detailed description of how to use the command, including
 available options.</p>
-<h2 id="working-with-subcommands">Working with Subcommands<a class="headerlink" href="#working-with-subcommands" title="Permanent link"> #</a></h2>
+<h2 id="working-with-subcommands">Working with Subcommands <a class="heading-permalink" href="#working-with-subcommands" aria-label="Permalink to Working with Subcommands">#</a></h2>
 <p>Typer supports subcommands, allowing you to build more complex
 applications. In the following example, the script is structured around
 a main Typer application (app) and two sub-applications (app_user and
@@ -1306,68 +1318,68 @@ also provides a more intuitive interface for the end users. They can
 easily navigate through the different functionalities of the
 application, whether it’s creating or updating users, or handling
 product information.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="o">%%</span><span class="n">writefile</span> <span class="n">ecommerce</span><span class="o">.</span><span class="n">py</span>
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="kn">import</span> <span class="nn">typer</span>
-</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>
-</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="kn">from</span> <span class="nn">typer</span> <span class="kn">import</span> <span class="n">Context</span><span class="p">,</span> <span class="n">Option</span>
-</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>
-</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>
-</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="n">app</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Typer</span><span class="p">(</span><span class="n">help</span><span class="o">=</span><span class="s2">&quot;Operations for e-commerce.&quot;</span><span class="p">)</span>
-</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="n">app_user</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Typer</span><span class="p">(</span><span class="n">help</span><span class="o">=</span><span class="s2">&quot;Operations for user model.&quot;</span><span class="p">)</span>
-</span><span id="__span-7-9"><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="n">app_product</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Typer</span><span class="p">(</span><span class="n">help</span><span class="o">=</span><span class="s2">&quot;Operations for product model.&quot;</span><span class="p">)</span>
-</span><span id="__span-7-10"><a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a>
-</span><span id="__span-7-11"><a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a><span class="n">app</span><span class="o">.</span><span class="n">add_typer</span><span class="p">(</span><span class="n">app_user</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;user&quot;</span><span class="p">)</span>
-</span><span id="__span-7-12"><a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a><span class="n">app</span><span class="o">.</span><span class="n">add_typer</span><span class="p">(</span><span class="n">app_product</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;product&quot;</span><span class="p">)</span>
-</span><span id="__span-7-13"><a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a>
-</span><span id="__span-7-14"><a id="__codelineno-7-14" name="__codelineno-7-14" href="#__codelineno-7-14"></a><span class="nd">@app</span><span class="o">.</span><span class="n">callback</span><span class="p">(</span><span class="n">invoke_without_command</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
-</span><span id="__span-7-15"><a id="__codelineno-7-15" name="__codelineno-7-15" href="#__codelineno-7-15"></a><span class="k">def</span> <span class="nf">main</span><span class="p">(</span>
-</span><span id="__span-7-16"><a id="__codelineno-7-16" name="__codelineno-7-16" href="#__codelineno-7-16"></a>    <span class="n">ctx</span><span class="p">:</span> <span class="n">Context</span><span class="p">,</span>
-</span><span id="__span-7-17"><a id="__codelineno-7-17" name="__codelineno-7-17" href="#__codelineno-7-17"></a>    <span class="n">version</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">Option</span><span class="p">(</span>
-</span><span id="__span-7-18"><a id="__codelineno-7-18" name="__codelineno-7-18" href="#__codelineno-7-18"></a>        <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-7-19"><a id="__codelineno-7-19" name="__codelineno-7-19" href="#__codelineno-7-19"></a>        <span class="s2">&quot;--version&quot;</span><span class="p">,</span>
-</span><span id="__span-7-20"><a id="__codelineno-7-20" name="__codelineno-7-20" href="#__codelineno-7-20"></a>        <span class="s2">&quot;-v&quot;</span><span class="p">,</span>
-</span><span id="__span-7-21"><a id="__codelineno-7-21" name="__codelineno-7-21" href="#__codelineno-7-21"></a>        <span class="n">is_flag</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
-</span><span id="__span-7-22"><a id="__codelineno-7-22" name="__codelineno-7-22" href="#__codelineno-7-22"></a>        <span class="n">help</span><span class="o">=</span><span class="s2">&quot;Show the version and exit.&quot;</span><span class="p">,</span>
-</span><span id="__span-7-23"><a id="__codelineno-7-23" name="__codelineno-7-23" href="#__codelineno-7-23"></a>    <span class="p">),</span>
-</span><span id="__span-7-24"><a id="__codelineno-7-24" name="__codelineno-7-24" href="#__codelineno-7-24"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-</span><span id="__span-7-25"><a id="__codelineno-7-25" name="__codelineno-7-25" href="#__codelineno-7-25"></a><span class="w">    </span><span class="sd">&quot;&quot;&quot;Process envers for specific flags, otherwise show the help menu.&quot;&quot;&quot;</span>
-</span><span id="__span-7-26"><a id="__codelineno-7-26" name="__codelineno-7-26" href="#__codelineno-7-26"></a>    <span class="k">if</span> <span class="n">version</span><span class="p">:</span>
-</span><span id="__span-7-27"><a id="__codelineno-7-27" name="__codelineno-7-27" href="#__codelineno-7-27"></a>        <span class="n">__version__</span> <span class="o">=</span> <span class="s2">&quot;0.1.0&quot;</span>
-</span><span id="__span-7-28"><a id="__codelineno-7-28" name="__codelineno-7-28" href="#__codelineno-7-28"></a>        <span class="n">typer</span><span class="o">.</span><span class="n">echo</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Version: </span><span class="si">{</span><span class="n">__version__</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-</span><span id="__span-7-29"><a id="__codelineno-7-29" name="__codelineno-7-29" href="#__codelineno-7-29"></a>        <span class="k">raise</span> <span class="n">typer</span><span class="o">.</span><span class="n">Exit</span><span class="p">()</span>
-</span><span id="__span-7-30"><a id="__codelineno-7-30" name="__codelineno-7-30" href="#__codelineno-7-30"></a>
-</span><span id="__span-7-31"><a id="__codelineno-7-31" name="__codelineno-7-31" href="#__codelineno-7-31"></a>    <span class="k">if</span> <span class="n">ctx</span><span class="o">.</span><span class="n">invoked_subcommand</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
-</span><span id="__span-7-32"><a id="__codelineno-7-32" name="__codelineno-7-32" href="#__codelineno-7-32"></a>        <span class="n">typer</span><span class="o">.</span><span class="n">echo</span><span class="p">(</span><span class="n">ctx</span><span class="o">.</span><span class="n">get_help</span><span class="p">())</span>
-</span><span id="__span-7-33"><a id="__codelineno-7-33" name="__codelineno-7-33" href="#__codelineno-7-33"></a>        <span class="k">raise</span> <span class="n">typer</span><span class="o">.</span><span class="n">Exit</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
-</span><span id="__span-7-34"><a id="__codelineno-7-34" name="__codelineno-7-34" href="#__codelineno-7-34"></a>
-</span><span id="__span-7-35"><a id="__codelineno-7-35" name="__codelineno-7-35" href="#__codelineno-7-35"></a><span class="nd">@app_user</span><span class="o">.</span><span class="n">command</span><span class="p">(</span><span class="s2">&quot;create&quot;</span><span class="p">)</span>
-</span><span id="__span-7-36"><a id="__codelineno-7-36" name="__codelineno-7-36" href="#__codelineno-7-36"></a><span class="k">def</span> <span class="nf">user_create</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Argument</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">help</span><span class="o">=</span><span class="s2">&quot;Name of the user to create.&quot;</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-</span><span id="__span-7-37"><a id="__codelineno-7-37" name="__codelineno-7-37" href="#__codelineno-7-37"></a><span class="w">    </span><span class="sd">&quot;&quot;&quot;Create a new user with the given name.&quot;&quot;&quot;</span>
-</span><span id="__span-7-38"><a id="__codelineno-7-38" name="__codelineno-7-38" href="#__codelineno-7-38"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Creating user: </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> - Done&quot;</span><span class="p">)</span>
-</span><span id="__span-7-39"><a id="__codelineno-7-39" name="__codelineno-7-39" href="#__codelineno-7-39"></a>
-</span><span id="__span-7-40"><a id="__codelineno-7-40" name="__codelineno-7-40" href="#__codelineno-7-40"></a>
-</span><span id="__span-7-41"><a id="__codelineno-7-41" name="__codelineno-7-41" href="#__codelineno-7-41"></a><span class="nd">@app_user</span><span class="o">.</span><span class="n">command</span><span class="p">(</span><span class="s2">&quot;update&quot;</span><span class="p">)</span>
-</span><span id="__span-7-42"><a id="__codelineno-7-42" name="__codelineno-7-42" href="#__codelineno-7-42"></a><span class="k">def</span> <span class="nf">user_update</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Argument</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">help</span><span class="o">=</span><span class="s2">&quot;Name of the user to update.&quot;</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-</span><span id="__span-7-43"><a id="__codelineno-7-43" name="__codelineno-7-43" href="#__codelineno-7-43"></a><span class="w">    </span><span class="sd">&quot;&quot;&quot;Update user data with the given name.&quot;&quot;&quot;</span>
-</span><span id="__span-7-44"><a id="__codelineno-7-44" name="__codelineno-7-44" href="#__codelineno-7-44"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Updating user: </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> - Done&quot;</span><span class="p">)</span>
-</span><span id="__span-7-45"><a id="__codelineno-7-45" name="__codelineno-7-45" href="#__codelineno-7-45"></a>
-</span><span id="__span-7-46"><a id="__codelineno-7-46" name="__codelineno-7-46" href="#__codelineno-7-46"></a><span class="nd">@app_product</span><span class="o">.</span><span class="n">command</span><span class="p">(</span><span class="s2">&quot;create&quot;</span><span class="p">)</span>
-</span><span id="__span-7-47"><a id="__codelineno-7-47" name="__codelineno-7-47" href="#__codelineno-7-47"></a><span class="k">def</span> <span class="nf">product_create</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Argument</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">help</span><span class="o">=</span><span class="s2">&quot;Name of the product to create.&quot;</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-</span><span id="__span-7-48"><a id="__codelineno-7-48" name="__codelineno-7-48" href="#__codelineno-7-48"></a><span class="w">    </span><span class="sd">&quot;&quot;&quot;Create a new product with the given name.&quot;&quot;&quot;</span>
-</span><span id="__span-7-49"><a id="__codelineno-7-49" name="__codelineno-7-49" href="#__codelineno-7-49"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Creating product: </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> - Done&quot;</span><span class="p">)</span>
-</span><span id="__span-7-50"><a id="__codelineno-7-50" name="__codelineno-7-50" href="#__codelineno-7-50"></a>
-</span><span id="__span-7-51"><a id="__codelineno-7-51" name="__codelineno-7-51" href="#__codelineno-7-51"></a>
-</span><span id="__span-7-52"><a id="__codelineno-7-52" name="__codelineno-7-52" href="#__codelineno-7-52"></a><span class="nd">@app_product</span><span class="o">.</span><span class="n">command</span><span class="p">(</span><span class="s2">&quot;update&quot;</span><span class="p">)</span>
-</span><span id="__span-7-53"><a id="__codelineno-7-53" name="__codelineno-7-53" href="#__codelineno-7-53"></a><span class="k">def</span> <span class="nf">product_update</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Argument</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">help</span><span class="o">=</span><span class="s2">&quot;Name of the product to update.&quot;</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-</span><span id="__span-7-54"><a id="__codelineno-7-54" name="__codelineno-7-54" href="#__codelineno-7-54"></a><span class="w">    </span><span class="sd">&quot;&quot;&quot;Update a product with the given name.&quot;&quot;&quot;</span>
-</span><span id="__span-7-55"><a id="__codelineno-7-55" name="__codelineno-7-55" href="#__codelineno-7-55"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Updating product: </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> - Done&quot;</span><span class="p">)</span>
-</span><span id="__span-7-56"><a id="__codelineno-7-56" name="__codelineno-7-56" href="#__codelineno-7-56"></a>
-</span><span id="__span-7-57"><a id="__codelineno-7-57" name="__codelineno-7-57" href="#__codelineno-7-57"></a>
-</span><span id="__span-7-58"><a id="__codelineno-7-58" name="__codelineno-7-58" href="#__codelineno-7-58"></a><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
-</span><span id="__span-7-59"><a id="__codelineno-7-59" name="__codelineno-7-59" href="#__codelineno-7-59"></a>    <span class="n">app</span><span class="p">()</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>Overwriting ecommerce.py
-</code></pre></div>
+<pre class="highlight"><code><span class="o">%%</span><span class="n">writefile</span> <span class="n">ecommerce</span><span class="o">.</span><span class="n">py</span>
+<span class="kn">import</span> <span class="nn">typer</span>
+
+<span class="kn">from</span> <span class="nn">typer</span> <span class="kn">import</span> <span class="n">Context</span><span class="p">,</span> <span class="n">Option</span>
+
+
+<span class="n">app</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Typer</span><span class="p">(</span><span class="n">help</span><span class="o">=</span><span class="s2">&quot;Operations for e-commerce.&quot;</span><span class="p">)</span>
+<span class="n">app_user</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Typer</span><span class="p">(</span><span class="n">help</span><span class="o">=</span><span class="s2">&quot;Operations for user model.&quot;</span><span class="p">)</span>
+<span class="n">app_product</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Typer</span><span class="p">(</span><span class="n">help</span><span class="o">=</span><span class="s2">&quot;Operations for product model.&quot;</span><span class="p">)</span>
+
+<span class="n">app</span><span class="o">.</span><span class="n">add_typer</span><span class="p">(</span><span class="n">app_user</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;user&quot;</span><span class="p">)</span>
+<span class="n">app</span><span class="o">.</span><span class="n">add_typer</span><span class="p">(</span><span class="n">app_product</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s2">&quot;product&quot;</span><span class="p">)</span>
+
+<span class="nd">@app</span><span class="o">.</span><span class="n">callback</span><span class="p">(</span><span class="n">invoke_without_command</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">def</span> <span class="nf">main</span><span class="p">(</span>
+    <span class="n">ctx</span><span class="p">:</span> <span class="n">Context</span><span class="p">,</span>
+    <span class="n">version</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">Option</span><span class="p">(</span>
+        <span class="kc">None</span><span class="p">,</span>
+        <span class="s2">&quot;--version&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;-v&quot;</span><span class="p">,</span>
+        <span class="n">is_flag</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+        <span class="n">help</span><span class="o">=</span><span class="s2">&quot;Show the version and exit.&quot;</span><span class="p">,</span>
+    <span class="p">),</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Process envers for specific flags, otherwise show the help menu.&quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="n">version</span><span class="p">:</span>
+        <span class="n">__version__</span> <span class="o">=</span> <span class="s2">&quot;0.1.0&quot;</span>
+        <span class="n">typer</span><span class="o">.</span><span class="n">echo</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Version: </span><span class="si">{</span><span class="n">__version__</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="n">typer</span><span class="o">.</span><span class="n">Exit</span><span class="p">()</span>
+
+    <span class="k">if</span> <span class="n">ctx</span><span class="o">.</span><span class="n">invoked_subcommand</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">typer</span><span class="o">.</span><span class="n">echo</span><span class="p">(</span><span class="n">ctx</span><span class="o">.</span><span class="n">get_help</span><span class="p">())</span>
+        <span class="k">raise</span> <span class="n">typer</span><span class="o">.</span><span class="n">Exit</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+<span class="nd">@app_user</span><span class="o">.</span><span class="n">command</span><span class="p">(</span><span class="s2">&quot;create&quot;</span><span class="p">)</span>
+<span class="k">def</span> <span class="nf">user_create</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Argument</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">help</span><span class="o">=</span><span class="s2">&quot;Name of the user to create.&quot;</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Create a new user with the given name.&quot;&quot;&quot;</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Creating user: </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> - Done&quot;</span><span class="p">)</span>
+
+
+<span class="nd">@app_user</span><span class="o">.</span><span class="n">command</span><span class="p">(</span><span class="s2">&quot;update&quot;</span><span class="p">)</span>
+<span class="k">def</span> <span class="nf">user_update</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Argument</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">help</span><span class="o">=</span><span class="s2">&quot;Name of the user to update.&quot;</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Update user data with the given name.&quot;&quot;&quot;</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Updating user: </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> - Done&quot;</span><span class="p">)</span>
+
+<span class="nd">@app_product</span><span class="o">.</span><span class="n">command</span><span class="p">(</span><span class="s2">&quot;create&quot;</span><span class="p">)</span>
+<span class="k">def</span> <span class="nf">product_create</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Argument</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">help</span><span class="o">=</span><span class="s2">&quot;Name of the product to create.&quot;</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Create a new product with the given name.&quot;&quot;&quot;</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Creating product: </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> - Done&quot;</span><span class="p">)</span>
+
+
+<span class="nd">@app_product</span><span class="o">.</span><span class="n">command</span><span class="p">(</span><span class="s2">&quot;update&quot;</span><span class="p">)</span>
+<span class="k">def</span> <span class="nf">product_update</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">typer</span><span class="o">.</span><span class="n">Argument</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">help</span><span class="o">=</span><span class="s2">&quot;Name of the product to update.&quot;</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Update a product with the given name.&quot;&quot;&quot;</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Updating product: </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> - Done&quot;</span><span class="p">)</span>
+
+
+<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
+    <span class="n">app</span><span class="p">()</span>
+</code></pre>
+<pre><code>Overwriting ecommerce.py
+</code></pre>
 <p>A key feature demonstrated in the script is the use of the callback
 function with the invoke_without_command=True parameter. This setup
 enables the execution of specific code (like displaying the version or
@@ -1383,9 +1395,9 @@ to ensure that the command-line arguments are correctly interpreted,
 providing a seamless and error-free user experience.</p>
 <p>In the following lines, there are some examples of the CLI call with
 different parameters.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="err">!</span><span class="n">python</span> <span class="n">ecommerce</span><span class="o">.</span><span class="n">py</span> <span class="o">--</span><span class="n">help</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>Usage: ecommerce.py [OPTIONS] COMMAND [ARGS]...
+<pre class="highlight"><code><span class="err">!</span><span class="n">python</span> <span class="n">ecommerce</span><span class="o">.</span><span class="n">py</span> <span class="o">--</span><span class="n">help</span>
+</code></pre>
+<pre><code>Usage: ecommerce.py [OPTIONS] COMMAND [ARGS]...
 
   Operations for e-commerce.
 
@@ -1401,14 +1413,14 @@ Options:
 Commands:
   product  Operations for product model.
   user     Operations for user model.
-</code></pre></div>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="err">!</span><span class="n">python</span> <span class="n">ecommerce</span><span class="o">.</span><span class="n">py</span> <span class="o">--</span><span class="n">version</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>Version: 0.1.0
-</code></pre></div>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="err">!</span><span class="n">python</span> <span class="n">ecommerce</span><span class="o">.</span><span class="n">py</span> <span class="n">user</span> <span class="o">--</span><span class="n">help</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>Usage: ecommerce.py user [OPTIONS] COMMAND [ARGS]...
+</code></pre>
+<pre class="highlight"><code><span class="err">!</span><span class="n">python</span> <span class="n">ecommerce</span><span class="o">.</span><span class="n">py</span> <span class="o">--</span><span class="n">version</span>
+</code></pre>
+<pre><code>Version: 0.1.0
+</code></pre>
+<pre class="highlight"><code><span class="err">!</span><span class="n">python</span> <span class="n">ecommerce</span><span class="o">.</span><span class="n">py</span> <span class="n">user</span> <span class="o">--</span><span class="n">help</span>
+</code></pre>
+<pre><code>Usage: ecommerce.py user [OPTIONS] COMMAND [ARGS]...
 
   Operations for user model.
 
@@ -1418,10 +1430,10 @@ Options:
 Commands:
   create  Create a new user with the given name.
   update  Update user data with the given name.
-</code></pre></div>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="err">!</span><span class="n">python</span> <span class="n">ecommerce</span><span class="o">.</span><span class="n">py</span> <span class="n">user</span> <span class="n">create</span> <span class="o">--</span><span class="n">help</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>Usage: ecommerce.py user create [OPTIONS] NAME
+</code></pre>
+<pre class="highlight"><code><span class="err">!</span><span class="n">python</span> <span class="n">ecommerce</span><span class="o">.</span><span class="n">py</span> <span class="n">user</span> <span class="n">create</span> <span class="o">--</span><span class="n">help</span>
+</code></pre>
+<pre><code>Usage: ecommerce.py user create [OPTIONS] NAME
 
   Create a new user with the given name.
 
@@ -1430,10 +1442,10 @@ Arguments:
 
 Options:
   --help  Show this message and exit.
-</code></pre></div>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="err">!</span><span class="n">python</span> <span class="n">ecommerce</span><span class="o">.</span><span class="n">py</span> <span class="n">product</span> <span class="o">--</span><span class="n">help</span>
-</span></code></pre></div>
-<h2 id="conclusion">Conclusion<a class="headerlink" href="#conclusion" title="Permanent link"> #</a></h2>
+</code></pre>
+<pre class="highlight"><code><span class="err">!</span><span class="n">python</span> <span class="n">ecommerce</span><span class="o">.</span><span class="n">py</span> <span class="n">product</span> <span class="o">--</span><span class="n">help</span>
+</code></pre>
+<h2 id="conclusion">Conclusion <a class="heading-permalink" href="#conclusion" aria-label="Permalink to Conclusion">#</a></h2>
 <p>Typer is a powerful yet straightforward tool for building CLI
 applications in Python. By leveraging Python’s type hints, it offers an
 intuitive way to define commands and parameters, automatically handles
@@ -1442,6 +1454,7 @@ subcommands. Whether you’re a beginner or an experienced Python
 developer, Typer can significantly enhance your productivity in CLI
 development.</p>
 <p>Happy coding with Typer! 🐍✨</p>
+
     </div>
   </div>
 </article>
@@ -1450,8 +1463,10 @@ development.</p>
           <div class="mt-4">
             <small class="badge-updated">
               
-                Last update: <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2026-04-29</span>
+                Last update: 2026-04-29
               
+              
+                &nbsp;•&nbsp;Created: 2024-01-11
               
             </small>
           </div>
@@ -1538,7 +1553,7 @@ development.</p>
       <div class="container-xxl">
         <div class="footer_inner">
           <div class="d-flex align-items-center gap-3">
-            <img src="/icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
+            <img src="../../icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
             <div class="d-flex align-items-center gap-3">
               <a href="https://github.com/OpenScienceLabs" target="_blank" aria-label="GitHub">
                 <svg class="icon"><use xlink:href="#github"/></svg>
@@ -1588,17 +1603,17 @@ development.</p>
     </footer>
 
     <!-- Lunr core -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr@2.3.9/lunr.min.js" defer></script>
+    <script src="../../vendor/lunr/lunr.js" defer></script>
 
     <!-- OPTIONAL: language support (Spanish/Portuguese); keep only what you need -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.stemmer.support.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.es.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.pt.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.multi.min.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.stemmer.support.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.es.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.pt.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.multi.js" defer></script>
 
     <!-- Your search UI/logic (must come after Lunr) -->
-    <script src="/js/osl-search.js" defer></script>
-    <script src="/js/theme.js" defer></script>
+    <script src="../../js/osl-search.js" data-index="../../search.json" defer></script>
+    <script src="../../js/theme.js" defer></script>
 
     
 

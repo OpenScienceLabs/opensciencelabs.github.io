@@ -10,25 +10,27 @@
     
     <title>Console-based representation in ASTx · Open Science Labs</title>
 
-    <meta name="description" content="Recently, console-based AST representation was included in the ASTx framework. Such feature can enhance the debugging and analysis capabilities of ASTx, particularly in environments such as a pdb session. In this tutorial, we'll explore this new feature as well as the ASTx Graphviz visualization.
+    <meta name="description" content="Recently, console-based AST representation was included in the ASTx framework. Such feature can enhance the debugging and analysis capabilities of ASTx, particularly in environments such as a pdb session. In this tutorial, we&#39;ll explore this new feature as well as the ASTx Graphviz visualization.
 ">
     <meta name="keywords" content="open science,data science,latam">
-    <meta name="last-modified" content="2026-12-13">
-    <meta name="DC.date.modified" content="2026-12-13">
-    <meta property="og:updated_time" content="2026-12-13T00:00:00Z">
+    
+    <meta name="last-modified" content="2026-04-29">
+    <meta name="DC.date.modified" content="2026-04-29">
+    <meta property="og:updated_time" content="2026-04-29T00:00:00Z">
 
+    
     <meta property="og:locale" content="es">
     <meta property="og:locale:alternate" content="pt">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://opensciencelabs.org/blog/console-based-representation-in-astx/">
     <meta property="og:title" content="Console-based representation in ASTx">
-    <meta property="og:description" content="Recently, console-based AST representation was included in the ASTx framework. Such feature can enhance the debugging and analysis capabilities of ASTx, particularly in environments such as a pdb session. In this tutorial, we'll explore this new feature as well as the ASTx Graphviz visualization.
+    <meta property="og:description" content="Recently, console-based AST representation was included in the ASTx framework. Such feature can enhance the debugging and analysis capabilities of ASTx, particularly in environments such as a pdb session. In this tutorial, we&#39;ll explore this new feature as well as the ASTx Graphviz visualization.
 ">
-    <meta property="og:image" content="/images/thumbnail.png">
+    <meta property="og:image" content="https://opensciencelabs.org/blog/console-based-representation-in-astx/header.png">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Console-based representation in ASTx">
-    <meta name="twitter:image" content="/images/thumbnail.png">
+    <meta name="twitter:image" content="https://opensciencelabs.org/blog/console-based-representation-in-astx/header.png">
     <meta name="twitter:creator" content="">
 
     <script type="application/ld+json">
@@ -36,7 +38,7 @@
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "Console-based representation in ASTx",
-        "dateModified": "2026-12-13T00:00:00Z",
+        "dateModified": "2026-04-29T00:00:00Z",
         "url": "https://opensciencelabs.org/blog/console-based-representation-in-astx/"
       }
     </script>
@@ -55,32 +57,33 @@
 
     <link rel="canonical" href="https://opensciencelabs.org/blog/console-based-representation-in-astx/">
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
-    <link rel="manifest" href="/icons/site.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
+    <link rel="manifest" href="../../icons/site.webmanifest">
 
-    <link rel="alternate" type="application/rss+xml" href="/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_updated.xml" title="Open Science Labs">
+    
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-          crossorigin="anonymous">
+    <link rel="stylesheet" href="../../vendor/bootstrap/dist/css/bootstrap.min.css">
 
     <!-- Icons -->
     <link rel="preconnect" href="https://use.fontawesome.com" crossorigin>
     <link rel="stylesheet" href="https://use.fontawesome.com/aa402b3835.css">
 
     <!-- Your theme CSS (order matters) -->
-    <link rel="stylesheet" href="/css/tokens.css">
-    <link rel="stylesheet" href="/css/base.css">
-    <link rel="stylesheet" href="/css/nav.css">
-    <link rel="stylesheet" href="/css/search.css">
-    <link rel="stylesheet" href="/css/content.css">
-    <link rel="stylesheet" href="/css/code.css">
-    <link rel="stylesheet" href="/css/footer.css">
-    <link rel="stylesheet" href="/css/utilities.css">
-    <link rel="stylesheet" href="/css/blog.css">
+    <link rel="stylesheet" href="../../css/tokens.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/nav.css">
+    <link rel="stylesheet" href="../../css/search.css">
+    <link rel="stylesheet" href="../../css/content.css">
+    <link rel="stylesheet" href="../../css/code.css">
+    <link rel="stylesheet" href="../../css/footer.css">
+    <link rel="stylesheet" href="../../css/utilities.css">
+    <link rel="stylesheet" href="../../css/blog.css">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-213158050-1"></script>
     <script>
@@ -89,8 +92,7 @@
       gtag("js", new Date); gtag("config", "UA-213158050-1");
     </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <script src="../../vendor/bootstrap/dist/js/bootstrap.bundle.min.js" defer></script>
 
     
     
@@ -131,7 +133,7 @@
 
           <!-- Brand -->
           <a class="navbar-brand d-flex align-items-center gap-2" href="/" title="Open Science Labs">
-            <img src="/images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
+            <img src="../../images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
           </a>
 
           <!-- Mobile toggler (offcanvas) -->
@@ -150,10 +152,10 @@
 
                 
                   <!-- Top-level single page -->
-                  <li class="nav-item ">
-                    <a class="nav-link "
+                  <li class="nav-item nav_active">
+                    <a class="nav-link active"
                       href="../"
-                      aria-current="false">
+                      aria-current="page">
                       Blog
                     </a>
                   </li>
@@ -732,7 +734,7 @@
 
           <!-- Desktop search (RIGHT side) -->
           <form class="d-none d-lg-block ms-lg-auto order-lg-2 position-relative" role="search">
-            <label for="mkdocs-search" class="visually-hidden">Search</label>
+            <label for="osl-search" class="visually-hidden">Search</label>
             <div class="input-group input-group-sm searchbar flex-nowrap">
               <span class="input-group-text bg-transparent border-0 pe-2">
                 <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -740,7 +742,7 @@
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search"
+              <input id="osl-search"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -770,7 +772,7 @@
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search-mobile"
+              <input id="osl-search-mobile"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -785,8 +787,8 @@
                 <!-- Single page -->
                 <div class="accordion-item bg-transparent">
                   <div class="accordion-header">
-                    <a class="nav-link mobile-nav-top "
-                       href="../">Blog</a>
+                    <a class="nav-link mobile-nav-top active"
+                       href="../" aria-current="page">Blog</a>
                   </div>
                 </div>
 
@@ -1152,19 +1154,29 @@
         <span class="meta_item">
           <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
           <time class="post_date" datetime="2024-08-08">
-            Aug 08, 2024
+            2024-08-08
           </time>
         </span>
         
       </div>
 
       
+        <div class="post_tags">
+          
+            <a href="../#tag=abstract%20syntax%20tree" title="abstract syntax tree" class="post_tag button button_translucent">abstract syntax tree</a>
+          
+            <a href="../#tag=ascii" title="ascii" class="post_tag button button_translucent">ascii</a>
+          
+            <a href="../#tag=console" title="console" class="post_tag button button_translucent">console</a>
+          
+        </div>
+      
     </div>
 
     
     <figure class="blog-hero__media">
       <img loading="lazy" decoding="async"
-           src="/blog/console-based-representation-in-astx/header.png"
+           src="header.png"
            alt="Console-based representation in ASTx">
     </figure>
     
@@ -1190,7 +1202,7 @@
     </aside>
 
     <div class="post_body osl-markdown">
-      <h1 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link"> #</a></h1>
+      <h1 id="introduction">Introduction <a class="heading-permalink" href="#introduction" aria-label="Permalink to Introduction">#</a></h1>
 <p>The ASTx library is an agnostic framework for constructing and
 representing Abstract Syntax Trees (ASTs). Its primary objective is to
 provide a versatile and language-independent structure for ASTs, with
@@ -1200,7 +1212,7 @@ could be used by any programming language or parser written in Python in
 order to provide a high level representation of the AST.</p>
 <p>Many kinds of nodes (classes) are currently supported. Below is a list
 with just some examples:</p>
-<h5 id="statements">Statements:<a class="headerlink" href="#statements" title="Permanent link"> #</a></h5>
+<h5 id="statements">Statements: <a class="heading-permalink" href="#statements" aria-label="Permalink to Statements:">#</a></h5>
 <ul>
 <li>Function</li>
 <li>Function Prototype</li>
@@ -1208,12 +1220,12 @@ with just some examples:</p>
 <li>ForRangeLoop</li>
 <li>VarDecl</li>
 </ul>
-<h5 id="operators">Operators:<a class="headerlink" href="#operators" title="Permanent link"> #</a></h5>
+<h5 id="operators">Operators: <a class="heading-permalink" href="#operators" aria-label="Permalink to Operators:">#</a></h5>
 <ul>
 <li>BinaryOp</li>
 <li>UnaryOp</li>
 </ul>
-<h5 id="data-types">Data types:<a class="headerlink" href="#data-types" title="Permanent link"> #</a></h5>
+<h5 id="data-types">Data types: <a class="heading-permalink" href="#data-types" aria-label="Permalink to Data types:">#</a></h5>
 <ul>
 <li>Boolean</li>
 <li>Literal</li>
@@ -1223,236 +1235,236 @@ with just some examples:</p>
 to the ones above at any time.</p>
 <p>Below are installation instructions and an example, so you can have an
 overview of how you can leverage the ASTx library for your needs.</p>
-<h1 id="installation">Installation<a class="headerlink" href="#installation" title="Permanent link"> #</a></h1>
+<h1 id="installation">Installation <a class="heading-permalink" href="#installation" aria-label="Permalink to Installation">#</a></h1>
 <p>The first step is to install ASTx. You can do it simply by running the
-command below in your terminal:\
-<code>$ pip install astx</code>\
+command below in your terminal:<br />
+<code>$ pip install astx</code><br />
 If you need more information on installation, you can get it in the
 <a href="https://github.com/arxlang/astx/blob/main/docs/installation.md">ASTx installation
 page</a>.
 After that, you can just open a Jupyter Notebook instance and start
 writing your first AST.</p>
-<h1 id="example-an-ast-of-a-series-of-mathematical-operations">Example: an AST of a series of mathematical operations<a class="headerlink" href="#example-an-ast-of-a-series-of-mathematical-operations" title="Permanent link"> #</a></h1>
-<p>Here we will present a quick example of an AST of the expression\
-<code>basic_op = lit_1 + b - a * c / a + (b - a / a)</code>, in which\
-$~~~~$ <code>lit_1</code> is a defined integer, and\
-$~~~~$ <code>a</code>, <code>b</code>, and <code>c</code> are variables.\
+<h1 id="example-an-ast-of-a-series-of-mathematical-operations">Example: an AST of a series of mathematical operations <a class="heading-permalink" href="#example-an-ast-of-a-series-of-mathematical-operations" aria-label="Permalink to Example: an AST of a series of mathematical operations">#</a></h1>
+<p>Here we will present a quick example of an AST of the expression<br />
+<code>basic_op = lit_1 + b - a * c / a + (b - a / a)</code>, in which<br />
+$~~~~$ <code>lit_1</code> is a defined integer, and<br />
+$~~~~$ <code>a</code>, <code>b</code>, and <code>c</code> are variables.<br />
 The first thing to do is, in your Jupyter Notebook instance, import
 <code>display</code>, which will allow you to have a basic visualization of the
 AST, and the astx library itself.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1"># import display for AST visualization</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">import</span> <span class="nn">astx</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="kn">from</span> <span class="nn">astx.viz</span> <span class="kn">import</span> <span class="n">graph_to_ascii</span><span class="p">,</span> <span class="n">traverse_ast_ascii</span>
-</span></code></pre></div>
+<pre class="highlight"><code><span class="c1"># import display for AST visualization</span>
+<span class="kn">import</span> <span class="nn">astx</span>
+
+<span class="kn">from</span> <span class="nn">astx.viz</span> <span class="kn">import</span> <span class="n">graph_to_ascii</span><span class="p">,</span> <span class="n">traverse_ast_ascii</span>
+</code></pre>
 <p>Then we create an instance of the Module class, and this instance will
 be the first node of the tree, or the root node. After that, we declare
 the variables and literal that will be part of the basic operation that
 we will parse into an AST.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1"># Create module</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">module</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">Module</span><span class="p">()</span>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="c1"># Declare variables</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="n">decl_a</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">VariableDeclaration</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="n">type_</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">Int32</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">LiteralInt32</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="n">decl_b</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">VariableDeclaration</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;b&quot;</span><span class="p">,</span> <span class="n">type_</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">Int32</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">LiteralInt32</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="n">decl_c</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">VariableDeclaration</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;c&quot;</span><span class="p">,</span> <span class="n">type_</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">Int32</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">LiteralInt32</span><span class="p">(</span><span class="mi">4</span><span class="p">))</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="n">a</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">Variable</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;a&quot;</span><span class="p">)</span>
-</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="n">b</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">Variable</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;b&quot;</span><span class="p">)</span>
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="n">c</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">Variable</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;c&quot;</span><span class="p">)</span>
-</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>
-</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="c1"># Declare literal</span>
-</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="n">lit_1</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">LiteralInt32</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
-</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>
-</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="c1"># State the expression</span>
-</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="n">basic_op</span> <span class="o">=</span> <span class="n">lit_1</span> <span class="o">+</span> <span class="n">b</span> <span class="o">-</span> <span class="n">a</span> <span class="o">*</span> <span class="n">c</span> <span class="o">/</span> <span class="n">a</span> <span class="o">+</span> <span class="p">(</span><span class="n">b</span> <span class="o">-</span> <span class="n">a</span> <span class="o">/</span> <span class="n">a</span><span class="p">)</span>
-</span></code></pre></div>
+<pre class="highlight"><code><span class="c1"># Create module</span>
+<span class="n">module</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">Module</span><span class="p">()</span>
+
+<span class="c1"># Declare variables</span>
+<span class="n">decl_a</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">VariableDeclaration</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;a&quot;</span><span class="p">,</span> <span class="n">type_</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">Int32</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">LiteralInt32</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
+<span class="n">decl_b</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">VariableDeclaration</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;b&quot;</span><span class="p">,</span> <span class="n">type_</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">Int32</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">LiteralInt32</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
+<span class="n">decl_c</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">VariableDeclaration</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;c&quot;</span><span class="p">,</span> <span class="n">type_</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">Int32</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">LiteralInt32</span><span class="p">(</span><span class="mi">4</span><span class="p">))</span>
+
+<span class="n">a</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">Variable</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;a&quot;</span><span class="p">)</span>
+<span class="n">b</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">Variable</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;b&quot;</span><span class="p">)</span>
+<span class="n">c</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">Variable</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;c&quot;</span><span class="p">)</span>
+
+<span class="c1"># Declare literal</span>
+<span class="n">lit_1</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">LiteralInt32</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+
+<span class="c1"># State the expression</span>
+<span class="n">basic_op</span> <span class="o">=</span> <span class="n">lit_1</span> <span class="o">+</span> <span class="n">b</span> <span class="o">-</span> <span class="n">a</span> <span class="o">*</span> <span class="n">c</span> <span class="o">/</span> <span class="n">a</span> <span class="o">+</span> <span class="p">(</span><span class="n">b</span> <span class="o">-</span> <span class="n">a</span> <span class="o">/</span> <span class="n">a</span><span class="p">)</span>
+</code></pre>
 <p>After the basic expression is stated, we create an instance of the
 Function class. As mentioned in the API documentation, each instance of
 the Function class must have a prototype and a body, so we’ll create
 those first.</p>
 <p>The body is made of a block that is created and the variables, as well
 as the basic operation, are appended to it afterwards.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="c1"># Create FunctionPrototype</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="n">main_proto</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">FunctionPrototype</span><span class="p">(</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="n">name</span><span class="o">=</span><span class="s2">&quot;main&quot;</span><span class="p">,</span> <span class="n">args</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">Arguments</span><span class="p">(),</span> <span class="n">return_type</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">Int32</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="p">)</span>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="c1"># Create FunctionReturn</span>
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="n">main_block</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">Block</span><span class="p">()</span>
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="n">main_block</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">decl_a</span><span class="p">)</span>
-</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="n">main_block</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">decl_b</span><span class="p">)</span>
-</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="n">main_block</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">decl_c</span><span class="p">)</span>
-</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="n">main_block</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">astx</span><span class="o">.</span><span class="n">FunctionReturn</span><span class="p">(</span><span class="n">basic_op</span><span class="p">))</span>
-</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>
-</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="c1"># Create Function</span>
-</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="n">main_fn</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">Function</span><span class="p">(</span><span class="n">prototype</span><span class="o">=</span><span class="n">main_proto</span><span class="p">,</span> <span class="n">body</span><span class="o">=</span><span class="n">main_block</span><span class="p">)</span>
-</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>
-</span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="c1"># Append function to module</span>
-</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="n">module</span><span class="o">.</span><span class="n">block</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">main_fn</span><span class="p">)</span>
-</span></code></pre></div>
+<pre class="highlight"><code><span class="c1"># Create FunctionPrototype</span>
+<span class="n">main_proto</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">FunctionPrototype</span><span class="p">(</span>
+    <span class="n">name</span><span class="o">=</span><span class="s2">&quot;main&quot;</span><span class="p">,</span> <span class="n">args</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">Arguments</span><span class="p">(),</span> <span class="n">return_type</span><span class="o">=</span><span class="n">astx</span><span class="o">.</span><span class="n">Int32</span>
+<span class="p">)</span>
+
+<span class="c1"># Create FunctionReturn</span>
+<span class="n">main_block</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">Block</span><span class="p">()</span>
+<span class="n">main_block</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">decl_a</span><span class="p">)</span>
+<span class="n">main_block</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">decl_b</span><span class="p">)</span>
+<span class="n">main_block</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">decl_c</span><span class="p">)</span>
+<span class="n">main_block</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">astx</span><span class="o">.</span><span class="n">FunctionReturn</span><span class="p">(</span><span class="n">basic_op</span><span class="p">))</span>
+
+<span class="c1"># Create Function</span>
+<span class="n">main_fn</span> <span class="o">=</span> <span class="n">astx</span><span class="o">.</span><span class="n">Function</span><span class="p">(</span><span class="n">prototype</span><span class="o">=</span><span class="n">main_proto</span><span class="p">,</span> <span class="n">body</span><span class="o">=</span><span class="n">main_block</span><span class="p">)</span>
+
+<span class="c1"># Append function to module</span>
+<span class="n">module</span><span class="o">.</span><span class="n">block</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">main_fn</span><span class="p">)</span>
+</code></pre>
 <p>After this, the module is complete. We can get its AST structure as a
 dictionary, as well as a PNG representation.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c1"># Create dictionary representation</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="n">module</span><span class="o">.</span><span class="n">get_struct</span><span class="p">()</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>{&#39;MODULE[main]&#39;: {&#39;content&#39;: [{&#39;FUNCTION[main]&#39;: {&#39;content&#39;: {&#39;args&#39;: {&#39;Arguments(0)&#39;: {&#39;content&#39;: [],
-        &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-         &#39;comment&#39;: &#39;&#39;,
-         &#39;ref&#39;: &#39;&#39;,
-         &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}},
-      &#39;body&#39;: {&#39;BLOCK&#39;: {&#39;content&#39;: [{&#39;VariableDeclaration[a, Int32]&#39;: {&#39;content&#39;: {&#39;Literal[Int32]: 1&#39;: {&#39;content&#39;: 1,
-             &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-              &#39;comment&#39;: &#39;&#39;,
-              &#39;ref&#39;: &#39;c4848732a3c542f1b3818bc799dc0b26&#39;,
-              &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}},
-           &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-            &#39;comment&#39;: &#39;&#39;,
-            &#39;ref&#39;: &#39;&#39;,
-            &#39;kind&#39;: &lt;ASTKind.VarDeclKind: -203&gt;}}},
-         {&#39;VariableDeclaration[b, Int32]&#39;: {&#39;content&#39;: {&#39;Literal[Int32]: 2&#39;: {&#39;content&#39;: 2,
-             &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-              &#39;comment&#39;: &#39;&#39;,
-              &#39;ref&#39;: &#39;b63f0bf700194bb7abbdf99d8cc20336&#39;,
-              &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}},
-           &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-            &#39;comment&#39;: &#39;&#39;,
-            &#39;ref&#39;: &#39;&#39;,
-            &#39;kind&#39;: &lt;ASTKind.VarDeclKind: -203&gt;}}},
-         {&#39;VariableDeclaration[c, Int32]&#39;: {&#39;content&#39;: {&#39;Literal[Int32]: 4&#39;: {&#39;content&#39;: 4,
-             &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-              &#39;comment&#39;: &#39;&#39;,
-              &#39;ref&#39;: &#39;0c0686b5f12a45bd9ff1a20da82702a0&#39;,
-              &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}},
-           &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-            &#39;comment&#39;: &#39;&#39;,
-            &#39;ref&#39;: &#39;&#39;,
-            &#39;kind&#39;: &lt;ASTKind.VarDeclKind: -203&gt;}}},
-         {&#39;RETURN&#39;: {&#39;content&#39;: {&#39;BINARY[+]&#39;: {&#39;content&#39;: {&#39;lhs&#39;: {&#39;BINARY[-]&#39;: {&#39;content&#39;: {&#39;lhs&#39;: {&#39;BINARY[+]&#39;: {&#39;content&#39;: {&#39;lhs&#39;: {&#39;Literal[Int32]: 1&#39;: {&#39;content&#39;: 1,
-                      &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                       &#39;comment&#39;: &#39;&#39;,
-                       &#39;ref&#39;: &#39;8d5d86d52b98484a8e5947ae4e6556f1&#39;,
-                       &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}},
-                    &#39;rhs&#39;: {&#39;Variable[b]&#39;: {&#39;content&#39;: &#39;b&#39;,
-                      &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                       &#39;comment&#39;: &#39;&#39;,
-                       &#39;ref&#39;: &#39;&#39;,
-                       &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}}},
-                   &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                    &#39;comment&#39;: &#39;&#39;,
-                    &#39;ref&#39;: &#39;&#39;,
-                    &#39;kind&#39;: &lt;ASTKind.BinaryOpKind: -301&gt;}}},
-                 &#39;rhs&#39;: {&#39;BINARY[/]&#39;: {&#39;content&#39;: {&#39;lhs&#39;: {&#39;BINARY[*]&#39;: {&#39;content&#39;: {&#39;lhs&#39;: {&#39;Variable[a]&#39;: {&#39;content&#39;: &#39;a&#39;,
-                         &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                          &#39;comment&#39;: &#39;&#39;,
-                          &#39;ref&#39;: &#39;&#39;,
-                          &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}},
-                       &#39;rhs&#39;: {&#39;Variable[c]&#39;: {&#39;content&#39;: &#39;c&#39;,
-                         &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                          &#39;comment&#39;: &#39;&#39;,
-                          &#39;ref&#39;: &#39;&#39;,
-                          &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}}},
-                      &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                       &#39;comment&#39;: &#39;&#39;,
-                       &#39;ref&#39;: &#39;&#39;,
-                       &#39;kind&#39;: &lt;ASTKind.BinaryOpKind: -301&gt;}}},
-                    &#39;rhs&#39;: {&#39;Variable[a]&#39;: {&#39;content&#39;: &#39;a&#39;,
-                      &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                       &#39;comment&#39;: &#39;&#39;,
-                       &#39;ref&#39;: &#39;&#39;,
-                       &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}}},
-                   &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                    &#39;comment&#39;: &#39;&#39;,
-                    &#39;ref&#39;: &#39;&#39;,
-                    &#39;kind&#39;: &lt;ASTKind.BinaryOpKind: -301&gt;}}}},
-                &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                 &#39;comment&#39;: &#39;&#39;,
-                 &#39;ref&#39;: &#39;&#39;,
-                 &#39;kind&#39;: &lt;ASTKind.BinaryOpKind: -301&gt;}}},
-              &#39;rhs&#39;: {&#39;BINARY[-]&#39;: {&#39;content&#39;: {&#39;lhs&#39;: {&#39;Variable[b]&#39;: {&#39;content&#39;: &#39;b&#39;,
-                   &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                    &#39;comment&#39;: &#39;&#39;,
-                    &#39;ref&#39;: &#39;&#39;,
-                    &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}},
-                 &#39;rhs&#39;: {&#39;BINARY[/]&#39;: {&#39;content&#39;: {&#39;lhs&#39;: {&#39;Variable[a]&#39;: {&#39;content&#39;: &#39;a&#39;,
-                      &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                       &#39;comment&#39;: &#39;&#39;,
-                       &#39;ref&#39;: &#39;&#39;,
-                       &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}},
-                    &#39;rhs&#39;: {&#39;Variable[a]&#39;: {&#39;content&#39;: &#39;a&#39;,
-                      &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                       &#39;comment&#39;: &#39;&#39;,
-                       &#39;ref&#39;: &#39;&#39;,
-                       &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}}},
-                   &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                    &#39;comment&#39;: &#39;&#39;,
-                    &#39;ref&#39;: &#39;&#39;,
-                    &#39;kind&#39;: &lt;ASTKind.BinaryOpKind: -301&gt;}}}},
-                &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-                 &#39;comment&#39;: &#39;&#39;,
-                 &#39;ref&#39;: &#39;&#39;,
-                 &#39;kind&#39;: &lt;ASTKind.BinaryOpKind: -301&gt;}}}},
-             &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-              &#39;comment&#39;: &#39;&#39;,
-              &#39;ref&#39;: &#39;&#39;,
-              &#39;kind&#39;: &lt;ASTKind.BinaryOpKind: -301&gt;}}},
-           &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-            &#39;comment&#39;: &#39;&#39;,
-            &#39;ref&#39;: &#39;&#39;,
-            &#39;kind&#39;: &lt;ASTKind.ReturnKind: -403&gt;}}}],
-        &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-         &#39;comment&#39;: &#39;&#39;,
-         &#39;ref&#39;: &#39;&#39;,
-         &#39;kind&#39;: &lt;ASTKind.GenericKind: -100&gt;}}}},
-     &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-      &#39;comment&#39;: &#39;&#39;,
-      &#39;ref&#39;: &#39;&#39;,
-      &#39;kind&#39;: &lt;ASTKind.FunctionKind: -401&gt;}}}],
-  &#39;metadata&#39;: {&#39;loc&#39;: {line: -1, col: -1},
-   &#39;comment&#39;: &#39;&#39;,
-   &#39;ref&#39;: &#39;&#39;,
-   &#39;kind&#39;: &lt;ASTKind.ModuleKind: -101&gt;}}}
-</code></pre></div>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1"># Create ascii representation</span>
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="n">dot_graph</span> <span class="o">=</span> <span class="n">traverse_ast_ascii</span><span class="p">(</span><span class="n">module</span><span class="o">.</span><span class="n">get_struct</span><span class="p">(</span><span class="n">simplified</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="n">graph</span> <span class="o">=</span> <span class="n">graph_to_ascii</span><span class="p">(</span><span class="n">dot_graph</span><span class="p">)</span> 
-</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="nb">print</span><span class="p">(</span><span class="n">graph</span><span class="p">)</span>
-</span></code></pre></div>
-<p><img alt="non-funky_ascii_tree.png" src="index_files/0d8393a6-fb00-4364-8f2f-319295075948.png" /></p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="c1"># Create PNG representation</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="n">module</span>
-</span></code></pre></div>
-<p><img alt="png" src="index_files/index_11_0.png" /></p>
+<pre class="highlight"><code><span class="c1"># Create dictionary representation</span>
+<span class="n">module</span><span class="o">.</span><span class="n">get_struct</span><span class="p">()</span>
+</code></pre>
+<pre><code>{'MODULE[main]': {'content': [{'FUNCTION[main]': {'content': {'args': {'Arguments(0)': {'content': [],
+        'metadata': {'loc': {line: -1, col: -1},
+         'comment': '',
+         'ref': '',
+         'kind': &lt;ASTKind.GenericKind: -100&gt;}}},
+      'body': {'BLOCK': {'content': [{'VariableDeclaration[a, Int32]': {'content': {'Literal[Int32]: 1': {'content': 1,
+             'metadata': {'loc': {line: -1, col: -1},
+              'comment': '',
+              'ref': 'c4848732a3c542f1b3818bc799dc0b26',
+              'kind': &lt;ASTKind.GenericKind: -100&gt;}}},
+           'metadata': {'loc': {line: -1, col: -1},
+            'comment': '',
+            'ref': '',
+            'kind': &lt;ASTKind.VarDeclKind: -203&gt;}}},
+         {'VariableDeclaration[b, Int32]': {'content': {'Literal[Int32]: 2': {'content': 2,
+             'metadata': {'loc': {line: -1, col: -1},
+              'comment': '',
+              'ref': 'b63f0bf700194bb7abbdf99d8cc20336',
+              'kind': &lt;ASTKind.GenericKind: -100&gt;}}},
+           'metadata': {'loc': {line: -1, col: -1},
+            'comment': '',
+            'ref': '',
+            'kind': &lt;ASTKind.VarDeclKind: -203&gt;}}},
+         {'VariableDeclaration[c, Int32]': {'content': {'Literal[Int32]: 4': {'content': 4,
+             'metadata': {'loc': {line: -1, col: -1},
+              'comment': '',
+              'ref': '0c0686b5f12a45bd9ff1a20da82702a0',
+              'kind': &lt;ASTKind.GenericKind: -100&gt;}}},
+           'metadata': {'loc': {line: -1, col: -1},
+            'comment': '',
+            'ref': '',
+            'kind': &lt;ASTKind.VarDeclKind: -203&gt;}}},
+         {'RETURN': {'content': {'BINARY[+]': {'content': {'lhs': {'BINARY[-]': {'content': {'lhs': {'BINARY[+]': {'content': {'lhs': {'Literal[Int32]: 1': {'content': 1,
+                      'metadata': {'loc': {line: -1, col: -1},
+                       'comment': '',
+                       'ref': '8d5d86d52b98484a8e5947ae4e6556f1',
+                       'kind': &lt;ASTKind.GenericKind: -100&gt;}}},
+                    'rhs': {'Variable[b]': {'content': 'b',
+                      'metadata': {'loc': {line: -1, col: -1},
+                       'comment': '',
+                       'ref': '',
+                       'kind': &lt;ASTKind.GenericKind: -100&gt;}}}},
+                   'metadata': {'loc': {line: -1, col: -1},
+                    'comment': '',
+                    'ref': '',
+                    'kind': &lt;ASTKind.BinaryOpKind: -301&gt;}}},
+                 'rhs': {'BINARY[/]': {'content': {'lhs': {'BINARY[*]': {'content': {'lhs': {'Variable[a]': {'content': 'a',
+                         'metadata': {'loc': {line: -1, col: -1},
+                          'comment': '',
+                          'ref': '',
+                          'kind': &lt;ASTKind.GenericKind: -100&gt;}}},
+                       'rhs': {'Variable[c]': {'content': 'c',
+                         'metadata': {'loc': {line: -1, col: -1},
+                          'comment': '',
+                          'ref': '',
+                          'kind': &lt;ASTKind.GenericKind: -100&gt;}}}},
+                      'metadata': {'loc': {line: -1, col: -1},
+                       'comment': '',
+                       'ref': '',
+                       'kind': &lt;ASTKind.BinaryOpKind: -301&gt;}}},
+                    'rhs': {'Variable[a]': {'content': 'a',
+                      'metadata': {'loc': {line: -1, col: -1},
+                       'comment': '',
+                       'ref': '',
+                       'kind': &lt;ASTKind.GenericKind: -100&gt;}}}},
+                   'metadata': {'loc': {line: -1, col: -1},
+                    'comment': '',
+                    'ref': '',
+                    'kind': &lt;ASTKind.BinaryOpKind: -301&gt;}}}},
+                'metadata': {'loc': {line: -1, col: -1},
+                 'comment': '',
+                 'ref': '',
+                 'kind': &lt;ASTKind.BinaryOpKind: -301&gt;}}},
+              'rhs': {'BINARY[-]': {'content': {'lhs': {'Variable[b]': {'content': 'b',
+                   'metadata': {'loc': {line: -1, col: -1},
+                    'comment': '',
+                    'ref': '',
+                    'kind': &lt;ASTKind.GenericKind: -100&gt;}}},
+                 'rhs': {'BINARY[/]': {'content': {'lhs': {'Variable[a]': {'content': 'a',
+                      'metadata': {'loc': {line: -1, col: -1},
+                       'comment': '',
+                       'ref': '',
+                       'kind': &lt;ASTKind.GenericKind: -100&gt;}}},
+                    'rhs': {'Variable[a]': {'content': 'a',
+                      'metadata': {'loc': {line: -1, col: -1},
+                       'comment': '',
+                       'ref': '',
+                       'kind': &lt;ASTKind.GenericKind: -100&gt;}}}},
+                   'metadata': {'loc': {line: -1, col: -1},
+                    'comment': '',
+                    'ref': '',
+                    'kind': &lt;ASTKind.BinaryOpKind: -301&gt;}}}},
+                'metadata': {'loc': {line: -1, col: -1},
+                 'comment': '',
+                 'ref': '',
+                 'kind': &lt;ASTKind.BinaryOpKind: -301&gt;}}}},
+             'metadata': {'loc': {line: -1, col: -1},
+              'comment': '',
+              'ref': '',
+              'kind': &lt;ASTKind.BinaryOpKind: -301&gt;}}},
+           'metadata': {'loc': {line: -1, col: -1},
+            'comment': '',
+            'ref': '',
+            'kind': &lt;ASTKind.ReturnKind: -403&gt;}}}],
+        'metadata': {'loc': {line: -1, col: -1},
+         'comment': '',
+         'ref': '',
+         'kind': &lt;ASTKind.GenericKind: -100&gt;}}}},
+     'metadata': {'loc': {line: -1, col: -1},
+      'comment': '',
+      'ref': '',
+      'kind': &lt;ASTKind.FunctionKind: -401&gt;}}}],
+  'metadata': {'loc': {line: -1, col: -1},
+   'comment': '',
+   'ref': '',
+   'kind': &lt;ASTKind.ModuleKind: -101&gt;}}}
+</code></pre>
+<pre class="highlight"><code><span class="c1"># Create ascii representation</span>
+<span class="n">dot_graph</span> <span class="o">=</span> <span class="n">traverse_ast_ascii</span><span class="p">(</span><span class="n">module</span><span class="o">.</span><span class="n">get_struct</span><span class="p">(</span><span class="n">simplified</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span>
+<span class="n">graph</span> <span class="o">=</span> <span class="n">graph_to_ascii</span><span class="p">(</span><span class="n">dot_graph</span><span class="p">)</span> 
+<span class="nb">print</span><span class="p">(</span><span class="n">graph</span><span class="p">)</span>
+</code></pre>
+<p><img src="index_files/0d8393a6-fb00-4364-8f2f-319295075948.png" alt="non-funky_ascii_tree.png" /></p>
+<pre class="highlight"><code><span class="c1"># Create PNG representation</span>
+<span class="n">module</span>
+</code></pre>
+<p><img src="index_files/index_11_0.png" alt="png" /></p>
 <p>We can also get the PNG representation of parts of the AST, such as
 <code>basic_op</code> and the variable <code>a</code>:</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="c1"># Create PNG representation</span>
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="n">basic_op</span>
-</span></code></pre></div>
-<p><img alt="png" src="index_files/index_13_0.png" /></p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="c1"># Create PNG representation</span>
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="n">a</span>
-</span></code></pre></div>
-<p><img alt="png" src="index_files/index_14_0.png" /></p>
-<h2 id="custom-shapes">Custom shapes<a class="headerlink" href="#custom-shapes" title="Permanent link"> #</a></h2>
+<pre class="highlight"><code><span class="c1"># Create PNG representation</span>
+<span class="n">basic_op</span>
+</code></pre>
+<p><img src="index_files/index_13_0.png" alt="png" /></p>
+<pre class="highlight"><code><span class="c1"># Create PNG representation</span>
+<span class="n">a</span>
+</code></pre>
+<p><img src="index_files/index_14_0.png" alt="png" /></p>
+<h2 id="custom-shapes">Custom shapes <a class="heading-permalink" href="#custom-shapes" aria-label="Permalink to Custom shapes">#</a></h2>
 <p>It is also possible to use custom shapes for the output using the
 function <code>viz.visualize</code>. The Default shape is <code>box</code>, but <code>diamond</code>,
 <code>ellipse</code>, and <code>circle</code> are also avaiable options.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="c1"># Import visualization module</span>
-</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="kn">from</span> <span class="nn">astx</span> <span class="kn">import</span> <span class="n">viz</span>
-</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>
-</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="c1"># Create PNG representation with diamond shape</span>
-</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="n">viz</span><span class="o">.</span><span class="n">visualize</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">get_struct</span><span class="p">(),</span> <span class="n">shape</span><span class="o">=</span><span class="s2">&quot;diamond&quot;</span><span class="p">)</span>
-</span></code></pre></div>
-<p><img alt="png" src="index_files/index_16_0.png" /></p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="c1"># Create PNG representation with circle shape</span>
-</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="n">viz</span><span class="o">.</span><span class="n">visualize</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">get_struct</span><span class="p">(),</span> <span class="n">shape</span><span class="o">=</span><span class="s2">&quot;circle&quot;</span><span class="p">)</span>
-</span></code></pre></div>
-<p><img alt="png" src="index_files/index_17_0.png" /></p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="c1"># Create PNG representation with ellipse shape</span>
-</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="n">viz</span><span class="o">.</span><span class="n">visualize</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">get_struct</span><span class="p">(),</span> <span class="n">shape</span><span class="o">=</span><span class="s2">&quot;ellipse&quot;</span><span class="p">)</span>
-</span></code></pre></div>
-<p><img alt="png" src="index_files/index_18_0.png" /></p>
-<h1 id="conclusion">Conclusion<a class="headerlink" href="#conclusion" title="Permanent link"> #</a></h1>
+<pre class="highlight"><code><span class="c1"># Import visualization module</span>
+<span class="kn">from</span> <span class="nn">astx</span> <span class="kn">import</span> <span class="n">viz</span>
+
+<span class="c1"># Create PNG representation with diamond shape</span>
+<span class="n">viz</span><span class="o">.</span><span class="n">visualize</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">get_struct</span><span class="p">(),</span> <span class="n">shape</span><span class="o">=</span><span class="s2">&quot;diamond&quot;</span><span class="p">)</span>
+</code></pre>
+<p><img src="index_files/index_16_0.png" alt="png" /></p>
+<pre class="highlight"><code><span class="c1"># Create PNG representation with circle shape</span>
+<span class="n">viz</span><span class="o">.</span><span class="n">visualize</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">get_struct</span><span class="p">(),</span> <span class="n">shape</span><span class="o">=</span><span class="s2">&quot;circle&quot;</span><span class="p">)</span>
+</code></pre>
+<p><img src="index_files/index_17_0.png" alt="png" /></p>
+<pre class="highlight"><code><span class="c1"># Create PNG representation with ellipse shape</span>
+<span class="n">viz</span><span class="o">.</span><span class="n">visualize</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">get_struct</span><span class="p">(),</span> <span class="n">shape</span><span class="o">=</span><span class="s2">&quot;ellipse&quot;</span><span class="p">)</span>
+</code></pre>
+<p><img src="index_files/index_18_0.png" alt="png" /></p>
+<h1 id="conclusion">Conclusion <a class="heading-permalink" href="#conclusion" aria-label="Permalink to Conclusion">#</a></h1>
 <p>This guide provides clear instructions and a simple example for you to
 start using the ASTx library. But this is just the beginning of your
 journey. Make sure to check out the other tutorials available, such as
@@ -1460,6 +1472,7 @@ the one for
 <a href="https://github.com/arxlang/astx/blob/main/docs/tutorials/variables.ipynb">variables</a>
 and the one for
 <a href="https://github.com/arxlang/astx/blob/main/docs/tutorials/functions.ipynb">functions</a>.</p>
+
     </div>
   </div>
 </article>
@@ -1468,8 +1481,10 @@ and the one for
           <div class="mt-4">
             <small class="badge-updated">
               
-                Last update: <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2026-04-29</span>
+                Last update: 2026-04-29
               
+              
+                &nbsp;•&nbsp;Created: 2024-08-08
               
             </small>
           </div>
@@ -1556,7 +1571,7 @@ and the one for
       <div class="container-xxl">
         <div class="footer_inner">
           <div class="d-flex align-items-center gap-3">
-            <img src="/icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
+            <img src="../../icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
             <div class="d-flex align-items-center gap-3">
               <a href="https://github.com/OpenScienceLabs" target="_blank" aria-label="GitHub">
                 <svg class="icon"><use xlink:href="#github"/></svg>
@@ -1606,17 +1621,17 @@ and the one for
     </footer>
 
     <!-- Lunr core -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr@2.3.9/lunr.min.js" defer></script>
+    <script src="../../vendor/lunr/lunr.js" defer></script>
 
     <!-- OPTIONAL: language support (Spanish/Portuguese); keep only what you need -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.stemmer.support.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.es.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.pt.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.multi.min.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.stemmer.support.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.es.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.pt.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.multi.js" defer></script>
 
     <!-- Your search UI/logic (must come after Lunr) -->
-    <script src="/js/osl-search.js" defer></script>
-    <script src="/js/theme.js" defer></script>
+    <script src="../../js/osl-search.js" data-index="../../search.json" defer></script>
+    <script src="../../js/theme.js" defer></script>
 
     
 

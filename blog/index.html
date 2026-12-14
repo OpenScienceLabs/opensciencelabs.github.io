@@ -1,5 +1,6 @@
 
 
+
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -10,23 +11,25 @@
     
     <title>Blog · Open Science Labs</title>
 
-    <meta name="description" content="A Open Source community for sharing knowledge">
+    <meta name="description" content="An open science community for sharing knowledge">
     <meta name="keywords" content="open science,data science,latam">
-    <meta name="last-modified" content="2026-12-13">
-    <meta name="DC.date.modified" content="2026-12-13">
-    <meta property="og:updated_time" content="2026-12-13T00:00:00Z">
+    
+    <meta name="last-modified" content="2026-12-14">
+    <meta name="DC.date.modified" content="2026-12-14">
+    <meta property="og:updated_time" content="2026-12-14T00:00:00Z">
 
+    
     <meta property="og:locale" content="es">
     <meta property="og:locale:alternate" content="pt">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://opensciencelabs.org/blog/">
     <meta property="og:title" content="Blog">
-    <meta property="og:description" content="A Open Source community for sharing knowledge">
-    <meta property="og:image" content="/images/thumbnail.png">
+    <meta property="og:description" content="An open science community for sharing knowledge">
+    <meta property="og:image" content="https://opensciencelabs.org/images/logos/osl-color-horizontal.png">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Blog">
-    <meta name="twitter:image" content="/images/thumbnail.png">
+    <meta name="twitter:image" content="https://opensciencelabs.org/images/logos/osl-color-horizontal.png">
     <meta name="twitter:creator" content="">
 
     <script type="application/ld+json">
@@ -34,7 +37,7 @@
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "Blog",
-        "dateModified": "2026-12-13T00:00:00Z",
+        "dateModified": "2026-12-14T00:00:00Z",
         "url": "https://opensciencelabs.org/blog/"
       }
     </script>
@@ -53,32 +56,33 @@
 
     <link rel="canonical" href="https://opensciencelabs.org/blog/">
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
-    <link rel="manifest" href="/icons/site.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32x32.png">
+    <link rel="manifest" href="../icons/site.webmanifest">
 
-    <link rel="alternate" type="application/rss+xml" href="/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_updated.xml" title="Open Science Labs">
+    
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-          crossorigin="anonymous">
+    <link rel="stylesheet" href="../vendor/bootstrap/dist/css/bootstrap.min.css">
 
     <!-- Icons -->
     <link rel="preconnect" href="https://use.fontawesome.com" crossorigin>
     <link rel="stylesheet" href="https://use.fontawesome.com/aa402b3835.css">
 
     <!-- Your theme CSS (order matters) -->
-    <link rel="stylesheet" href="/css/tokens.css">
-    <link rel="stylesheet" href="/css/base.css">
-    <link rel="stylesheet" href="/css/nav.css">
-    <link rel="stylesheet" href="/css/search.css">
-    <link rel="stylesheet" href="/css/content.css">
-    <link rel="stylesheet" href="/css/code.css">
-    <link rel="stylesheet" href="/css/footer.css">
-    <link rel="stylesheet" href="/css/utilities.css">
-    <link rel="stylesheet" href="/css/blog.css">
+    <link rel="stylesheet" href="../css/tokens.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/nav.css">
+    <link rel="stylesheet" href="../css/search.css">
+    <link rel="stylesheet" href="../css/content.css">
+    <link rel="stylesheet" href="../css/code.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/utilities.css">
+    <link rel="stylesheet" href="../css/blog.css">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-213158050-1"></script>
     <script>
@@ -87,11 +91,11 @@
       gtag("js", new Date); gtag("config", "UA-213158050-1");
     </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <script src="../vendor/bootstrap/dist/js/bootstrap.bundle.min.js" defer></script>
 
     
-    
+<script src="../js/blog.js" defer></script>
+
 
     <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
   <!-- existing symbols you already use could live here too -->
@@ -129,7 +133,7 @@
 
           <!-- Brand -->
           <a class="navbar-brand d-flex align-items-center gap-2" href="/" title="Open Science Labs">
-            <img src="/images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
+            <img src="../images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
           </a>
 
           <!-- Mobile toggler (offcanvas) -->
@@ -730,7 +734,7 @@
 
           <!-- Desktop search (RIGHT side) -->
           <form class="d-none d-lg-block ms-lg-auto order-lg-2 position-relative" role="search">
-            <label for="mkdocs-search" class="visually-hidden">Search</label>
+            <label for="osl-search" class="visually-hidden">Search</label>
             <div class="input-group input-group-sm searchbar flex-nowrap">
               <span class="input-group-text bg-transparent border-0 pe-2">
                 <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -738,7 +742,7 @@
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search"
+              <input id="osl-search"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -768,7 +772,7 @@
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search-mobile"
+              <input id="osl-search-mobile"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -1157,80 +1161,31 @@
 
     <article class="osl-markdown">
       
-        <p>
-
-
-
-
-
-
-
-  
-
-
-  
-
-
-
-  <style>
-    .md-typeset .blogging-tags-grid {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap: 8px;
-        margin-top: 5px;
-    }
-
-    .md-typeset .blogging-tag {
-        color: var(--md-typeset-color);
-        background-color: var(--md-typeset-code-color);
-        white-space: nowrap;
-        display: block;
-    }
-
-    .md-typeset .blogging-tag code {
-        border-radius: 5px;
-    }
-</style>
-
-
-
-
-<section class="blog-index">
-  <h1 class="blog-title">Blog</h1>
-
-  <div class="pages">
+<section class="blog-index" data-doukimd-search>
+  <p><a href="#blog-p1" id="clear-tag" hidden>All posts</a></p>
+  <ul class="post-grid" id="post-grid">
     
       
-      <div class="page" id="page1">
-        <ul class="post-grid" id="post-grid">
-          
-            
-            
-            
-            
-            
-              
-            
-            
+  
+  
+  
+  
 
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;ArxLang&#34;, &#34;VS Code&#34;, &#34;Extension&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/arxlang-vs-code-extension-a-closer-look/" aria-label="ArxLang VS Code Extension: A Closer Look">
-        <img loading="lazy" decoding="async" src="/blog/arxlang-vs-code-extension-a-closer-look/header.png" alt="ArxLang VS Code Extension: A Closer Look">
+      <a class="post-thumb" href="arxlang-vs-code-extension-a-closer-look/" aria-label="ArxLang VS Code Extension: A Closer Look">
+        <img loading="lazy" decoding="async" src="arxlang-vs-code-extension-a-closer-look/header.png" alt="ArxLang VS Code Extension: A Closer Look">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/arxlang-vs-code-extension-a-closer-look/" title="ArxLang VS Code Extension: A Closer Look" target="_self">ArxLang VS Code Extension: A Closer Look</a>
+          <a href="arxlang-vs-code-extension-a-closer-look/" title="ArxLang VS Code Extension: A Closer Look" target="_self">ArxLang VS Code Extension: A Closer Look</a>
         </h3>
 
         <div class="post_meta">
@@ -1245,7 +1200,7 @@
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2026-06-09">
-                Jun 9, 2026
+                2026-06-09
               </time>
             </span>
           
@@ -1254,11 +1209,11 @@
         
           <div class="post_tags">
             
-              <a href="#ArxLang" title="ArxLang" class="post_tag button button_translucent">ArxLang</a>
+              <a href="./#tag=ArxLang" title="ArxLang" class="post_tag button button_translucent">ArxLang</a>
             
-              <a href="#VS Code" title="VS Code" class="post_tag button button_translucent">VS Code</a>
+              <a href="./#tag=VS%20Code" title="VS Code" class="post_tag button button_translucent">VS Code</a>
             
-              <a href="#Extension" title="Extension" class="post_tag button button_translucent">Extension</a>
+              <a href="./#tag=Extension" title="Extension" class="post_tag button button_translucent">Extension</a>
             
           </div>
         
@@ -1268,15 +1223,15 @@
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/arxlang-vs-code-extension-a-closer-look/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="arxlang-vs-code-extension-a-closer-look/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=ArxLang VS Code Extension: A Closer Look&url=https://opensciencelabs.org/blog/arxlang-vs-code-extension-a-closer-look/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=ArxLang VS Code Extension: A Closer Look&url=https%3A//opensciencelabs.org/blog/arxlang-vs-code-extension-a-closer-look/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/arxlang-vs-code-extension-a-closer-look/&t=ArxLang VS Code Extension: A Closer Look"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/arxlang-vs-code-extension-a-closer-look/&t=ArxLang VS Code Extension: A Closer Look"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -1291,35 +1246,30 @@
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;compiler&#34;, &#34;arx&#34;, &#34;llvm&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/arx-project-update-a-new-monorepo/" aria-label="Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem">
-        <img loading="lazy" decoding="async" src="/blog/arx-project-update-a-new-monorepo/header.png" alt="Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem">
+      <a class="post-thumb" href="arx-project-update-a-new-monorepo/" aria-label="Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem">
+        <img loading="lazy" decoding="async" src="arx-project-update-a-new-monorepo/header.png" alt="Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/arx-project-update-a-new-monorepo/" title="Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem" target="_self">Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem</a>
+          <a href="arx-project-update-a-new-monorepo/" title="Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem" target="_self">Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem</a>
         </h3>
 
         <div class="post_meta">
@@ -1334,7 +1284,7 @@
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2026-04-29">
-                Apr 29, 2026
+                2026-04-29
               </time>
             </span>
           
@@ -1343,11 +1293,11 @@
         
           <div class="post_tags">
             
-              <a href="#compiler" title="compiler" class="post_tag button button_translucent">compiler</a>
+              <a href="./#tag=compiler" title="compiler" class="post_tag button button_translucent">compiler</a>
             
-              <a href="#arx" title="arx" class="post_tag button button_translucent">arx</a>
+              <a href="./#tag=arx" title="arx" class="post_tag button button_translucent">arx</a>
             
-              <a href="#llvm" title="llvm" class="post_tag button button_translucent">llvm</a>
+              <a href="./#tag=llvm" title="llvm" class="post_tag button button_translucent">llvm</a>
             
           </div>
         
@@ -1357,15 +1307,15 @@
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/arx-project-update-a-new-monorepo/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="arx-project-update-a-new-monorepo/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem&url=https://opensciencelabs.org/blog/arx-project-update-a-new-monorepo/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem&url=https%3A//opensciencelabs.org/blog/arx-project-update-a-new-monorepo/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/arx-project-update-a-new-monorepo/&t=Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/arx-project-update-a-new-monorepo/&t=Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -1380,35 +1330,30 @@
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;osl&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/osl-2-0/" aria-label="OSL 2.0">
-        <img loading="lazy" decoding="async" src="/blog/osl-2-0/header.png" alt="OSL 2.0">
+      <a class="post-thumb" href="osl-2-0/" aria-label="OSL 2.0">
+        <img loading="lazy" decoding="async" src="osl-2-0/header.png" alt="OSL 2.0">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/osl-2-0/" title="OSL 2.0" target="_self">OSL 2.0</a>
+          <a href="osl-2-0/" title="OSL 2.0" target="_self">OSL 2.0</a>
         </h3>
 
         <div class="post_meta">
@@ -1423,7 +1368,7 @@
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2026-01-19">
-                Jan 19, 2026
+                2026-01-19
               </time>
             </span>
           
@@ -1432,7 +1377,7 @@
         
           <div class="post_tags">
             
-              <a href="#osl" title="osl" class="post_tag button button_translucent">osl</a>
+              <a href="./#tag=osl" title="osl" class="post_tag button button_translucent">osl</a>
             
           </div>
         
@@ -1442,15 +1387,15 @@
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/osl-2-0/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="osl-2-0/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=OSL 2.0&url=https://opensciencelabs.org/blog/osl-2-0/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=OSL 2.0&url=https%3A//opensciencelabs.org/blog/osl-2-0/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/osl-2-0/&t=OSL 2.0"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/osl-2-0/&t=OSL 2.0"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -1465,35 +1410,30 @@
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;open-source&#34;, &#34;gsoc&#34;, &#34;mentoring&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/three-years-with-google-summer-of-code-what-ive-learned/" aria-label="Three Years with Google Summer of Code: What I&#39;ve Learned">
-        <img loading="lazy" decoding="async" src="/blog/three-years-with-google-summer-of-code-what-ive-learned/header.png" alt="Three Years with Google Summer of Code: What I&#39;ve Learned">
+      <a class="post-thumb" href="three-years-with-google-summer-of-code-what-ive-learned/" aria-label="Three Years with Google Summer of Code: What I&#39;ve Learned">
+        <img loading="lazy" decoding="async" src="three-years-with-google-summer-of-code-what-ive-learned/header.png" alt="Three Years with Google Summer of Code: What I&#39;ve Learned">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/three-years-with-google-summer-of-code-what-ive-learned/" title="Three Years with Google Summer of Code: What I&#39;ve Learned" target="_self">Three Years with Google Summer of Code: What I&#39;ve Learned</a>
+          <a href="three-years-with-google-summer-of-code-what-ive-learned/" title="Three Years with Google Summer of Code: What I&#39;ve Learned" target="_self">Three Years with Google Summer of Code: What I&#39;ve Learned</a>
         </h3>
 
         <div class="post_meta">
@@ -1508,7 +1448,7 @@
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2025-11-02">
-                Nov 2, 2025
+                2025-11-02
               </time>
             </span>
           
@@ -1517,11 +1457,11 @@
         
           <div class="post_tags">
             
-              <a href="#open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+              <a href="./#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
             
-              <a href="#gsoc" title="gsoc" class="post_tag button button_translucent">gsoc</a>
+              <a href="./#tag=gsoc" title="gsoc" class="post_tag button button_translucent">gsoc</a>
             
-              <a href="#mentoring" title="mentoring" class="post_tag button button_translucent">mentoring</a>
+              <a href="./#tag=mentoring" title="mentoring" class="post_tag button button_translucent">mentoring</a>
             
           </div>
         
@@ -1534,15 +1474,15 @@ regularly; and for...</p>
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/three-years-with-google-summer-of-code-what-ive-learned/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="three-years-with-google-summer-of-code-what-ive-learned/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Three Years with Google Summer of Code: What I&#39;ve Learned&url=https://opensciencelabs.org/blog/three-years-with-google-summer-of-code-what-ive-learned/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Three Years with Google Summer of Code: What I&#39;ve Learned&url=https%3A//opensciencelabs.org/blog/three-years-with-google-summer-of-code-what-ive-learned/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/three-years-with-google-summer-of-code-what-ive-learned/&t=Three Years with Google Summer of Code: What I&#39;ve Learned"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/three-years-with-google-summer-of-code-what-ive-learned/&t=Three Years with Google Summer of Code: What I&#39;ve Learned"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -1557,35 +1497,30 @@ regularly; and for...</p>
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;Makim&#34;, &#34;Automation&#34;, &#34;VSCode&#34;, &#34;pnpm&#34;, &#34;esbuild&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/" aria-label="Packaging a VS Code Extension Using pnpm and VSCE">
-        <img loading="lazy" decoding="async" src="/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/header.png" alt="Packaging a VS Code Extension Using pnpm and VSCE">
+      <a class="post-thumb" href="packaging-a-vs-code-extension-using-pnpm-and-vsce/" aria-label="Packaging a VS Code Extension Using pnpm and VSCE">
+        <img loading="lazy" decoding="async" src="packaging-a-vs-code-extension-using-pnpm-and-vsce/header.png" alt="Packaging a VS Code Extension Using pnpm and VSCE">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/" title="Packaging a VS Code Extension Using pnpm and VSCE" target="_self">Packaging a VS Code Extension Using pnpm and VSCE</a>
+          <a href="packaging-a-vs-code-extension-using-pnpm-and-vsce/" title="Packaging a VS Code Extension Using pnpm and VSCE" target="_self">Packaging a VS Code Extension Using pnpm and VSCE</a>
         </h3>
 
         <div class="post_meta">
@@ -1600,7 +1535,7 @@ regularly; and for...</p>
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2025-08-31">
-                Aug 31, 2025
+                2025-08-31
               </time>
             </span>
           
@@ -1609,15 +1544,15 @@ regularly; and for...</p>
         
           <div class="post_tags">
             
-              <a href="#Makim" title="Makim" class="post_tag button button_translucent">Makim</a>
+              <a href="./#tag=Makim" title="Makim" class="post_tag button button_translucent">Makim</a>
             
-              <a href="#Automation" title="Automation" class="post_tag button button_translucent">Automation</a>
+              <a href="./#tag=Automation" title="Automation" class="post_tag button button_translucent">Automation</a>
             
-              <a href="#VSCode" title="VSCode" class="post_tag button button_translucent">VSCode</a>
+              <a href="./#tag=VSCode" title="VSCode" class="post_tag button button_translucent">VSCode</a>
             
-              <a href="#pnpm" title="pnpm" class="post_tag button button_translucent">pnpm</a>
+              <a href="./#tag=pnpm" title="pnpm" class="post_tag button button_translucent">pnpm</a>
             
-              <a href="#esbuild" title="esbuild" class="post_tag button button_translucent">esbuild</a>
+              <a href="./#tag=esbuild" title="esbuild" class="post_tag button button_translucent">esbuild</a>
             
           </div>
         
@@ -1629,15 +1564,15 @@ covering how to avoid dependency resolution issues.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="packaging-a-vs-code-extension-using-pnpm-and-vsce/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Packaging a VS Code Extension Using pnpm and VSCE&url=https://opensciencelabs.org/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Packaging a VS Code Extension Using pnpm and VSCE&url=https%3A//opensciencelabs.org/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/&t=Packaging a VS Code Extension Using pnpm and VSCE"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/packaging-a-vs-code-extension-using-pnpm-and-vsce/&t=Packaging a VS Code Extension Using pnpm and VSCE"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -1652,35 +1587,30 @@ covering how to avoid dependency resolution issues.
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;Makim&#34;, &#34;Automation&#34;, &#34;Developer Experience&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/language-server-protocol-lsp-how-editors-speak-code/" aria-label="Language Server Protocol (LSP): How Editors Speak Code">
-        <img loading="lazy" decoding="async" src="/blog/language-server-protocol-lsp-how-editors-speak-code/header.png" alt="Language Server Protocol (LSP): How Editors Speak Code">
+      <a class="post-thumb" href="language-server-protocol-lsp-how-editors-speak-code/" aria-label="Language Server Protocol (LSP): How Editors Speak Code">
+        <img loading="lazy" decoding="async" src="language-server-protocol-lsp-how-editors-speak-code/header.png" alt="Language Server Protocol (LSP): How Editors Speak Code">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/language-server-protocol-lsp-how-editors-speak-code/" title="Language Server Protocol (LSP): How Editors Speak Code" target="_self">Language Server Protocol (LSP): How Editors Speak Code</a>
+          <a href="language-server-protocol-lsp-how-editors-speak-code/" title="Language Server Protocol (LSP): How Editors Speak Code" target="_self">Language Server Protocol (LSP): How Editors Speak Code</a>
         </h3>
 
         <div class="post_meta">
@@ -1695,7 +1625,7 @@ covering how to avoid dependency resolution issues.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2025-08-15">
-                Aug 15, 2025
+                2025-08-15
               </time>
             </span>
           
@@ -1704,11 +1634,11 @@ covering how to avoid dependency resolution issues.
         
           <div class="post_tags">
             
-              <a href="#Makim" title="Makim" class="post_tag button button_translucent">Makim</a>
+              <a href="./#tag=Makim" title="Makim" class="post_tag button button_translucent">Makim</a>
             
-              <a href="#Automation" title="Automation" class="post_tag button button_translucent">Automation</a>
+              <a href="./#tag=Automation" title="Automation" class="post_tag button button_translucent">Automation</a>
             
-              <a href="#Developer Experience" title="Developer Experience" class="post_tag button button_translucent">Developer Experience</a>
+              <a href="./#tag=Developer%20Experience" title="Developer Experience" class="post_tag button button_translucent">Developer Experience</a>
             
           </div>
         
@@ -1720,15 +1650,15 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/language-server-protocol-lsp-how-editors-speak-code/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="language-server-protocol-lsp-how-editors-speak-code/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Language Server Protocol (LSP): How Editors Speak Code&url=https://opensciencelabs.org/blog/language-server-protocol-lsp-how-editors-speak-code/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Language Server Protocol (LSP): How Editors Speak Code&url=https%3A//opensciencelabs.org/blog/language-server-protocol-lsp-how-editors-speak-code/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/language-server-protocol-lsp-how-editors-speak-code/&t=Language Server Protocol (LSP): How Editors Speak Code"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/language-server-protocol-lsp-how-editors-speak-code/&t=Language Server Protocol (LSP): How Editors Speak Code"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -1743,35 +1673,30 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;google summer of code&#34;, &#34;gsoc&#34;, &#34;open-source&#34;, &#34;open-science&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/open-science-labs-participating-google-summer-of-code-2025-mentoring-organization/" aria-label="Open Science Labs is participating in the Google Summer of Code 2025 as a Mentoring Organization!">
-        <img loading="lazy" decoding="async" src="/blog/open-science-labs-participating-google-summer-of-code-2025-mentoring-organization/gsoc_osl.png" alt="Open Science Labs is participating in the Google Summer of Code 2025 as a Mentoring Organization!">
+      <a class="post-thumb" href="open-science-labs-participating-google-summer-of-code-2025-mentoring-organization/" aria-label="Open Science Labs is participating in the Google Summer of Code 2025 as a Mentoring Organization!">
+        <img loading="lazy" decoding="async" src="open-science-labs-participating-google-summer-of-code-2025-mentoring-organization/gsoc_osl.png" alt="Open Science Labs is participating in the Google Summer of Code 2025 as a Mentoring Organization!">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/open-science-labs-participating-google-summer-of-code-2025-mentoring-organization/" title="Open Science Labs is participating in the Google Summer of Code 2025 as a Mentoring Organization!" target="_self">Open Science Labs is participating in the Google Summer of Code 2025 as a Mentoring Organization!</a>
+          <a href="open-science-labs-participating-google-summer-of-code-2025-mentoring-organization/" title="Open Science Labs is participating in the Google Summer of Code 2025 as a Mentoring Organization!" target="_self">Open Science Labs is participating in the Google Summer of Code 2025 as a Mentoring Organization!</a>
         </h3>
 
         <div class="post_meta">
@@ -1786,7 +1711,7 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2025-03-01">
-                Mar 1, 2025
+                2025-03-01
               </time>
             </span>
           
@@ -1795,13 +1720,13 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
         
           <div class="post_tags">
             
-              <a href="#google summer of code" title="google summer of code" class="post_tag button button_translucent">google summer of code</a>
+              <a href="./#tag=google%20summer%20of%20code" title="google summer of code" class="post_tag button button_translucent">google summer of code</a>
             
-              <a href="#gsoc" title="gsoc" class="post_tag button button_translucent">gsoc</a>
+              <a href="./#tag=gsoc" title="gsoc" class="post_tag button button_translucent">gsoc</a>
             
-              <a href="#open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+              <a href="./#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
             
-              <a href="#open-science" title="open-science" class="post_tag button button_translucent">open-science</a>
+              <a href="./#tag=open-science" title="open-science" class="post_tag button button_translucent">open-science</a>
             
           </div>
         
@@ -1811,15 +1736,15 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/open-science-labs-participating-google-summer-of-code-2025-mentoring-organization/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="open-science-labs-participating-google-summer-of-code-2025-mentoring-organization/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Open Science Labs is participating in the Google Summer of Code 2025 as a Mentoring Organization!&url=https://opensciencelabs.org/blog/open-science-labs-participating-google-summer-of-code-2025-mentoring-organization/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Open Science Labs is participating in the Google Summer of Code 2025 as a Mentoring Organization!&url=https%3A//opensciencelabs.org/blog/open-science-labs-participating-google-summer-of-code-2025-mentoring-organization/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/open-science-labs-participating-google-summer-of-code-2025-mentoring-organization/&t=Open Science Labs is participating in the Google Summer of Code 2025 as a Mentoring Organization!"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/open-science-labs-participating-google-summer-of-code-2025-mentoring-organization/&t=Open Science Labs is participating in the Google Summer of Code 2025 as a Mentoring Organization!"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -1834,35 +1759,30 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;OpenScienceLabs&#34;, &#34;OSL&#34;, &#34;internship&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/my-opensciencelabs-internship-journey/" aria-label="My Open Science Labs Internship Journey">
-        <img loading="lazy" decoding="async" src="/blog/my-opensciencelabs-internship-journey/header.png" alt="My Open Science Labs Internship Journey">
+      <a class="post-thumb" href="my-opensciencelabs-internship-journey/" aria-label="My Open Science Labs Internship Journey">
+        <img loading="lazy" decoding="async" src="my-opensciencelabs-internship-journey/header.png" alt="My Open Science Labs Internship Journey">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/my-opensciencelabs-internship-journey/" title="My Open Science Labs Internship Journey" target="_self">My Open Science Labs Internship Journey</a>
+          <a href="my-opensciencelabs-internship-journey/" title="My Open Science Labs Internship Journey" target="_self">My Open Science Labs Internship Journey</a>
         </h3>
 
         <div class="post_meta">
@@ -1877,7 +1797,7 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2025-01-30">
-                Jan 30, 2025
+                2025-01-30
               </time>
             </span>
           
@@ -1886,11 +1806,11 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
         
           <div class="post_tags">
             
-              <a href="#OpenScienceLabs" title="OpenScienceLabs" class="post_tag button button_translucent">OpenScienceLabs</a>
+              <a href="./#tag=OpenScienceLabs" title="OpenScienceLabs" class="post_tag button button_translucent">OpenScienceLabs</a>
             
-              <a href="#OSL" title="OSL" class="post_tag button button_translucent">OSL</a>
+              <a href="./#tag=OSL" title="OSL" class="post_tag button button_translucent">OSL</a>
             
-              <a href="#internship" title="internship" class="post_tag button button_translucent">internship</a>
+              <a href="./#tag=internship" title="internship" class="post_tag button button_translucent">internship</a>
             
           </div>
         
@@ -1900,15 +1820,15 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/my-opensciencelabs-internship-journey/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="my-opensciencelabs-internship-journey/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=My Open Science Labs Internship Journey&url=https://opensciencelabs.org/blog/my-opensciencelabs-internship-journey/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=My Open Science Labs Internship Journey&url=https%3A//opensciencelabs.org/blog/my-opensciencelabs-internship-journey/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/my-opensciencelabs-internship-journey/&t=My Open Science Labs Internship Journey"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/my-opensciencelabs-internship-journey/&t=My Open Science Labs Internship Journey"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -1923,35 +1843,30 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;Newsletter&#34;, &#34;OSL&#34;, &#34;Second Edition&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/newsletter-second-edition/" aria-label="Newsletter Second Edition">
-        <img loading="lazy" decoding="async" src="/blog/newsletter-second-edition/header.jpg" alt="Newsletter Second Edition">
+      <a class="post-thumb" href="newsletter-second-edition/" aria-label="Newsletter Second Edition">
+        <img loading="lazy" decoding="async" src="newsletter-second-edition/header.jpg" alt="Newsletter Second Edition">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/newsletter-second-edition/" title="Newsletter Second Edition" target="_self">Newsletter Second Edition</a>
+          <a href="newsletter-second-edition/" title="Newsletter Second Edition" target="_self">Newsletter Second Edition</a>
         </h3>
 
         <div class="post_meta">
@@ -1966,7 +1881,7 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-12-11">
-                Dec 11, 2024
+                2024-12-11
               </time>
             </span>
           
@@ -1975,11 +1890,11 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
         
           <div class="post_tags">
             
-              <a href="#Newsletter" title="Newsletter" class="post_tag button button_translucent">Newsletter</a>
+              <a href="./#tag=Newsletter" title="Newsletter" class="post_tag button button_translucent">Newsletter</a>
             
-              <a href="#OSL" title="OSL" class="post_tag button button_translucent">OSL</a>
+              <a href="./#tag=OSL" title="OSL" class="post_tag button button_translucent">OSL</a>
             
-              <a href="#Second Edition" title="Second Edition" class="post_tag button button_translucent">Second Edition</a>
+              <a href="./#tag=Second%20Edition" title="Second Edition" class="post_tag button button_translucent">Second Edition</a>
             
           </div>
         
@@ -1990,15 +1905,15 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/newsletter-second-edition/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="newsletter-second-edition/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Newsletter Second Edition&url=https://opensciencelabs.org/blog/newsletter-second-edition/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Newsletter Second Edition&url=https%3A//opensciencelabs.org/blog/newsletter-second-edition/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/newsletter-second-edition/&t=Newsletter Second Edition"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/newsletter-second-edition/&t=Newsletter Second Edition"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -2013,35 +1928,30 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;Newsletter&#34;, &#34;OSL&#34;, &#34;First Edition&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/newsletter-first-edition/" aria-label="Newsletter First Edition">
-        <img loading="lazy" decoding="async" src="/blog/newsletter-first-edition/header.jpg" alt="Newsletter First Edition">
+      <a class="post-thumb" href="newsletter-first-edition/" aria-label="Newsletter First Edition">
+        <img loading="lazy" decoding="async" src="newsletter-first-edition/header.jpg" alt="Newsletter First Edition">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/newsletter-first-edition/" title="Newsletter First Edition" target="_self">Newsletter First Edition</a>
+          <a href="newsletter-first-edition/" title="Newsletter First Edition" target="_self">Newsletter First Edition</a>
         </h3>
 
         <div class="post_meta">
@@ -2056,7 +1966,7 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-10-19">
-                Oct 19, 2024
+                2024-10-19
               </time>
             </span>
           
@@ -2065,11 +1975,11 @@ enabling real-time autocompletion, hover info, diagnostics, and more.
         
           <div class="post_tags">
             
-              <a href="#Newsletter" title="Newsletter" class="post_tag button button_translucent">Newsletter</a>
+              <a href="./#tag=Newsletter" title="Newsletter" class="post_tag button button_translucent">Newsletter</a>
             
-              <a href="#OSL" title="OSL" class="post_tag button button_translucent">OSL</a>
+              <a href="./#tag=OSL" title="OSL" class="post_tag button button_translucent">OSL</a>
             
-              <a href="#First Edition" title="First Edition" class="post_tag button button_translucent">First Edition</a>
+              <a href="./#tag=First%20Edition" title="First Edition" class="post_tag button button_translucent">First Edition</a>
             
           </div>
         
@@ -2082,15 +1992,15 @@ in your inbox.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/newsletter-first-edition/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="newsletter-first-edition/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Newsletter First Edition&url=https://opensciencelabs.org/blog/newsletter-first-edition/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Newsletter First Edition&url=https%3A//opensciencelabs.org/blog/newsletter-first-edition/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/newsletter-first-edition/&t=Newsletter First Edition"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/newsletter-first-edition/&t=Newsletter First Edition"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -2105,42 +2015,30 @@ in your inbox.
       </div>
     </article>
   </li>
-  
 
-          
-        </ul>
-      </div>
+
     
       
-      <div class="page" id="page2">
-        <ul class="post-grid" id="post-grid">
-          
-            
-            
-            
-            
-            
-              
-            
-            
+  
+  
+  
+  
 
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;Google Summer of Code&#34;, &#34;GSoC&#34;, &#34;Summer internship&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/my-google-summer-of-code-journey/" aria-label="My Google Summer of Code Journey">
-        <img loading="lazy" decoding="async" src="/blog/my-google-summer-of-code-journey/header.png" alt="My Google Summer of Code Journey">
+      <a class="post-thumb" href="my-google-summer-of-code-journey/" aria-label="My Google Summer of Code Journey">
+        <img loading="lazy" decoding="async" src="my-google-summer-of-code-journey/header.png" alt="My Google Summer of Code Journey">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/my-google-summer-of-code-journey/" title="My Google Summer of Code Journey" target="_self">My Google Summer of Code Journey</a>
+          <a href="my-google-summer-of-code-journey/" title="My Google Summer of Code Journey" target="_self">My Google Summer of Code Journey</a>
         </h3>
 
         <div class="post_meta">
@@ -2155,7 +2053,7 @@ in your inbox.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-08-10">
-                Aug 10, 2024
+                2024-08-10
               </time>
             </span>
           
@@ -2164,11 +2062,11 @@ in your inbox.
         
           <div class="post_tags">
             
-              <a href="#Google Summer of Code" title="Google Summer of Code" class="post_tag button button_translucent">Google Summer of Code</a>
+              <a href="./#tag=Google%20Summer%20of%20Code" title="Google Summer of Code" class="post_tag button button_translucent">Google Summer of Code</a>
             
-              <a href="#GSoC" title="GSoC" class="post_tag button button_translucent">GSoC</a>
+              <a href="./#tag=GSoC" title="GSoC" class="post_tag button button_translucent">GSoC</a>
             
-              <a href="#Summer internship" title="Summer internship" class="post_tag button button_translucent">Summer internship</a>
+              <a href="./#tag=Summer%20internship" title="Summer internship" class="post_tag button button_translucent">Summer internship</a>
             
           </div>
         
@@ -2178,15 +2076,15 @@ in your inbox.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/my-google-summer-of-code-journey/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="my-google-summer-of-code-journey/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=My Google Summer of Code Journey&url=https://opensciencelabs.org/blog/my-google-summer-of-code-journey/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=My Google Summer of Code Journey&url=https%3A//opensciencelabs.org/blog/my-google-summer-of-code-journey/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/my-google-summer-of-code-journey/&t=My Google Summer of Code Journey"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/my-google-summer-of-code-journey/&t=My Google Summer of Code Journey"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -2201,35 +2099,30 @@ in your inbox.
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;abstract syntax tree&#34;, &#34;ascii&#34;, &#34;console&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/console-based-representation-in-astx/" aria-label="Console-based representation in ASTx">
-        <img loading="lazy" decoding="async" src="/blog/console-based-representation-in-astx/header.png" alt="Console-based representation in ASTx">
+      <a class="post-thumb" href="console-based-representation-in-astx/" aria-label="Console-based representation in ASTx">
+        <img loading="lazy" decoding="async" src="console-based-representation-in-astx/header.png" alt="Console-based representation in ASTx">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/console-based-representation-in-astx/" title="Console-based representation in ASTx" target="_self">Console-based representation in ASTx</a>
+          <a href="console-based-representation-in-astx/" title="Console-based representation in ASTx" target="_self">Console-based representation in ASTx</a>
         </h3>
 
         <div class="post_meta">
@@ -2244,7 +2137,7 @@ in your inbox.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-08-08">
-                Aug 8, 2024
+                2024-08-08
               </time>
             </span>
           
@@ -2253,11 +2146,11 @@ in your inbox.
         
           <div class="post_tags">
             
-              <a href="#abstract syntax tree" title="abstract syntax tree" class="post_tag button button_translucent">abstract syntax tree</a>
+              <a href="./#tag=abstract%20syntax%20tree" title="abstract syntax tree" class="post_tag button button_translucent">abstract syntax tree</a>
             
-              <a href="#ascii" title="ascii" class="post_tag button button_translucent">ascii</a>
+              <a href="./#tag=ascii" title="ascii" class="post_tag button button_translucent">ascii</a>
             
-              <a href="#console" title="console" class="post_tag button button_translucent">console</a>
+              <a href="./#tag=console" title="console" class="post_tag button button_translucent">console</a>
             
           </div>
         
@@ -2267,15 +2160,15 @@ in your inbox.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/console-based-representation-in-astx/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="console-based-representation-in-astx/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Console-based representation in ASTx&url=https://opensciencelabs.org/blog/console-based-representation-in-astx/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Console-based representation in ASTx&url=https%3A//opensciencelabs.org/blog/console-based-representation-in-astx/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/console-based-representation-in-astx/&t=Console-based representation in ASTx"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/console-based-representation-in-astx/&t=Console-based representation in ASTx"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -2290,35 +2183,30 @@ in your inbox.
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;psf&#34;, &#34;osl&#34;, &#34;scicookie&#34;, &#34;subvenci\u00f3n&#34;, &#34;grant&#34;, &#34;comunidad&#34;, &#34;colaboraci\u00f3n&#34;, &#34;desarrollo&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/avances-scicookie-grant-2024/" aria-label="Implementaciones recientes en SciCookie gracias a la subvención de la PSF">
-        <img loading="lazy" decoding="async" src="/blog/avances-scicookie-grant-2024/header.png" alt="Implementaciones recientes en SciCookie gracias a la subvención de la PSF">
+      <a class="post-thumb" href="avances-scicookie-grant-2024/" aria-label="Implementaciones recientes en SciCookie gracias a la subvención de la PSF">
+        <img loading="lazy" decoding="async" src="avances-scicookie-grant-2024/header.png" alt="Implementaciones recientes en SciCookie gracias a la subvención de la PSF">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/avances-scicookie-grant-2024/" title="Implementaciones recientes en SciCookie gracias a la subvención de la PSF" target="_self">Implementaciones recientes en SciCookie gracias a la subvención de la PSF</a>
+          <a href="avances-scicookie-grant-2024/" title="Implementaciones recientes en SciCookie gracias a la subvención de la PSF" target="_self">Implementaciones recientes en SciCookie gracias a la subvención de la PSF</a>
         </h3>
 
         <div class="post_meta">
@@ -2333,7 +2221,7 @@ in your inbox.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-06-21">
-                Jun 21, 2024
+                2024-06-21
               </time>
             </span>
           
@@ -2342,21 +2230,21 @@ in your inbox.
         
           <div class="post_tags">
             
-              <a href="#psf" title="psf" class="post_tag button button_translucent">psf</a>
+              <a href="./#tag=psf" title="psf" class="post_tag button button_translucent">psf</a>
             
-              <a href="#osl" title="osl" class="post_tag button button_translucent">osl</a>
+              <a href="./#tag=osl" title="osl" class="post_tag button button_translucent">osl</a>
             
-              <a href="#scicookie" title="scicookie" class="post_tag button button_translucent">scicookie</a>
+              <a href="./#tag=scicookie" title="scicookie" class="post_tag button button_translucent">scicookie</a>
             
-              <a href="#subvención" title="subvención" class="post_tag button button_translucent">subvención</a>
+              <a href="./#tag=subvenci%C3%B3n" title="subvención" class="post_tag button button_translucent">subvención</a>
             
-              <a href="#grant" title="grant" class="post_tag button button_translucent">grant</a>
+              <a href="./#tag=grant" title="grant" class="post_tag button button_translucent">grant</a>
             
-              <a href="#comunidad" title="comunidad" class="post_tag button button_translucent">comunidad</a>
+              <a href="./#tag=comunidad" title="comunidad" class="post_tag button button_translucent">comunidad</a>
             
-              <a href="#colaboración" title="colaboración" class="post_tag button button_translucent">colaboración</a>
+              <a href="./#tag=colaboraci%C3%B3n" title="colaboración" class="post_tag button button_translucent">colaboración</a>
             
-              <a href="#desarrollo" title="desarrollo" class="post_tag button button_translucent">desarrollo</a>
+              <a href="./#tag=desarrollo" title="desarrollo" class="post_tag button button_translucent">desarrollo</a>
             
           </div>
         
@@ -2367,15 +2255,15 @@ in your inbox.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/avances-scicookie-grant-2024/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="avances-scicookie-grant-2024/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Implementaciones recientes en SciCookie gracias a la subvención de la PSF&url=https://opensciencelabs.org/blog/avances-scicookie-grant-2024/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Implementaciones recientes en SciCookie gracias a la subvención de la PSF&url=https%3A//opensciencelabs.org/blog/avances-scicookie-grant-2024/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/avances-scicookie-grant-2024/&t=Implementaciones recientes en SciCookie gracias a la subvención de la PSF"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/avances-scicookie-grant-2024/&t=Implementaciones recientes en SciCookie gracias a la subvención de la PSF"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -2390,35 +2278,30 @@ in your inbox.
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;open science&#34;, &#34;thermodynamics&#34;, &#34;visualization&#34;, &#34;ternary phase diagram&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/fqlearn-ternary-plot/" aria-label="Plotting ternary phase diagrams for solving thermodynamics problems using fqlearn">
-        <img loading="lazy" decoding="async" src="/blog/fqlearn-ternary-plot/header.png" alt="Plotting ternary phase diagrams for solving thermodynamics problems using fqlearn">
+      <a class="post-thumb" href="fqlearn-ternary-plot/" aria-label="Plotting ternary phase diagrams for solving thermodynamics problems using fqlearn">
+        <img loading="lazy" decoding="async" src="fqlearn-ternary-plot/header.png" alt="Plotting ternary phase diagrams for solving thermodynamics problems using fqlearn">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/fqlearn-ternary-plot/" title="Plotting ternary phase diagrams for solving thermodynamics problems using fqlearn" target="_self">Plotting ternary phase diagrams for solving thermodynamics problems using fqlearn</a>
+          <a href="fqlearn-ternary-plot/" title="Plotting ternary phase diagrams for solving thermodynamics problems using fqlearn" target="_self">Plotting ternary phase diagrams for solving thermodynamics problems using fqlearn</a>
         </h3>
 
         <div class="post_meta">
@@ -2433,7 +2316,7 @@ in your inbox.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-05-29">
-                May 29, 2024
+                2024-05-29
               </time>
             </span>
           
@@ -2442,13 +2325,13 @@ in your inbox.
         
           <div class="post_tags">
             
-              <a href="#open science" title="open science" class="post_tag button button_translucent">open science</a>
+              <a href="./#tag=open%20science" title="open science" class="post_tag button button_translucent">open science</a>
             
-              <a href="#thermodynamics" title="thermodynamics" class="post_tag button button_translucent">thermodynamics</a>
+              <a href="./#tag=thermodynamics" title="thermodynamics" class="post_tag button button_translucent">thermodynamics</a>
             
-              <a href="#visualization" title="visualization" class="post_tag button button_translucent">visualization</a>
+              <a href="./#tag=visualization" title="visualization" class="post_tag button button_translucent">visualization</a>
             
-              <a href="#ternary phase diagram" title="ternary phase diagram" class="post_tag button button_translucent">ternary phase diagram</a>
+              <a href="./#tag=ternary%20phase%20diagram" title="ternary phase diagram" class="post_tag button button_translucent">ternary phase diagram</a>
             
           </div>
         
@@ -2460,15 +2343,15 @@ phase diagrams used in thermodynamics, also known as ternary plots.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/fqlearn-ternary-plot/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="fqlearn-ternary-plot/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Plotting ternary phase diagrams for solving thermodynamics problems using fqlearn&url=https://opensciencelabs.org/blog/fqlearn-ternary-plot/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Plotting ternary phase diagrams for solving thermodynamics problems using fqlearn&url=https%3A//opensciencelabs.org/blog/fqlearn-ternary-plot/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/fqlearn-ternary-plot/&t=Plotting ternary phase diagrams for solving thermodynamics problems using fqlearn"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/fqlearn-ternary-plot/&t=Plotting ternary phase diagrams for solving thermodynamics problems using fqlearn"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -2483,35 +2366,30 @@ phase diagrams used in thermodynamics, also known as ternary plots.
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;community&#34;, &#34;internship&#34;, &#34;OpenScienceLabs&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/internship-call-2-2024/" aria-label="Call for Interns 2024-02">
-        <img loading="lazy" decoding="async" src="/blog/internship-call-2-2024/header.jpg" alt="Call for Interns 2024-02">
+      <a class="post-thumb" href="internship-call-2-2024/" aria-label="Call for Interns 2024-02">
+        <img loading="lazy" decoding="async" src="internship-call-2-2024/header.jpg" alt="Call for Interns 2024-02">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/internship-call-2-2024/" title="Call for Interns 2024-02" target="_self">Call for Interns 2024-02</a>
+          <a href="internship-call-2-2024/" title="Call for Interns 2024-02" target="_self">Call for Interns 2024-02</a>
         </h3>
 
         <div class="post_meta">
@@ -2526,7 +2404,7 @@ phase diagrams used in thermodynamics, also known as ternary plots.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-04-20">
-                Apr 20, 2024
+                2024-04-20
               </time>
             </span>
           
@@ -2535,11 +2413,11 @@ phase diagrams used in thermodynamics, also known as ternary plots.
         
           <div class="post_tags">
             
-              <a href="#community" title="community" class="post_tag button button_translucent">community</a>
+              <a href="./#tag=community" title="community" class="post_tag button button_translucent">community</a>
             
-              <a href="#internship" title="internship" class="post_tag button button_translucent">internship</a>
+              <a href="./#tag=internship" title="internship" class="post_tag button button_translucent">internship</a>
             
-              <a href="#OpenScienceLabs" title="OpenScienceLabs" class="post_tag button button_translucent">OpenScienceLabs</a>
+              <a href="./#tag=OpenScienceLabs" title="OpenScienceLabs" class="post_tag button button_translucent">OpenScienceLabs</a>
             
           </div>
         
@@ -2550,15 +2428,15 @@ phase diagrams used in thermodynamics, also known as ternary plots.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/internship-call-2-2024/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="internship-call-2-2024/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Call for Interns 2024-02&url=https://opensciencelabs.org/blog/internship-call-2-2024/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Call for Interns 2024-02&url=https%3A//opensciencelabs.org/blog/internship-call-2-2024/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/internship-call-2-2024/&t=Call for Interns 2024-02"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/internship-call-2-2024/&t=Call for Interns 2024-02"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -2573,35 +2451,30 @@ phase diagrams used in thermodynamics, also known as ternary plots.
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;open-source&#34;, &#34;contributors&#34;, &#34;git&#34;, &#34;osl&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/first-time-contributors/" aria-label="First Time Contributors">
-        <img loading="lazy" decoding="async" src="/blog/first-time-contributors/header.jpeg" alt="First Time Contributors">
+      <a class="post-thumb" href="first-time-contributors/" aria-label="First Time Contributors">
+        <img loading="lazy" decoding="async" src="first-time-contributors/header.jpeg" alt="First Time Contributors">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/first-time-contributors/" title="First Time Contributors" target="_self">First Time Contributors</a>
+          <a href="first-time-contributors/" title="First Time Contributors" target="_self">First Time Contributors</a>
         </h3>
 
         <div class="post_meta">
@@ -2616,7 +2489,7 @@ phase diagrams used in thermodynamics, also known as ternary plots.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-04-08">
-                Apr 8, 2024
+                2024-04-08
               </time>
             </span>
           
@@ -2625,13 +2498,13 @@ phase diagrams used in thermodynamics, also known as ternary plots.
         
           <div class="post_tags">
             
-              <a href="#open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+              <a href="./#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
             
-              <a href="#contributors" title="contributors" class="post_tag button button_translucent">contributors</a>
+              <a href="./#tag=contributors" title="contributors" class="post_tag button button_translucent">contributors</a>
             
-              <a href="#git" title="git" class="post_tag button button_translucent">git</a>
+              <a href="./#tag=git" title="git" class="post_tag button button_translucent">git</a>
             
-              <a href="#osl" title="osl" class="post_tag button button_translucent">osl</a>
+              <a href="./#tag=osl" title="osl" class="post_tag button button_translucent">osl</a>
             
           </div>
         
@@ -2641,15 +2514,15 @@ phase diagrams used in thermodynamics, also known as ternary plots.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/first-time-contributors/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="first-time-contributors/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=First Time Contributors&url=https://opensciencelabs.org/blog/first-time-contributors/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=First Time Contributors&url=https%3A//opensciencelabs.org/blog/first-time-contributors/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/first-time-contributors/&t=First Time Contributors"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/first-time-contributors/&t=First Time Contributors"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -2664,35 +2537,30 @@ phase diagrams used in thermodynamics, also known as ternary plots.
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;open-source&#34;, &#34;art&#34;, &#34;python&#34;, &#34;multimedia processing&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/artbox-what-is-it-how-to-collaborete/" aria-label="ArtBox: What is it and how to collaborate?">
-        <img loading="lazy" decoding="async" src="/blog/artbox-what-is-it-how-to-collaborete/header.jpg" alt="ArtBox: What is it and how to collaborate?">
+      <a class="post-thumb" href="artbox-what-is-it-how-to-collaborete/" aria-label="ArtBox: What is it and how to collaborate?">
+        <img loading="lazy" decoding="async" src="artbox-what-is-it-how-to-collaborete/header.jpg" alt="ArtBox: What is it and how to collaborate?">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/artbox-what-is-it-how-to-collaborete/" title="ArtBox: What is it and how to collaborate?" target="_self">ArtBox: What is it and how to collaborate?</a>
+          <a href="artbox-what-is-it-how-to-collaborete/" title="ArtBox: What is it and how to collaborate?" target="_self">ArtBox: What is it and how to collaborate?</a>
         </h3>
 
         <div class="post_meta">
@@ -2707,7 +2575,7 @@ phase diagrams used in thermodynamics, also known as ternary plots.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-04-02">
-                Apr 2, 2024
+                2024-04-02
               </time>
             </span>
           
@@ -2716,13 +2584,13 @@ phase diagrams used in thermodynamics, also known as ternary plots.
         
           <div class="post_tags">
             
-              <a href="#open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+              <a href="./#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
             
-              <a href="#art" title="art" class="post_tag button button_translucent">art</a>
+              <a href="./#tag=art" title="art" class="post_tag button button_translucent">art</a>
             
-              <a href="#python" title="python" class="post_tag button button_translucent">python</a>
+              <a href="./#tag=python" title="python" class="post_tag button button_translucent">python</a>
             
-              <a href="#multimedia processing" title="multimedia processing" class="post_tag button button_translucent">multimedia processing</a>
+              <a href="./#tag=multimedia%20processing" title="multimedia processing" class="post_tag button button_translucent">multimedia processing</a>
             
           </div>
         
@@ -2733,15 +2601,15 @@ phase diagrams used in thermodynamics, also known as ternary plots.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/artbox-what-is-it-how-to-collaborete/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="artbox-what-is-it-how-to-collaborete/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=ArtBox: What is it and how to collaborate?&url=https://opensciencelabs.org/blog/artbox-what-is-it-how-to-collaborete/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=ArtBox: What is it and how to collaborate?&url=https%3A//opensciencelabs.org/blog/artbox-what-is-it-how-to-collaborete/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/artbox-what-is-it-how-to-collaborete/&t=ArtBox: What is it and how to collaborate?"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/artbox-what-is-it-how-to-collaborete/&t=ArtBox: What is it and how to collaborate?"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -2756,35 +2624,30 @@ phase diagrams used in thermodynamics, also known as ternary plots.
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;makim&#34;, &#34;automation&#34;, &#34;devops&#34;, &#34;open-source&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/streamlining-project-automation-with-makim/" aria-label="Streamlining Project Automation with Makim">
-        <img loading="lazy" decoding="async" src="/blog/streamlining-project-automation-with-makim/header.png" alt="Streamlining Project Automation with Makim">
+      <a class="post-thumb" href="streamlining-project-automation-with-makim/" aria-label="Streamlining Project Automation with Makim">
+        <img loading="lazy" decoding="async" src="streamlining-project-automation-with-makim/header.png" alt="Streamlining Project Automation with Makim">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/streamlining-project-automation-with-makim/" title="Streamlining Project Automation with Makim" target="_self">Streamlining Project Automation with Makim</a>
+          <a href="streamlining-project-automation-with-makim/" title="Streamlining Project Automation with Makim" target="_self">Streamlining Project Automation with Makim</a>
         </h3>
 
         <div class="post_meta">
@@ -2799,7 +2662,7 @@ phase diagrams used in thermodynamics, also known as ternary plots.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-03-18">
-                Mar 18, 2024
+                2024-03-18
               </time>
             </span>
           
@@ -2808,13 +2671,13 @@ phase diagrams used in thermodynamics, also known as ternary plots.
         
           <div class="post_tags">
             
-              <a href="#makim" title="makim" class="post_tag button button_translucent">makim</a>
+              <a href="./#tag=makim" title="makim" class="post_tag button button_translucent">makim</a>
             
-              <a href="#automation" title="automation" class="post_tag button button_translucent">automation</a>
+              <a href="./#tag=automation" title="automation" class="post_tag button button_translucent">automation</a>
             
-              <a href="#devops" title="devops" class="post_tag button button_translucent">devops</a>
+              <a href="./#tag=devops" title="devops" class="post_tag button button_translucent">devops</a>
             
-              <a href="#open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+              <a href="./#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
             
           </div>
         
@@ -2826,15 +2689,15 @@ into the spotlight to improve automation workflows. It simplifies script...</p>
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/streamlining-project-automation-with-makim/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="streamlining-project-automation-with-makim/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Streamlining Project Automation with Makim&url=https://opensciencelabs.org/blog/streamlining-project-automation-with-makim/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Streamlining Project Automation with Makim&url=https%3A//opensciencelabs.org/blog/streamlining-project-automation-with-makim/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/streamlining-project-automation-with-makim/&t=Streamlining Project Automation with Makim"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/streamlining-project-automation-with-makim/&t=Streamlining Project Automation with Makim"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -2849,35 +2712,30 @@ into the spotlight to improve automation workflows. It simplifies script...</p>
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;psf&#34;, &#34;osl&#34;, &#34;scicookie&#34;, &#34;subvenci\u00f3n&#34;, &#34;grant&#34;, &#34;comunidad&#34;, &#34;colaboraci\u00f3n&#34;, &#34;desarrollo&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/scicookie-recibe-nueva-subvencion-de-psf-para-mejoras-crecimiento/" aria-label="SciCookie recibe nueva subvención de PSF para mejoras y crecimiento">
-        <img loading="lazy" decoding="async" src="/blog/scicookie-recibe-nueva-subvencion-de-psf-para-mejoras-crecimiento/header.svg" alt="SciCookie recibe nueva subvención de PSF para mejoras y crecimiento">
+      <a class="post-thumb" href="scicookie-recibe-nueva-subvencion-de-psf-para-mejoras-crecimiento/" aria-label="SciCookie recibe nueva subvención de PSF para mejoras y crecimiento">
+        <img loading="lazy" decoding="async" src="scicookie-recibe-nueva-subvencion-de-psf-para-mejoras-crecimiento/header.svg" alt="SciCookie recibe nueva subvención de PSF para mejoras y crecimiento">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/scicookie-recibe-nueva-subvencion-de-psf-para-mejoras-crecimiento/" title="SciCookie recibe nueva subvención de PSF para mejoras y crecimiento" target="_self">SciCookie recibe nueva subvención de PSF para mejoras y crecimiento</a>
+          <a href="scicookie-recibe-nueva-subvencion-de-psf-para-mejoras-crecimiento/" title="SciCookie recibe nueva subvención de PSF para mejoras y crecimiento" target="_self">SciCookie recibe nueva subvención de PSF para mejoras y crecimiento</a>
         </h3>
 
         <div class="post_meta">
@@ -2892,7 +2750,7 @@ into the spotlight to improve automation workflows. It simplifies script...</p>
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-03-01">
-                Mar 1, 2024
+                2024-03-01
               </time>
             </span>
           
@@ -2901,21 +2759,21 @@ into the spotlight to improve automation workflows. It simplifies script...</p>
         
           <div class="post_tags">
             
-              <a href="#psf" title="psf" class="post_tag button button_translucent">psf</a>
+              <a href="./#tag=psf" title="psf" class="post_tag button button_translucent">psf</a>
             
-              <a href="#osl" title="osl" class="post_tag button button_translucent">osl</a>
+              <a href="./#tag=osl" title="osl" class="post_tag button button_translucent">osl</a>
             
-              <a href="#scicookie" title="scicookie" class="post_tag button button_translucent">scicookie</a>
+              <a href="./#tag=scicookie" title="scicookie" class="post_tag button button_translucent">scicookie</a>
             
-              <a href="#subvención" title="subvención" class="post_tag button button_translucent">subvención</a>
+              <a href="./#tag=subvenci%C3%B3n" title="subvención" class="post_tag button button_translucent">subvención</a>
             
-              <a href="#grant" title="grant" class="post_tag button button_translucent">grant</a>
+              <a href="./#tag=grant" title="grant" class="post_tag button button_translucent">grant</a>
             
-              <a href="#comunidad" title="comunidad" class="post_tag button button_translucent">comunidad</a>
+              <a href="./#tag=comunidad" title="comunidad" class="post_tag button button_translucent">comunidad</a>
             
-              <a href="#colaboración" title="colaboración" class="post_tag button button_translucent">colaboración</a>
+              <a href="./#tag=colaboraci%C3%B3n" title="colaboración" class="post_tag button button_translucent">colaboración</a>
             
-              <a href="#desarrollo" title="desarrollo" class="post_tag button button_translucent">desarrollo</a>
+              <a href="./#tag=desarrollo" title="desarrollo" class="post_tag button button_translucent">desarrollo</a>
             
           </div>
         
@@ -2927,15 +2785,15 @@ de la Python Software Foundation (PSF)!
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/scicookie-recibe-nueva-subvencion-de-psf-para-mejoras-crecimiento/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="scicookie-recibe-nueva-subvencion-de-psf-para-mejoras-crecimiento/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=SciCookie recibe nueva subvención de PSF para mejoras y crecimiento&url=https://opensciencelabs.org/blog/scicookie-recibe-nueva-subvencion-de-psf-para-mejoras-crecimiento/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=SciCookie recibe nueva subvención de PSF para mejoras y crecimiento&url=https%3A//opensciencelabs.org/blog/scicookie-recibe-nueva-subvencion-de-psf-para-mejoras-crecimiento/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/scicookie-recibe-nueva-subvencion-de-psf-para-mejoras-crecimiento/&t=SciCookie recibe nueva subvención de PSF para mejoras y crecimiento"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/scicookie-recibe-nueva-subvencion-de-psf-para-mejoras-crecimiento/&t=SciCookie recibe nueva subvención de PSF para mejoras y crecimiento"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -2950,35 +2808,30 @@ de la Python Software Foundation (PSF)!
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;open-source&#34;, &#34;Machine Learning&#34;, &#34;LLM&#34;, &#34;python&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/exploring-llama-2-a-paradigm-shift-in-large-language-models/" aria-label="Exploring LLama-2,A Paradigm Shift in Large Language Models">
-        <img loading="lazy" decoding="async" src="/blog/exploring-llama-2-a-paradigm-shift-in-large-language-models/header.png" alt="Exploring LLama-2,A Paradigm Shift in Large Language Models">
+      <a class="post-thumb" href="exploring-llama-2-a-paradigm-shift-in-large-language-models/" aria-label="Exploring LLama-2,A Paradigm Shift in Large Language Models">
+        <img loading="lazy" decoding="async" src="exploring-llama-2-a-paradigm-shift-in-large-language-models/header.png" alt="Exploring LLama-2,A Paradigm Shift in Large Language Models">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/exploring-llama-2-a-paradigm-shift-in-large-language-models/" title="Exploring LLama-2,A Paradigm Shift in Large Language Models" target="_self">Exploring LLama-2,A Paradigm Shift in Large Language Models</a>
+          <a href="exploring-llama-2-a-paradigm-shift-in-large-language-models/" title="Exploring LLama-2,A Paradigm Shift in Large Language Models" target="_self">Exploring LLama-2,A Paradigm Shift in Large Language Models</a>
         </h3>
 
         <div class="post_meta">
@@ -2993,7 +2846,7 @@ de la Python Software Foundation (PSF)!
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-02-05">
-                Feb 5, 2024
+                2024-02-05
               </time>
             </span>
           
@@ -3002,13 +2855,13 @@ de la Python Software Foundation (PSF)!
         
           <div class="post_tags">
             
-              <a href="#open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+              <a href="./#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
             
-              <a href="#Machine Learning" title="Machine Learning" class="post_tag button button_translucent">Machine Learning</a>
+              <a href="./#tag=Machine%20Learning" title="Machine Learning" class="post_tag button button_translucent">Machine Learning</a>
             
-              <a href="#LLM" title="LLM" class="post_tag button button_translucent">LLM</a>
+              <a href="./#tag=LLM" title="LLM" class="post_tag button button_translucent">LLM</a>
             
-              <a href="#python" title="python" class="post_tag button button_translucent">python</a>
+              <a href="./#tag=python" title="python" class="post_tag button button_translucent">python</a>
             
           </div>
         
@@ -3021,15 +2874,15 @@ performance and a commitment to ethical research practices.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/exploring-llama-2-a-paradigm-shift-in-large-language-models/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="exploring-llama-2-a-paradigm-shift-in-large-language-models/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Exploring LLama-2,A Paradigm Shift in Large Language Models&url=https://opensciencelabs.org/blog/exploring-llama-2-a-paradigm-shift-in-large-language-models/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Exploring LLama-2,A Paradigm Shift in Large Language Models&url=https%3A//opensciencelabs.org/blog/exploring-llama-2-a-paradigm-shift-in-large-language-models/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/exploring-llama-2-a-paradigm-shift-in-large-language-models/&t=Exploring LLama-2,A Paradigm Shift in Large Language Models"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/exploring-llama-2-a-paradigm-shift-in-large-language-models/&t=Exploring LLama-2,A Paradigm Shift in Large Language Models"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -3044,42 +2897,30 @@ performance and a commitment to ethical research practices.
       </div>
     </article>
   </li>
-  
 
-          
-        </ul>
-      </div>
+
     
       
-      <div class="page" id="page3">
-        <ul class="post-grid" id="post-grid">
-          
-            
-            
-            
-            
-            
-              
-            
-            
+  
+  
+  
+  
 
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;open-source&#34;, &#34;open-science&#34;, &#34;python&#34;, &#34;proyects&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/scicookie-collaborating-and-learning/" aria-label="Collaborating and learning from SciCookie">
-        <img loading="lazy" decoding="async" src="/blog/scicookie-collaborating-and-learning/header.jpeg" alt="Collaborating and learning from SciCookie">
+      <a class="post-thumb" href="scicookie-collaborating-and-learning/" aria-label="Collaborating and learning from SciCookie">
+        <img loading="lazy" decoding="async" src="scicookie-collaborating-and-learning/header.jpeg" alt="Collaborating and learning from SciCookie">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/scicookie-collaborating-and-learning/" title="Collaborating and learning from SciCookie" target="_self">Collaborating and learning from SciCookie</a>
+          <a href="scicookie-collaborating-and-learning/" title="Collaborating and learning from SciCookie" target="_self">Collaborating and learning from SciCookie</a>
         </h3>
 
         <div class="post_meta">
@@ -3094,7 +2935,7 @@ performance and a commitment to ethical research practices.
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-02-03">
-                Feb 3, 2024
+                2024-02-03
               </time>
             </span>
           
@@ -3103,13 +2944,13 @@ performance and a commitment to ethical research practices.
         
           <div class="post_tags">
             
-              <a href="#open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+              <a href="./#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
             
-              <a href="#open-science" title="open-science" class="post_tag button button_translucent">open-science</a>
+              <a href="./#tag=open-science" title="open-science" class="post_tag button button_translucent">open-science</a>
             
-              <a href="#python" title="python" class="post_tag button button_translucent">python</a>
+              <a href="./#tag=python" title="python" class="post_tag button button_translucent">python</a>
             
-              <a href="#proyects" title="proyects" class="post_tag button button_translucent">proyects</a>
+              <a href="./#tag=proyects" title="proyects" class="post_tag button button_translucent">proyects</a>
             
           </div>
         
@@ -3120,15 +2961,15 @@ command-line utility. Serving as a versatile boilerplate, it simplifies project 
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/scicookie-collaborating-and-learning/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="scicookie-collaborating-and-learning/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Collaborating and learning from SciCookie&url=https://opensciencelabs.org/blog/scicookie-collaborating-and-learning/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Collaborating and learning from SciCookie&url=https%3A//opensciencelabs.org/blog/scicookie-collaborating-and-learning/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/scicookie-collaborating-and-learning/&t=Collaborating and learning from SciCookie"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/scicookie-collaborating-and-learning/&t=Collaborating and learning from SciCookie"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -3143,35 +2984,30 @@ command-line utility. Serving as a versatile boilerplate, it simplifies project 
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;boolean expressions&#34;, &#34;boolean&#34;, &#34;python&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/working-with-boolean-expressions-in-python/" aria-label="Working with Boolean Expressions in Python">
-        <img loading="lazy" decoding="async" src="/blog/working-with-boolean-expressions-in-python/header.png" alt="Working with Boolean Expressions in Python">
+      <a class="post-thumb" href="working-with-boolean-expressions-in-python/" aria-label="Working with Boolean Expressions in Python">
+        <img loading="lazy" decoding="async" src="working-with-boolean-expressions-in-python/header.png" alt="Working with Boolean Expressions in Python">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/working-with-boolean-expressions-in-python/" title="Working with Boolean Expressions in Python" target="_self">Working with Boolean Expressions in Python</a>
+          <a href="working-with-boolean-expressions-in-python/" title="Working with Boolean Expressions in Python" target="_self">Working with Boolean Expressions in Python</a>
         </h3>
 
         <div class="post_meta">
@@ -3186,7 +3022,7 @@ command-line utility. Serving as a versatile boilerplate, it simplifies project 
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-01-31">
-                Jan 31, 2024
+                2024-01-31
               </time>
             </span>
           
@@ -3195,11 +3031,11 @@ command-line utility. Serving as a versatile boilerplate, it simplifies project 
         
           <div class="post_tags">
             
-              <a href="#boolean expressions" title="boolean expressions" class="post_tag button button_translucent">boolean expressions</a>
+              <a href="./#tag=boolean%20expressions" title="boolean expressions" class="post_tag button button_translucent">boolean expressions</a>
             
-              <a href="#boolean" title="boolean" class="post_tag button button_translucent">boolean</a>
+              <a href="./#tag=boolean" title="boolean" class="post_tag button button_translucent">boolean</a>
             
-              <a href="#python" title="python" class="post_tag button button_translucent">python</a>
+              <a href="./#tag=python" title="python" class="post_tag button button_translucent">python</a>
             
           </div>
         
@@ -3212,15 +3048,15 @@ We&#39;ll apply it to medical symptom...</p>
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/working-with-boolean-expressions-in-python/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="working-with-boolean-expressions-in-python/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Working with Boolean Expressions in Python&url=https://opensciencelabs.org/blog/working-with-boolean-expressions-in-python/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Working with Boolean Expressions in Python&url=https%3A//opensciencelabs.org/blog/working-with-boolean-expressions-in-python/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/working-with-boolean-expressions-in-python/&t=Working with Boolean Expressions in Python"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/working-with-boolean-expressions-in-python/&t=Working with Boolean Expressions in Python"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -3235,35 +3071,30 @@ We&#39;ll apply it to medical symptom...</p>
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;open-source&#34;, &#34;Machine Learning&#34;, &#34;Dask&#34;, &#34;python&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/scaling-machine-learning-projects-with-dask/" aria-label="Scaling Machine Learning Projects with Dask">
-        <img loading="lazy" decoding="async" src="/blog/scaling-machine-learning-projects-with-dask/image.png" alt="Scaling Machine Learning Projects with Dask">
+      <a class="post-thumb" href="scaling-machine-learning-projects-with-dask/" aria-label="Scaling Machine Learning Projects with Dask">
+        <img loading="lazy" decoding="async" src="scaling-machine-learning-projects-with-dask/image.png" alt="Scaling Machine Learning Projects with Dask">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/scaling-machine-learning-projects-with-dask/" title="Scaling Machine Learning Projects with Dask" target="_self">Scaling Machine Learning Projects with Dask</a>
+          <a href="scaling-machine-learning-projects-with-dask/" title="Scaling Machine Learning Projects with Dask" target="_self">Scaling Machine Learning Projects with Dask</a>
         </h3>
 
         <div class="post_meta">
@@ -3278,7 +3109,7 @@ We&#39;ll apply it to medical symptom...</p>
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-01-30">
-                Jan 30, 2024
+                2024-01-30
               </time>
             </span>
           
@@ -3287,13 +3118,13 @@ We&#39;ll apply it to medical symptom...</p>
         
           <div class="post_tags">
             
-              <a href="#open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+              <a href="./#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
             
-              <a href="#Machine Learning" title="Machine Learning" class="post_tag button button_translucent">Machine Learning</a>
+              <a href="./#tag=Machine%20Learning" title="Machine Learning" class="post_tag button button_translucent">Machine Learning</a>
             
-              <a href="#Dask" title="Dask" class="post_tag button button_translucent">Dask</a>
+              <a href="./#tag=Dask" title="Dask" class="post_tag button button_translucent">Dask</a>
             
-              <a href="#python" title="python" class="post_tag button button_translucent">python</a>
+              <a href="./#tag=python" title="python" class="post_tag button button_translucent">python</a>
             
           </div>
         
@@ -3306,15 +3137,15 @@ provides a brief overview of the...</p>
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/scaling-machine-learning-projects-with-dask/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="scaling-machine-learning-projects-with-dask/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Scaling Machine Learning Projects with Dask&url=https://opensciencelabs.org/blog/scaling-machine-learning-projects-with-dask/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Scaling Machine Learning Projects with Dask&url=https%3A//opensciencelabs.org/blog/scaling-machine-learning-projects-with-dask/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/scaling-machine-learning-projects-with-dask/&t=Scaling Machine Learning Projects with Dask"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/scaling-machine-learning-projects-with-dask/&t=Scaling Machine Learning Projects with Dask"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -3329,35 +3160,30 @@ provides a brief overview of the...</p>
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;open-source&#34;, &#34;cli&#34;, &#34;python&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/" aria-label="Typer: A Python Library for Building CLI Applications">
-        <img loading="lazy" decoding="async" src="/blog/typer-a-python-library-for-building-cli-applications/header.svg" alt="Typer: A Python Library for Building CLI Applications">
+      <a class="post-thumb" href="typer-a-python-library-for-building-cli-applications/" aria-label="Typer: A Python Library for Building CLI Applications">
+        <img loading="lazy" decoding="async" src="typer-a-python-library-for-building-cli-applications/header.svg" alt="Typer: A Python Library for Building CLI Applications">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/" title="Typer: A Python Library for Building CLI Applications" target="_self">Typer: A Python Library for Building CLI Applications</a>
+          <a href="typer-a-python-library-for-building-cli-applications/" title="Typer: A Python Library for Building CLI Applications" target="_self">Typer: A Python Library for Building CLI Applications</a>
         </h3>
 
         <div class="post_meta">
@@ -3372,7 +3198,7 @@ provides a brief overview of the...</p>
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-01-11">
-                Jan 11, 2024
+                2024-01-11
               </time>
             </span>
           
@@ -3381,11 +3207,11 @@ provides a brief overview of the...</p>
         
           <div class="post_tags">
             
-              <a href="#open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+              <a href="./#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
             
-              <a href="#cli" title="cli" class="post_tag button button_translucent">cli</a>
+              <a href="./#tag=cli" title="cli" class="post_tag button button_translucent">cli</a>
             
-              <a href="#python" title="python" class="post_tag button button_translucent">python</a>
+              <a href="./#tag=python" title="python" class="post_tag button button_translucent">python</a>
             
           </div>
         
@@ -3397,15 +3223,15 @@ Built on top of the well-known Click library, Typer leverages Python 3.6+...</p>
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="typer-a-python-library-for-building-cli-applications/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Typer: A Python Library for Building CLI Applications&url=https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Typer: A Python Library for Building CLI Applications&url=https%3A//opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/&t=Typer: A Python Library for Building CLI Applications"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/typer-a-python-library-for-building-cli-applications/&t=Typer: A Python Library for Building CLI Applications"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -3420,35 +3246,30 @@ Built on top of the well-known Click library, Typer leverages Python 3.6+...</p>
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;open-source&#34;, &#34;multiple-dispatch&#34;, &#34;python&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/" aria-label="Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch">
-        <img loading="lazy" decoding="async" src="/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/header.png" alt="Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch">
+      <a class="post-thumb" href="unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/" aria-label="Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch">
+        <img loading="lazy" decoding="async" src="unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/header.png" alt="Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/" title="Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch" target="_self">Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch</a>
+          <a href="unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/" title="Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch" target="_self">Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch</a>
         </h3>
 
         <div class="post_meta">
@@ -3463,7 +3284,7 @@ Built on top of the well-known Click library, Typer leverages Python 3.6+...</p>
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2024-01-05">
-                Jan 5, 2024
+                2024-01-05
               </time>
             </span>
           
@@ -3472,11 +3293,11 @@ Built on top of the well-known Click library, Typer leverages Python 3.6+...</p>
         
           <div class="post_tags">
             
-              <a href="#open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+              <a href="./#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
             
-              <a href="#multiple-dispatch" title="multiple-dispatch" class="post_tag button button_translucent">multiple-dispatch</a>
+              <a href="./#tag=multiple-dispatch" title="multiple-dispatch" class="post_tag button button_translucent">multiple-dispatch</a>
             
-              <a href="#python" title="python" class="post_tag button button_translucent">python</a>
+              <a href="./#tag=python" title="python" class="post_tag button button_translucent">python</a>
             
           </div>
         
@@ -3488,15 +3309,15 @@ paradigm is multiple dispatch (or multimethods), which allows functions to...</p
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch&url=https://opensciencelabs.org/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch&url=https%3A//opensciencelabs.org/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/&t=Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/unlocking-the-power-of-multiple-dispatch-in-python-with-plum-dispatch/&t=Unlocking the Power of Multiple Dispatch in Python with Plum-Dispatch"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -3511,35 +3332,30 @@ paradigm is multiple dispatch (or multimethods), which allows functions to...</p
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;quimica&#34;, &#34;fisica&#34;, &#34;datos&#34;, &#34;visualizacion&#34;, &#34;docencia&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/fqlearn-visualizacion-datos/" aria-label="Explorando fqlearn: Potenciando el Análisis y Diseño de Procesos Termodinámicos">
-        <img loading="lazy" decoding="async" src="/blog/fqlearn-visualizacion-datos/header.png" alt="Explorando fqlearn: Potenciando el Análisis y Diseño de Procesos Termodinámicos">
+      <a class="post-thumb" href="fqlearn-visualizacion-datos/" aria-label="Explorando fqlearn: Potenciando el Análisis y Diseño de Procesos Termodinámicos">
+        <img loading="lazy" decoding="async" src="fqlearn-visualizacion-datos/header.png" alt="Explorando fqlearn: Potenciando el Análisis y Diseño de Procesos Termodinámicos">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/fqlearn-visualizacion-datos/" title="Explorando fqlearn: Potenciando el Análisis y Diseño de Procesos Termodinámicos" target="_self">Explorando fqlearn: Potenciando el Análisis y Diseño de Procesos Termodinámicos</a>
+          <a href="fqlearn-visualizacion-datos/" title="Explorando fqlearn: Potenciando el Análisis y Diseño de Procesos Termodinámicos" target="_self">Explorando fqlearn: Potenciando el Análisis y Diseño de Procesos Termodinámicos</a>
         </h3>
 
         <div class="post_meta">
@@ -3554,7 +3370,7 @@ paradigm is multiple dispatch (or multimethods), which allows functions to...</p
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2023-12-14">
-                Dec 14, 2023
+                2023-12-14
               </time>
             </span>
           
@@ -3563,15 +3379,15 @@ paradigm is multiple dispatch (or multimethods), which allows functions to...</p
         
           <div class="post_tags">
             
-              <a href="#quimica" title="quimica" class="post_tag button button_translucent">quimica</a>
+              <a href="./#tag=quimica" title="quimica" class="post_tag button button_translucent">quimica</a>
             
-              <a href="#fisica" title="fisica" class="post_tag button button_translucent">fisica</a>
+              <a href="./#tag=fisica" title="fisica" class="post_tag button button_translucent">fisica</a>
             
-              <a href="#datos" title="datos" class="post_tag button button_translucent">datos</a>
+              <a href="./#tag=datos" title="datos" class="post_tag button button_translucent">datos</a>
             
-              <a href="#visualizacion" title="visualizacion" class="post_tag button button_translucent">visualizacion</a>
+              <a href="./#tag=visualizacion" title="visualizacion" class="post_tag button button_translucent">visualizacion</a>
             
-              <a href="#docencia" title="docencia" class="post_tag button button_translucent">docencia</a>
+              <a href="./#tag=docencia" title="docencia" class="post_tag button button_translucent">docencia</a>
             
           </div>
         
@@ -3584,15 +3400,15 @@ en las clases...</p>
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/fqlearn-visualizacion-datos/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="fqlearn-visualizacion-datos/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Explorando fqlearn: Potenciando el Análisis y Diseño de Procesos Termodinámicos&url=https://opensciencelabs.org/blog/fqlearn-visualizacion-datos/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Explorando fqlearn: Potenciando el Análisis y Diseño de Procesos Termodinámicos&url=https%3A//opensciencelabs.org/blog/fqlearn-visualizacion-datos/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/fqlearn-visualizacion-datos/&t=Explorando fqlearn: Potenciando el Análisis y Diseño de Procesos Termodinámicos"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/fqlearn-visualizacion-datos/&t=Explorando fqlearn: Potenciando el Análisis y Diseño de Procesos Termodinámicos"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -3607,35 +3423,30 @@ en las clases...</p>
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;makim&#34;, &#34;automation&#34;, &#34;working-directory&#34;, &#34;devops&#34;, &#34;open-source&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/makim-efficient-workflows-with-makims-working-directory/" aria-label="Efficent Workflows with Makim&#39;s Working Directory">
-        <img loading="lazy" decoding="async" src="/blog/makim-efficient-workflows-with-makims-working-directory/header.jpg" alt="Efficent Workflows with Makim&#39;s Working Directory">
+      <a class="post-thumb" href="makim-efficient-workflows-with-makims-working-directory/" aria-label="Efficent Workflows with Makim&#39;s Working Directory">
+        <img loading="lazy" decoding="async" src="makim-efficient-workflows-with-makims-working-directory/header.jpg" alt="Efficent Workflows with Makim&#39;s Working Directory">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/makim-efficient-workflows-with-makims-working-directory/" title="Efficent Workflows with Makim&#39;s Working Directory" target="_self">Efficent Workflows with Makim&#39;s Working Directory</a>
+          <a href="makim-efficient-workflows-with-makims-working-directory/" title="Efficent Workflows with Makim&#39;s Working Directory" target="_self">Efficent Workflows with Makim&#39;s Working Directory</a>
         </h3>
 
         <div class="post_meta">
@@ -3650,7 +3461,7 @@ en las clases...</p>
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2023-12-10">
-                Dec 10, 2023
+                2023-12-10
               </time>
             </span>
           
@@ -3659,15 +3470,15 @@ en las clases...</p>
         
           <div class="post_tags">
             
-              <a href="#makim" title="makim" class="post_tag button button_translucent">makim</a>
+              <a href="./#tag=makim" title="makim" class="post_tag button button_translucent">makim</a>
             
-              <a href="#automation" title="automation" class="post_tag button button_translucent">automation</a>
+              <a href="./#tag=automation" title="automation" class="post_tag button button_translucent">automation</a>
             
-              <a href="#working-directory" title="working-directory" class="post_tag button button_translucent">working-directory</a>
+              <a href="./#tag=working-directory" title="working-directory" class="post_tag button button_translucent">working-directory</a>
             
-              <a href="#devops" title="devops" class="post_tag button button_translucent">devops</a>
+              <a href="./#tag=devops" title="devops" class="post_tag button button_translucent">devops</a>
             
-              <a href="#open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
+              <a href="./#tag=open-source" title="open-source" class="post_tag button button_translucent">open-source</a>
             
           </div>
         
@@ -3680,15 +3491,15 @@ command-line...</p>
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/makim-efficient-workflows-with-makims-working-directory/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="makim-efficient-workflows-with-makims-working-directory/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Efficent Workflows with Makim&#39;s Working Directory&url=https://opensciencelabs.org/blog/makim-efficient-workflows-with-makims-working-directory/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Efficent Workflows with Makim&#39;s Working Directory&url=https%3A//opensciencelabs.org/blog/makim-efficient-workflows-with-makims-working-directory/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/makim-efficient-workflows-with-makims-working-directory/&t=Efficent Workflows with Makim&#39;s Working Directory"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/makim-efficient-workflows-with-makims-working-directory/&t=Efficent Workflows with Makim&#39;s Working Directory"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -3703,35 +3514,30 @@ command-line...</p>
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;psf&#34;, &#34;osl&#34;, &#34;scicookie&#34;, &#34;grant&#34;, &#34;community&#34;, &#34;collaboration&#34;, &#34;development&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/index-en/" aria-label="PSF funding open source projects development: SciCookie">
-        <img loading="lazy" decoding="async" src="/blog/psf-funding-open-source-projects-development-scicookie/header.svg" alt="PSF funding open source projects development: SciCookie">
+      <a class="post-thumb" href="psf-funding-open-source-projects-development-scicookie/index-en/" aria-label="PSF funding open source projects development: SciCookie">
+        <img loading="lazy" decoding="async" src="psf-funding-open-source-projects-development-scicookie/header.svg" alt="PSF funding open source projects development: SciCookie">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/index-en/" title="PSF funding open source projects development: SciCookie" target="_self">PSF funding open source projects development: SciCookie</a>
+          <a href="psf-funding-open-source-projects-development-scicookie/index-en/" title="PSF funding open source projects development: SciCookie" target="_self">PSF funding open source projects development: SciCookie</a>
         </h3>
 
         <div class="post_meta">
@@ -3746,7 +3552,7 @@ command-line...</p>
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2023-09-22">
-                Sep 22, 2023
+                2023-09-22
               </time>
             </span>
           
@@ -3755,19 +3561,19 @@ command-line...</p>
         
           <div class="post_tags">
             
-              <a href="#psf" title="psf" class="post_tag button button_translucent">psf</a>
+              <a href="./#tag=psf" title="psf" class="post_tag button button_translucent">psf</a>
             
-              <a href="#osl" title="osl" class="post_tag button button_translucent">osl</a>
+              <a href="./#tag=osl" title="osl" class="post_tag button button_translucent">osl</a>
             
-              <a href="#scicookie" title="scicookie" class="post_tag button button_translucent">scicookie</a>
+              <a href="./#tag=scicookie" title="scicookie" class="post_tag button button_translucent">scicookie</a>
             
-              <a href="#grant" title="grant" class="post_tag button button_translucent">grant</a>
+              <a href="./#tag=grant" title="grant" class="post_tag button button_translucent">grant</a>
             
-              <a href="#community" title="community" class="post_tag button button_translucent">community</a>
+              <a href="./#tag=community" title="community" class="post_tag button button_translucent">community</a>
             
-              <a href="#collaboration" title="collaboration" class="post_tag button button_translucent">collaboration</a>
+              <a href="./#tag=collaboration" title="collaboration" class="post_tag button button_translucent">collaboration</a>
             
-              <a href="#development" title="development" class="post_tag button button_translucent">development</a>
+              <a href="./#tag=development" title="development" class="post_tag button button_translucent">development</a>
             
           </div>
         
@@ -3780,15 +3586,15 @@ proposal was submitted to contribute to the...</p>
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/index-en/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="psf-funding-open-source-projects-development-scicookie/index-en/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=PSF funding open source projects development: SciCookie&url=https://opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/index-en/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=PSF funding open source projects development: SciCookie&url=https%3A//opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/index-en/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/index-en/&t=PSF funding open source projects development: SciCookie"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/index-en/&t=PSF funding open source projects development: SciCookie"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -3803,45 +3609,45 @@ proposal was submitted to contribute to the...</p>
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;psf&#34;, &#34;osl&#34;, &#34;scicookie&#34;, &#34;subvenci\u00f3n&#34;, &#34;grant&#34;, &#34;comunidad&#34;, &#34;colaboraci\u00f3n&#34;, &#34;desarrollo&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/" aria-label="PSF financiando el desarrollo de proyectos open source: SciCookie">
-        <img loading="lazy" decoding="async" src="/blog/psf-funding-open-source-projects-development-scicookie/header.svg" alt="PSF financiando el desarrollo de proyectos open source: SciCookie">
+      <a class="post-thumb" href="psf-funding-open-source-projects-development-scicookie/" aria-label="PSF financiando el desarrollo de proyectos open source: SciCookie">
+        <img loading="lazy" decoding="async" src="psf-funding-open-source-projects-development-scicookie/header.svg" alt="PSF financiando el desarrollo de proyectos open source: SciCookie">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/" title="PSF financiando el desarrollo de proyectos open source: SciCookie" target="_self">PSF financiando el desarrollo de proyectos open source: SciCookie</a>
+          <a href="psf-funding-open-source-projects-development-scicookie/" title="PSF financiando el desarrollo de proyectos open source: SciCookie" target="_self">PSF financiando el desarrollo de proyectos open source: SciCookie</a>
         </h3>
 
         <div class="post_meta">
+          
+            <span class="meta_item author">
+              <svg class="icon" aria-hidden="true"><use xlink:href="#author"/></svg>
+              <span class="author_name">Anavelyz Perez, Yurely Camacho</span>
+            </span>
           
 
           
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2023-09-02">
-                Sep 2, 2023
+                2023-09-02
               </time>
             </span>
           
@@ -3850,21 +3656,21 @@ proposal was submitted to contribute to the...</p>
         
           <div class="post_tags">
             
-              <a href="#psf" title="psf" class="post_tag button button_translucent">psf</a>
+              <a href="./#tag=psf" title="psf" class="post_tag button button_translucent">psf</a>
             
-              <a href="#osl" title="osl" class="post_tag button button_translucent">osl</a>
+              <a href="./#tag=osl" title="osl" class="post_tag button button_translucent">osl</a>
             
-              <a href="#scicookie" title="scicookie" class="post_tag button button_translucent">scicookie</a>
+              <a href="./#tag=scicookie" title="scicookie" class="post_tag button button_translucent">scicookie</a>
             
-              <a href="#subvención" title="subvención" class="post_tag button button_translucent">subvención</a>
+              <a href="./#tag=subvenci%C3%B3n" title="subvención" class="post_tag button button_translucent">subvención</a>
             
-              <a href="#grant" title="grant" class="post_tag button button_translucent">grant</a>
+              <a href="./#tag=grant" title="grant" class="post_tag button button_translucent">grant</a>
             
-              <a href="#comunidad" title="comunidad" class="post_tag button button_translucent">comunidad</a>
+              <a href="./#tag=comunidad" title="comunidad" class="post_tag button button_translucent">comunidad</a>
             
-              <a href="#colaboración" title="colaboración" class="post_tag button button_translucent">colaboración</a>
+              <a href="./#tag=colaboraci%C3%B3n" title="colaboración" class="post_tag button button_translucent">colaboración</a>
             
-              <a href="#desarrollo" title="desarrollo" class="post_tag button button_translucent">desarrollo</a>
+              <a href="./#tag=desarrollo" title="desarrollo" class="post_tag button button_translucent">desarrollo</a>
             
           </div>
         
@@ -3877,15 +3683,15 @@ se hizo con la...</p>
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="psf-funding-open-source-projects-development-scicookie/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=PSF financiando el desarrollo de proyectos open source: SciCookie&url=https://opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=PSF financiando el desarrollo de proyectos open source: SciCookie&url=https%3A//opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/&t=PSF financiando el desarrollo de proyectos open source: SciCookie"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/psf-funding-open-source-projects-development-scicookie/&t=PSF financiando el desarrollo de proyectos open source: SciCookie"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -3900,35 +3706,30 @@ se hizo con la...</p>
       </div>
     </article>
   </li>
+
+
+    
+      
+  
+  
+  
   
 
-          
-            
-            
-            
-            
-            
-              
-            
-            
-
-            
-            
   
   
   
     
   
 
-  <li class="post-card">
+  <li class="post-card" data-tags="[&#34;google summer of code&#34;, &#34;gsoc&#34;, &#34;open-source open-sciencelab&#34;]">
     <article class="excerpt glass">
-      <a class="post-thumb" href="https://opensciencelabs.org/blog/google-summer-of-code-week-4th-and-7th-midterm-evaluation/" aria-label="Google Summer of Code- Week 4th &amp; 7th Midterm Evaluation">
-        <img loading="lazy" decoding="async" src="/blog/google-summer-of-code-week-4th-and-7th-midterm-evaluation/GSoC-Vertical.png" alt="Google Summer of Code- Week 4th &amp; 7th Midterm Evaluation">
+      <a class="post-thumb" href="google-summer-of-code-week-4th-and-7th-midterm-evaluation/" aria-label="Google Summer of Code- Week 4th &amp; 7th Midterm Evaluation">
+        <img loading="lazy" decoding="async" src="google-summer-of-code-week-4th-and-7th-midterm-evaluation/GSoC-Vertical.png" alt="Google Summer of Code- Week 4th &amp; 7th Midterm Evaluation">
       </a>
 
       <div class="excerpt_body">
         <h3 class="post_link">
-          <a href="https://opensciencelabs.org/blog/google-summer-of-code-week-4th-and-7th-midterm-evaluation/" title="Google Summer of Code- Week 4th &amp; 7th Midterm Evaluation" target="_self">Google Summer of Code- Week 4th &amp; 7th Midterm Evaluation</a>
+          <a href="google-summer-of-code-week-4th-and-7th-midterm-evaluation/" title="Google Summer of Code- Week 4th &amp; 7th Midterm Evaluation" target="_self">Google Summer of Code- Week 4th &amp; 7th Midterm Evaluation</a>
         </h3>
 
         <div class="post_meta">
@@ -3943,7 +3744,7 @@ se hizo con la...</p>
             <span class="meta_item date">
               <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
               <time class="post_date" datetime="2023-07-25">
-                Jul 25, 2023
+                2023-07-25
               </time>
             </span>
           
@@ -3952,11 +3753,11 @@ se hizo con la...</p>
         
           <div class="post_tags">
             
-              <a href="#google summer of code" title="google summer of code" class="post_tag button button_translucent">google summer of code</a>
+              <a href="./#tag=google%20summer%20of%20code" title="google summer of code" class="post_tag button button_translucent">google summer of code</a>
             
-              <a href="#gsoc" title="gsoc" class="post_tag button button_translucent">gsoc</a>
+              <a href="./#tag=gsoc" title="gsoc" class="post_tag button button_translucent">gsoc</a>
             
-              <a href="#open-source open-sciencelab" title="open-source open-sciencelab" class="post_tag button button_translucent">open-source open-sciencelab</a>
+              <a href="./#tag=open-source%20open-sciencelab" title="open-source open-sciencelab" class="post_tag button button_translucent">open-source open-sciencelab</a>
             
           </div>
         
@@ -3968,15 +3769,15 @@ contribution to Open-science labs as a part of Google Summer of Code 2023.
         
 
         <div class="excerpt_actions">
-          <a href="https://opensciencelabs.org/blog/google-summer-of-code-week-4th-and-7th-midterm-evaluation/" title="Read more" class="excerpt_more button">Read more</a>
+          <a href="google-summer-of-code-week-4th-and-7th-midterm-evaluation/" title="Read more" class="excerpt_more button">Read more</a>
 
           <div class="post_share">
             <span class="share_label">Share:</span>
-            <a href="https://twitter.com/intent/tweet?text=Google Summer of Code- Week 4th &amp; 7th Midterm Evaluation&url=https://opensciencelabs.org/blog/google-summer-of-code-week-4th-and-7th-midterm-evaluation/&tw_p=tweetbutton"
+            <a href="https://twitter.com/intent/tweet?text=Google Summer of Code- Week 4th &amp; 7th Midterm Evaluation&url=https%3A//opensciencelabs.org/blog/google-summer-of-code-week-4th-and-7th-midterm-evaluation/&tw_p=tweetbutton"
                class="twitter" title="Share on X/Twitter" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#twitter"/></svg>
             </a>
-            <a href="https://www.facebook.com/sharer.php?u=https://opensciencelabs.org/blog/google-summer-of-code-week-4th-and-7th-midterm-evaluation/&t=Google Summer of Code- Week 4th &amp; 7th Midterm Evaluation"
+            <a href="https://www.facebook.com/sharer.php?u=https%3A//opensciencelabs.org/blog/google-summer-of-code-week-4th-and-7th-midterm-evaluation/&t=Google Summer of Code- Week 4th &amp; 7th Midterm Evaluation"
                class="facebook" title="Share on Facebook" target="_blank" rel="nofollow noopener">
               <svg class="icon"><use xlink:href="#facebook"/></svg>
             </a>
@@ -3991,53 +3792,16 @@ contribution to Open-science labs as a part of Google Summer of Code 2023.
       </div>
     </article>
   </li>
-  
 
-          
-        </ul>
-      </div>
-    
-      
-      <div class="page" id="page4">
-        <ul class="post-grid" id="post-grid">
-          
-            
-            
-            
-            
-            
-            
 
-            
-            
-          
-        </ul>
-      </div>
     
+  </ul>
+  <div class="blog-pager">
+    <nav class="blog-pagination" id="blog-pagination" aria-label="Pagination"></nav>
+    <div class="blog-total" aria-live="polite">Total <b>30</b> posts.</div>
   </div>
+</section>
 
-  <div class="blog-pager ">
-    <nav class="blog-pagination" id="blog-pagination" aria-label="Pagination">
-      
-        
-        <a class="page-number" href="">1</a>
-      
-        
-        <a class="page-number" href="#blog-p2">2</a>
-      
-        
-        <a class="page-number" href="#blog-p3">3</a>
-      
-        
-        <a class="page-number" href="#blog-p4">4</a>
-      
-    </nav>
-    
-      <div class="blog-total">Total <b>31</b> posts.</div>
-    
-  </div>
-</section></p>
-      
     </article>
   </div>
 </section>
@@ -4046,8 +3810,10 @@ contribution to Open-science labs as a part of Google Summer of Code 2023.
           <div class="mt-4">
             <small class="badge-updated">
               
-                Last update: <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2023-11-02</span>
+                Last update: 2026-12-14
               
+              
+                &nbsp;•&nbsp;Created: 2019-01-01
               
             </small>
           </div>
@@ -4134,7 +3900,7 @@ contribution to Open-science labs as a part of Google Summer of Code 2023.
       <div class="container-xxl">
         <div class="footer_inner">
           <div class="d-flex align-items-center gap-3">
-            <img src="/icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
+            <img src="../icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
             <div class="d-flex align-items-center gap-3">
               <a href="https://github.com/OpenScienceLabs" target="_blank" aria-label="GitHub">
                 <svg class="icon"><use xlink:href="#github"/></svg>
@@ -4184,78 +3950,19 @@ contribution to Open-science labs as a part of Google Summer of Code 2023.
     </footer>
 
     <!-- Lunr core -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr@2.3.9/lunr.min.js" defer></script>
+    <script src="../vendor/lunr/lunr.js" defer></script>
 
     <!-- OPTIONAL: language support (Spanish/Portuguese); keep only what you need -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.stemmer.support.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.es.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.pt.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.multi.min.js" defer></script>
+    <script src="../vendor/lunr-languages/lunr.stemmer.support.js" defer></script>
+    <script src="../vendor/lunr-languages/lunr.es.js" defer></script>
+    <script src="../vendor/lunr-languages/lunr.pt.js" defer></script>
+    <script src="../vendor/lunr-languages/lunr.multi.js" defer></script>
 
     <!-- Your search UI/logic (must come after Lunr) -->
-    <script src="/js/osl-search.js" defer></script>
-    <script src="/js/theme.js" defer></script>
+    <script src="../js/osl-search.js" data-index="../search.json" defer></script>
+    <script src="../js/theme.js" defer></script>
 
     
 
   </body>
-</html><script>var currentPage = 0
-const lastComponent = window.location.href.split("/").slice(-1).pop()
-
-if (lastComponent && lastComponent.slice(0, 7) == "#blog-p") {
-  const page = parseInt(lastComponent.slice(7))
-  if (page) {
-    currentPage = page - 1
-  }
-}
-
-function scrollToTop() {
-  setTimeout(function () {
-    window.scrollTo(0, 0);
-  }, 100);
-}
-
-const onButtonClick = (ele) => {
-  var current = pagination.getElementsByClassName("active");
-  if (current.length) {
-    current[0].className = current[0].className.replace(
-      " active", ""
-    );
-  }
-  ele.className += " active";
-
-  // Togglg visibility of pages
-  const destPage = parseInt(ele.textContent)
-  var pages = document.getElementsByClassName("page")
-  if (destPage && pages.length) {
-    for (var j = 0; j < pages.length; j++) {
-      const pageId = parseInt(pages[j].id.replace("page", ""))
-      if (pageId != destPage) {
-        // This is not the destination page
-        if (!pages[j].className.includes("blog-hidden")) {
-          pages[j].className += " blog-hidden"
-        }
-      } else {
-        // This is the destination page
-        pages[j].className = pages[j].className.replace(" blog-hidden", "")
-      }
-    }
-    scrollToTop();
-  }
-};
-
-var pagination = document.getElementById("blog-pagination");
-if (pagination) {
-  var links = pagination.getElementsByClassName("page-number");
-  if (links.length) {
-    for (var i = 0; i < links.length; i++) {
-      // Toggle pagination highlight
-      links[i].addEventListener("click", function () {
-        onButtonClick(this);
-      });
-    }
-    links[currentPage].className += " active"
-    onButtonClick(links[currentPage]);
-  }
-}
-</script>
+</html>

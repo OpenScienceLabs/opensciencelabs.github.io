@@ -11,30 +11,32 @@
     <title>Working with Boolean Expressions in Python · Open Science Labs</title>
 
     <meta name="description" content="Boolean logic is a crucial component in many programming tasks, especially
-in searching and querying data. In this tutorial, we'll explore how to use boolean.py,
+in searching and querying data. In this tutorial, we&#39;ll explore how to use boolean.py,
 a Python library, for handling Boolean expressions. 
-We'll apply it to medical symptom data as an illustrative example.
+We&#39;ll apply it to medical symptom data as an illustrative example.
 ">
     <meta name="keywords" content="open science,data science,latam">
-    <meta name="last-modified" content="2026-12-13">
-    <meta name="DC.date.modified" content="2026-12-13">
-    <meta property="og:updated_time" content="2026-12-13T00:00:00Z">
+    
+    <meta name="last-modified" content="2026-04-29">
+    <meta name="DC.date.modified" content="2026-04-29">
+    <meta property="og:updated_time" content="2026-04-29T00:00:00Z">
 
+    
     <meta property="og:locale" content="es">
     <meta property="og:locale:alternate" content="pt">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://opensciencelabs.org/blog/working-with-boolean-expressions-in-python/">
     <meta property="og:title" content="Working with Boolean Expressions in Python">
     <meta property="og:description" content="Boolean logic is a crucial component in many programming tasks, especially
-in searching and querying data. In this tutorial, we'll explore how to use boolean.py,
+in searching and querying data. In this tutorial, we&#39;ll explore how to use boolean.py,
 a Python library, for handling Boolean expressions. 
-We'll apply it to medical symptom data as an illustrative example.
+We&#39;ll apply it to medical symptom data as an illustrative example.
 ">
-    <meta property="og:image" content="/images/thumbnail.png">
+    <meta property="og:image" content="https://opensciencelabs.org/blog/working-with-boolean-expressions-in-python/header.png">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Working with Boolean Expressions in Python">
-    <meta name="twitter:image" content="/images/thumbnail.png">
+    <meta name="twitter:image" content="https://opensciencelabs.org/blog/working-with-boolean-expressions-in-python/header.png">
     <meta name="twitter:creator" content="">
 
     <script type="application/ld+json">
@@ -42,7 +44,7 @@ We'll apply it to medical symptom data as an illustrative example.
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "Working with Boolean Expressions in Python",
-        "dateModified": "2026-12-13T00:00:00Z",
+        "dateModified": "2026-04-29T00:00:00Z",
         "url": "https://opensciencelabs.org/blog/working-with-boolean-expressions-in-python/"
       }
     </script>
@@ -61,32 +63,33 @@ We'll apply it to medical symptom data as an illustrative example.
 
     <link rel="canonical" href="https://opensciencelabs.org/blog/working-with-boolean-expressions-in-python/">
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
-    <link rel="manifest" href="/icons/site.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
+    <link rel="manifest" href="../../icons/site.webmanifest">
 
-    <link rel="alternate" type="application/rss+xml" href="/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_updated.xml" title="Open Science Labs">
+    
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-          crossorigin="anonymous">
+    <link rel="stylesheet" href="../../vendor/bootstrap/dist/css/bootstrap.min.css">
 
     <!-- Icons -->
     <link rel="preconnect" href="https://use.fontawesome.com" crossorigin>
     <link rel="stylesheet" href="https://use.fontawesome.com/aa402b3835.css">
 
     <!-- Your theme CSS (order matters) -->
-    <link rel="stylesheet" href="/css/tokens.css">
-    <link rel="stylesheet" href="/css/base.css">
-    <link rel="stylesheet" href="/css/nav.css">
-    <link rel="stylesheet" href="/css/search.css">
-    <link rel="stylesheet" href="/css/content.css">
-    <link rel="stylesheet" href="/css/code.css">
-    <link rel="stylesheet" href="/css/footer.css">
-    <link rel="stylesheet" href="/css/utilities.css">
-    <link rel="stylesheet" href="/css/blog.css">
+    <link rel="stylesheet" href="../../css/tokens.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/nav.css">
+    <link rel="stylesheet" href="../../css/search.css">
+    <link rel="stylesheet" href="../../css/content.css">
+    <link rel="stylesheet" href="../../css/code.css">
+    <link rel="stylesheet" href="../../css/footer.css">
+    <link rel="stylesheet" href="../../css/utilities.css">
+    <link rel="stylesheet" href="../../css/blog.css">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-213158050-1"></script>
     <script>
@@ -95,8 +98,7 @@ We'll apply it to medical symptom data as an illustrative example.
       gtag("js", new Date); gtag("config", "UA-213158050-1");
     </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <script src="../../vendor/bootstrap/dist/js/bootstrap.bundle.min.js" defer></script>
 
     
     
@@ -137,7 +139,7 @@ We'll apply it to medical symptom data as an illustrative example.
 
           <!-- Brand -->
           <a class="navbar-brand d-flex align-items-center gap-2" href="/" title="Open Science Labs">
-            <img src="/images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
+            <img src="../../images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
           </a>
 
           <!-- Mobile toggler (offcanvas) -->
@@ -156,10 +158,10 @@ We'll apply it to medical symptom data as an illustrative example.
 
                 
                   <!-- Top-level single page -->
-                  <li class="nav-item ">
-                    <a class="nav-link "
+                  <li class="nav-item nav_active">
+                    <a class="nav-link active"
                       href="../"
-                      aria-current="false">
+                      aria-current="page">
                       Blog
                     </a>
                   </li>
@@ -738,7 +740,7 @@ We'll apply it to medical symptom data as an illustrative example.
 
           <!-- Desktop search (RIGHT side) -->
           <form class="d-none d-lg-block ms-lg-auto order-lg-2 position-relative" role="search">
-            <label for="mkdocs-search" class="visually-hidden">Search</label>
+            <label for="osl-search" class="visually-hidden">Search</label>
             <div class="input-group input-group-sm searchbar flex-nowrap">
               <span class="input-group-text bg-transparent border-0 pe-2">
                 <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -746,7 +748,7 @@ We'll apply it to medical symptom data as an illustrative example.
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search"
+              <input id="osl-search"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -776,7 +778,7 @@ We'll apply it to medical symptom data as an illustrative example.
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search-mobile"
+              <input id="osl-search-mobile"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -791,8 +793,8 @@ We'll apply it to medical symptom data as an illustrative example.
                 <!-- Single page -->
                 <div class="accordion-item bg-transparent">
                   <div class="accordion-header">
-                    <a class="nav-link mobile-nav-top "
-                       href="../">Blog</a>
+                    <a class="nav-link mobile-nav-top active"
+                       href="../" aria-current="page">Blog</a>
                   </div>
                 </div>
 
@@ -1158,19 +1160,29 @@ We'll apply it to medical symptom data as an illustrative example.
         <span class="meta_item">
           <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
           <time class="post_date" datetime="2024-01-31">
-            Jan 31, 2024
+            2024-01-31
           </time>
         </span>
         
       </div>
 
       
+        <div class="post_tags">
+          
+            <a href="../#tag=boolean%20expressions" title="boolean expressions" class="post_tag button button_translucent">boolean expressions</a>
+          
+            <a href="../#tag=boolean" title="boolean" class="post_tag button button_translucent">boolean</a>
+          
+            <a href="../#tag=python" title="python" class="post_tag button button_translucent">python</a>
+          
+        </div>
+      
     </div>
 
     
     <figure class="blog-hero__media">
       <img loading="lazy" decoding="async"
-           src="/blog/working-with-boolean-expressions-in-python/header.png"
+           src="header.png"
            alt="Working with Boolean Expressions in Python">
     </figure>
     
@@ -1196,179 +1208,181 @@ We'll apply it to medical symptom data as an illustrative example.
     </aside>
 
     <div class="post_body osl-markdown">
-      <h1 id="working-with-boolean-expressions-in-python">Working with Boolean Expressions in Python<a class="headerlink" href="#working-with-boolean-expressions-in-python" title="Permanent link"> #</a></h1>
+      <h1 id="working-with-boolean-expressions-in-python">Working with Boolean Expressions in Python <a class="heading-permalink" href="#working-with-boolean-expressions-in-python" aria-label="Permalink to Working with Boolean Expressions in Python">#</a></h1>
 <p>Boolean logic is a crucial component in many programming tasks,
 especially in searching and querying data. In this tutorial, we’ll
 explore how to use <code>boolean.py</code>, a Python library, for handling Boolean
 expressions. We’ll apply it to medical symptom data as an illustrative
 example.</p>
-<h2 id="introduction-to-booleanpy">Introduction to <code>boolean.py</code><a class="headerlink" href="#introduction-to-booleanpy" title="Permanent link"> #</a></h2>
+<div id="introduction-to-booleanpy"></div>
+<h2 id="introduction-to-boolean-py">Introduction to <code>boolean.py</code> <a class="heading-permalink" href="#introduction-to-boolean-py" aria-label="Permalink to Introduction to `boolean.py`">#</a></h2>
 <p><code>boolean.py</code> is a Python library for creating, manipulating, and
 evaluating Boolean expressions. It’s particularly useful in scenarios
 where you need to parse and evaluate expressions that represent
 conditions or filters, such as searching for specific symptoms in a
 medical database.</p>
-<h2 id="installation">Installation<a class="headerlink" href="#installation" title="Permanent link"> #</a></h2>
+<h2 id="installation">Installation <a class="heading-permalink" href="#installation" aria-label="Permalink to Installation">#</a></h2>
 <p>First and foremost, you need to have <code>boolean.py</code> installed in your
 Python environment. You can easily install it using pip. Run the
 following command:</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="err">!</span><span class="n">pip</span> <span class="n">install</span> <span class="o">-</span><span class="n">q</span> <span class="n">boolean</span><span class="o">.</span><span class="n">py</span>
-</span></code></pre></div>
-<h2 id="basic-usage">Basic Usage<a class="headerlink" href="#basic-usage" title="Permanent link"> #</a></h2>
+<pre class="highlight"><code><span class="err">!</span><span class="n">pip</span> <span class="n">install</span> <span class="o">-</span><span class="n">q</span> <span class="n">boolean</span><span class="o">.</span><span class="n">py</span>
+</code></pre>
+<h2 id="basic-usage">Basic Usage <a class="heading-permalink" href="#basic-usage" aria-label="Permalink to Basic Usage">#</a></h2>
 <p>We begin with basic Boolean operations, which are the foundation of
 working with this library.</p>
-<h3 id="creating-boolean-variables">Creating Boolean Variables<a class="headerlink" href="#creating-boolean-variables" title="Permanent link"> #</a></h3>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">import</span> <span class="nn">boolean</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="kn">from</span> <span class="nn">boolean.boolean</span> <span class="kn">import</span> <span class="n">BooleanAlgebra</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="c1"># Create a Boolean algebra system</span>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="n">algebra</span> <span class="o">=</span> <span class="n">BooleanAlgebra</span><span class="p">()</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="c1"># Define some symptoms as variables</span>
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="n">fever</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">Symbol</span><span class="p">(</span><span class="s1">&#39;fever&#39;</span><span class="p">)</span>
-</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="n">cough</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">Symbol</span><span class="p">(</span><span class="s1">&#39;cough&#39;</span><span class="p">)</span>
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>
-</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="n">fever</span><span class="p">,</span> <span class="n">cough</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>(Symbol(&#39;fever&#39;), Symbol(&#39;cough&#39;))
-</code></pre></div>
+<h3 id="creating-boolean-variables">Creating Boolean Variables <a class="heading-permalink" href="#creating-boolean-variables" aria-label="Permalink to Creating Boolean Variables">#</a></h3>
+<pre class="highlight"><code><span class="kn">import</span> <span class="nn">boolean</span>
+
+<span class="kn">from</span> <span class="nn">boolean.boolean</span> <span class="kn">import</span> <span class="n">BooleanAlgebra</span>
+
+<span class="c1"># Create a Boolean algebra system</span>
+<span class="n">algebra</span> <span class="o">=</span> <span class="n">BooleanAlgebra</span><span class="p">()</span>
+
+<span class="c1"># Define some symptoms as variables</span>
+<span class="n">fever</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">Symbol</span><span class="p">(</span><span class="s1">&#39;fever&#39;</span><span class="p">)</span>
+<span class="n">cough</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">Symbol</span><span class="p">(</span><span class="s1">&#39;cough&#39;</span><span class="p">)</span>
+
+<span class="n">fever</span><span class="p">,</span> <span class="n">cough</span>
+</code></pre>
+<pre><code>(Symbol('fever'), Symbol('cough'))
+</code></pre>
 <p>In this code, we import <code>BooleanAlgebra</code> from <code>boolean.py</code> and create an
 instance of it. We then define Boolean variables (symbols) for common
 symptoms. These symbols act as the basic units for our Boolean
 expressions.</p>
-<h3 id="basic-boolean-operations">Basic Boolean Operations<a class="headerlink" href="#basic-boolean-operations" title="Permanent link"> #</a></h3>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="c1"># AND operation</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="n">symptoms_and</span> <span class="o">=</span> <span class="n">fever</span> <span class="o">&amp;</span> <span class="n">cough</span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="nb">print</span><span class="p">(</span><span class="n">symptoms_and</span><span class="p">)</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="c1"># OR operation</span>
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="n">symptoms_or</span> <span class="o">=</span> <span class="n">fever</span> <span class="o">|</span> <span class="n">cough</span>
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="nb">print</span><span class="p">(</span><span class="n">symptoms_or</span><span class="p">)</span>
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>
-</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="c1"># NOT operation</span>
-</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="n">no_fever</span> <span class="o">=</span> <span class="o">~</span><span class="n">fever</span>
-</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="nb">print</span><span class="p">(</span><span class="n">no_fever</span><span class="p">)</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>fever&amp;cough
+<h3 id="basic-boolean-operations">Basic Boolean Operations <a class="heading-permalink" href="#basic-boolean-operations" aria-label="Permalink to Basic Boolean Operations">#</a></h3>
+<pre class="highlight"><code><span class="c1"># AND operation</span>
+<span class="n">symptoms_and</span> <span class="o">=</span> <span class="n">fever</span> <span class="o">&amp;</span> <span class="n">cough</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">symptoms_and</span><span class="p">)</span>
+
+<span class="c1"># OR operation</span>
+<span class="n">symptoms_or</span> <span class="o">=</span> <span class="n">fever</span> <span class="o">|</span> <span class="n">cough</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">symptoms_or</span><span class="p">)</span>
+
+<span class="c1"># NOT operation</span>
+<span class="n">no_fever</span> <span class="o">=</span> <span class="o">~</span><span class="n">fever</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">no_fever</span><span class="p">)</span>
+</code></pre>
+<pre><code>fever&amp;cough
 fever|cough
 ~fever
-</code></pre></div>
+</code></pre>
 <p>Here, we demonstrate basic Boolean operations: AND, OR, and NOT. These
 operations are essential in constructing more complex Boolean
 expressions. For example, <code>symptoms_and</code> represents a scenario where a
 patient has both fever and cough.</p>
-<h2 id="advanced-expressions">Advanced Expressions<a class="headerlink" href="#advanced-expressions" title="Permanent link"> #</a></h2>
+<h2 id="advanced-expressions">Advanced Expressions <a class="heading-permalink" href="#advanced-expressions" aria-label="Permalink to Advanced Expressions">#</a></h2>
 <p>Now, let’s create more complex expressions that could simulate queries
 for medical symptoms.</p>
-<h3 id="complex-expressions">Complex Expressions<a class="headerlink" href="#complex-expressions" title="Permanent link"> #</a></h3>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">headache</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">Symbol</span><span class="p">(</span><span class="s1">&#39;headache&#39;</span><span class="p">)</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="n">fatigue</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">Symbol</span><span class="p">(</span><span class="s1">&#39;fatigue&#39;</span><span class="p">)</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="c1"># Complex expression</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="n">complex_symptoms</span> <span class="o">=</span> <span class="p">(</span><span class="n">fever</span> <span class="o">|</span> <span class="n">cough</span><span class="p">)</span> <span class="o">&amp;</span> <span class="o">~</span><span class="n">headache</span> <span class="o">&amp;</span> <span class="n">fatigue</span>
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="nb">print</span><span class="p">(</span><span class="n">complex_symptoms</span><span class="p">)</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>((fever|cough)&amp;~headache)&amp;fatigue
-</code></pre></div>
+<h3 id="complex-expressions">Complex Expressions <a class="heading-permalink" href="#complex-expressions" aria-label="Permalink to Complex Expressions">#</a></h3>
+<pre class="highlight"><code><span class="n">headache</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">Symbol</span><span class="p">(</span><span class="s1">&#39;headache&#39;</span><span class="p">)</span>
+<span class="n">fatigue</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">Symbol</span><span class="p">(</span><span class="s1">&#39;fatigue&#39;</span><span class="p">)</span>
+
+<span class="c1"># Complex expression</span>
+<span class="n">complex_symptoms</span> <span class="o">=</span> <span class="p">(</span><span class="n">fever</span> <span class="o">|</span> <span class="n">cough</span><span class="p">)</span> <span class="o">&amp;</span> <span class="o">~</span><span class="n">headache</span> <span class="o">&amp;</span> <span class="n">fatigue</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">complex_symptoms</span><span class="p">)</span>
+</code></pre>
+<pre><code>((fever|cough)&amp;~headache)&amp;fatigue
+</code></pre>
 <p>This complex expression can represent a more specific medical query. For
 instance, it could be used to find patients who have either fever or
 cough, do not have a headache, but are experiencing fatigue.</p>
-<h3 id="evaluating-expressions">Evaluating Expressions<a class="headerlink" href="#evaluating-expressions" title="Permanent link"> #</a></h3>
+<h3 id="evaluating-expressions">Evaluating Expressions <a class="heading-permalink" href="#evaluating-expressions" aria-label="Permalink to Evaluating Expressions">#</a></h3>
 <p>We can evaluate these expressions with specific values to simulate
 checking a patient’s symptoms against our criteria.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1"># Define truthy and falsy symbols</span>
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="n">true</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">TRUE</span>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="n">false</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">FALSE</span>
-</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>
-</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="c1"># Define complex expression</span>
-</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="n">complex_symptoms</span> <span class="o">=</span> <span class="p">(</span><span class="n">fever</span> <span class="o">|</span> <span class="n">cough</span><span class="p">)</span> <span class="o">&amp;</span> <span class="o">~</span><span class="n">headache</span> <span class="o">&amp;</span> <span class="n">fatigue</span>
-</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>
-</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="c1"># Define a patient&#39;s symptoms using truthy and falsy symbols</span>
-</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="n">patient_symptoms</span> <span class="o">=</span> <span class="p">{</span><span class="n">fever</span><span class="p">:</span> <span class="n">true</span><span class="p">,</span> <span class="n">cough</span><span class="p">:</span> <span class="n">false</span><span class="p">,</span> <span class="n">headache</span><span class="p">:</span> <span class="n">false</span><span class="p">,</span> <span class="n">fatigue</span><span class="p">:</span> <span class="n">true</span><span class="p">}</span>
-</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>
-</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="c1"># Substitute symbols in the expression with the corresponding patient symptoms</span>
-</span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="n">substituted_expression</span> <span class="o">=</span> <span class="n">complex_symptoms</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">patient_symptoms</span><span class="p">)</span>
-</span><span id="__span-4-13"><a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a>
-</span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="c1"># Evaluate the expression</span>
-</span><span id="__span-4-15"><a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a><span class="c1"># The expression itself is the result since boolean.py does not evaluate to Python booleans</span>
-</span><span id="__span-4-16"><a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a><span class="n">result</span> <span class="o">=</span> <span class="n">substituted_expression</span>
-</span><span id="__span-4-17"><a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a>
-</span><span id="__span-4-18"><a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Does the patient match the criteria?&quot;</span><span class="p">,</span> <span class="n">result</span><span class="p">,</span> <span class="s2">&quot;=&quot;</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">simplify</span><span class="p">()</span> <span class="o">==</span> <span class="n">true</span><span class="p">)</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>Does the patient match the criteria? (((1)|(0))&amp;(~(0)))&amp;(1) = True
-</code></pre></div>
+<pre class="highlight"><code><span class="c1"># Define truthy and falsy symbols</span>
+<span class="n">true</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">TRUE</span>
+<span class="n">false</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">FALSE</span>
+
+<span class="c1"># Define complex expression</span>
+<span class="n">complex_symptoms</span> <span class="o">=</span> <span class="p">(</span><span class="n">fever</span> <span class="o">|</span> <span class="n">cough</span><span class="p">)</span> <span class="o">&amp;</span> <span class="o">~</span><span class="n">headache</span> <span class="o">&amp;</span> <span class="n">fatigue</span>
+
+<span class="c1"># Define a patient&#39;s symptoms using truthy and falsy symbols</span>
+<span class="n">patient_symptoms</span> <span class="o">=</span> <span class="p">{</span><span class="n">fever</span><span class="p">:</span> <span class="n">true</span><span class="p">,</span> <span class="n">cough</span><span class="p">:</span> <span class="n">false</span><span class="p">,</span> <span class="n">headache</span><span class="p">:</span> <span class="n">false</span><span class="p">,</span> <span class="n">fatigue</span><span class="p">:</span> <span class="n">true</span><span class="p">}</span>
+
+<span class="c1"># Substitute symbols in the expression with the corresponding patient symptoms</span>
+<span class="n">substituted_expression</span> <span class="o">=</span> <span class="n">complex_symptoms</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">patient_symptoms</span><span class="p">)</span>
+
+<span class="c1"># Evaluate the expression</span>
+<span class="c1"># The expression itself is the result since boolean.py does not evaluate to Python booleans</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">substituted_expression</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Does the patient match the criteria?&quot;</span><span class="p">,</span> <span class="n">result</span><span class="p">,</span> <span class="s2">&quot;=&quot;</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">simplify</span><span class="p">()</span> <span class="o">==</span> <span class="n">true</span><span class="p">)</span>
+</code></pre>
+<pre><code>Does the patient match the criteria? (((1)|(0))&amp;(~(0)))&amp;(1) = True
+</code></pre>
 <p>In this example, we demonstrate how to evaluate a Boolean expression
 against a set of patient symptoms. We use <code>.subs()</code> to replace each
 symbol in our expression with the corresponding value (symptom presence)
 from <code>patient_symptoms</code>. The <code>.simplify()</code> method then evaluates this
 substituted expression to a Boolean value, indicating whether the
 patient’s symptoms match our query criteria.</p>
-<h2 id="parsing-expressions-from-strings">Parsing Expressions from Strings<a class="headerlink" href="#parsing-expressions-from-strings" title="Permanent link"> #</a></h2>
+<h2 id="parsing-expressions-from-strings">Parsing Expressions from Strings <a class="heading-permalink" href="#parsing-expressions-from-strings" aria-label="Permalink to Parsing Expressions from Strings">#</a></h2>
 <p>Lastly, we explore parsing Boolean expressions from strings, a powerful
 feature for dynamic expression construction.</p>
-<h3 id="parsing-example">Parsing Example<a class="headerlink" href="#parsing-example" title="Permanent link"> #</a></h3>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">expression_string</span> <span class="o">=</span> <span class="s2">&quot;(fever | cough) &amp; ~headache &amp; fatigue&quot;</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="c1"># Parse the expression from string</span>
-</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="n">parsed_expression</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">parse</span><span class="p">(</span><span class="n">expression_string</span><span class="p">)</span>
-</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>
-</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="c1"># Display the parsed expression</span>
-</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;parsed expression:&quot;</span><span class="p">,</span> <span class="n">parsed_expression</span><span class="p">)</span>
-</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a>
-</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="c1"># Evaluate with the same patient symptoms</span>
-</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="n">result</span> <span class="o">=</span> <span class="n">parsed_expression</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">patient_symptoms</span><span class="p">)</span>
-</span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Does the patient match the criteria? </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">simplify</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">true</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>parsed expression: (fever|cough)&amp;~headache&amp;fatigue
+<h3 id="parsing-example">Parsing Example <a class="heading-permalink" href="#parsing-example" aria-label="Permalink to Parsing Example">#</a></h3>
+<pre class="highlight"><code><span class="n">expression_string</span> <span class="o">=</span> <span class="s2">&quot;(fever | cough) &amp; ~headache &amp; fatigue&quot;</span>
+
+<span class="c1"># Parse the expression from string</span>
+<span class="n">parsed_expression</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">parse</span><span class="p">(</span><span class="n">expression_string</span><span class="p">)</span>
+
+<span class="c1"># Display the parsed expression</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;parsed expression:&quot;</span><span class="p">,</span> <span class="n">parsed_expression</span><span class="p">)</span>
+
+<span class="c1"># Evaluate with the same patient symptoms</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">parsed_expression</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">patient_symptoms</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Does the patient match the criteria? </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">simplify</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">true</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</code></pre>
+<pre><code>parsed expression: (fever|cough)&amp;~headache&amp;fatigue
 Does the patient match the criteria? True
-</code></pre></div>
+</code></pre>
 <p>Parsing expressions from strings is extremely useful when you need to
 construct Boolean expressions dynamically, such as from user inputs or
 configuration files. In this example, we parse a string representing a
 Boolean expression and then evaluate it as before.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">expression_string</span> <span class="o">=</span> <span class="s1">&#39;(fever | &quot;blood cough&quot;) &amp; ~headache &amp; fatigue&#39;</span>
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>
-</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="c1"># Parse the expression from string</span>
-</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="k">try</span><span class="p">:</span>
-</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>    <span class="n">parsed_expression</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">parse</span><span class="p">(</span><span class="n">expression_string</span><span class="p">)</span>
-</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="k">except</span> <span class="n">boolean</span><span class="o">.</span><span class="n">ParseError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
-</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;[EE]&quot;</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">e</span><span class="p">))</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>[EE] Unknown token for token: &quot;&quot;&quot; at position: 9
-</code></pre></div>
+<pre class="highlight"><code><span class="n">expression_string</span> <span class="o">=</span> <span class="s1">&#39;(fever | &quot;blood cough&quot;) &amp; ~headache &amp; fatigue&#39;</span>
+
+<span class="c1"># Parse the expression from string</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">parsed_expression</span> <span class="o">=</span> <span class="n">algebra</span><span class="o">.</span><span class="n">parse</span><span class="p">(</span><span class="n">expression_string</span><span class="p">)</span>
+<span class="k">except</span> <span class="n">boolean</span><span class="o">.</span><span class="n">ParseError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;[EE]&quot;</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">e</span><span class="p">))</span>
+</code></pre>
+<pre><code>[EE] Unknown token for token: &quot;&quot;&quot; at position: 9
+</code></pre>
 <p>The string parser doesn’t work with complex strings directly, but
 creating a manual symbol for the disease works fine.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="n">blood_cough</span> <span class="o">=</span> <span class="n">boolean</span><span class="o">.</span><span class="n">Symbol</span><span class="p">(</span><span class="s2">&quot;blood cough&quot;</span><span class="p">)</span>
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>
-</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="n">chest_infection</span> <span class="o">=</span> <span class="n">blood_cough</span> <span class="o">&amp;</span> <span class="n">fever</span>
-</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>
-</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;=&quot;</span> <span class="o">*</span> <span class="mi">80</span><span class="p">)</span>
-</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;patient without fever&quot;</span><span class="p">)</span>
-</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="n">chest_infection_patient_symptoms</span> <span class="o">=</span> <span class="p">{</span><span class="n">blood_cough</span><span class="p">:</span> <span class="n">true</span><span class="p">,</span> <span class="n">fever</span><span class="p">:</span> <span class="n">false</span><span class="p">}</span>
-</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="n">result</span> <span class="o">=</span> <span class="n">chest_infection</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">chest_infection_patient_symptoms</span><span class="p">)</span>
-</span><span id="__span-7-9"><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Does the patient match the criteria? </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">simplify</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">true</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-</span><span id="__span-7-10"><a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a>
-</span><span id="__span-7-11"><a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;=&quot;</span> <span class="o">*</span> <span class="mi">80</span><span class="p">)</span>
-</span><span id="__span-7-12"><a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;patient with all symptoms&quot;</span><span class="p">)</span>
-</span><span id="__span-7-13"><a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a><span class="n">chest_infection_patient_symptoms</span> <span class="o">=</span> <span class="p">{</span><span class="n">blood_cough</span><span class="p">:</span> <span class="n">true</span><span class="p">,</span> <span class="n">fever</span><span class="p">:</span> <span class="n">true</span><span class="p">}</span>
-</span><span id="__span-7-14"><a id="__codelineno-7-14" name="__codelineno-7-14" href="#__codelineno-7-14"></a><span class="n">result</span> <span class="o">=</span> <span class="n">chest_infection</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">chest_infection_patient_symptoms</span><span class="p">)</span>
-</span><span id="__span-7-15"><a id="__codelineno-7-15" name="__codelineno-7-15" href="#__codelineno-7-15"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Does the patient match the criteria? </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">simplify</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">true</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-</span></code></pre></div>
-<div class="language-text highlight"><pre><span></span><code>================================================================================
+<pre class="highlight"><code><span class="n">blood_cough</span> <span class="o">=</span> <span class="n">boolean</span><span class="o">.</span><span class="n">Symbol</span><span class="p">(</span><span class="s2">&quot;blood cough&quot;</span><span class="p">)</span>
+
+<span class="n">chest_infection</span> <span class="o">=</span> <span class="n">blood_cough</span> <span class="o">&amp;</span> <span class="n">fever</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;=&quot;</span> <span class="o">*</span> <span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;patient without fever&quot;</span><span class="p">)</span>
+<span class="n">chest_infection_patient_symptoms</span> <span class="o">=</span> <span class="p">{</span><span class="n">blood_cough</span><span class="p">:</span> <span class="n">true</span><span class="p">,</span> <span class="n">fever</span><span class="p">:</span> <span class="n">false</span><span class="p">}</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">chest_infection</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">chest_infection_patient_symptoms</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Does the patient match the criteria? </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">simplify</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">true</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;=&quot;</span> <span class="o">*</span> <span class="mi">80</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;patient with all symptoms&quot;</span><span class="p">)</span>
+<span class="n">chest_infection_patient_symptoms</span> <span class="o">=</span> <span class="p">{</span><span class="n">blood_cough</span><span class="p">:</span> <span class="n">true</span><span class="p">,</span> <span class="n">fever</span><span class="p">:</span> <span class="n">true</span><span class="p">}</span>
+<span class="n">result</span> <span class="o">=</span> <span class="n">chest_infection</span><span class="o">.</span><span class="n">subs</span><span class="p">(</span><span class="n">chest_infection_patient_symptoms</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Does the patient match the criteria? </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">simplify</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">true</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</code></pre>
+<pre><code>================================================================================
 patient without fever
 Does the patient match the criteria? False
 ================================================================================
 patient with all symptoms
 Does the patient match the criteria? True
-</code></pre></div>
-<h2 id="conclusion">Conclusion<a class="headerlink" href="#conclusion" title="Permanent link"> #</a></h2>
+</code></pre>
+<h2 id="conclusion">Conclusion <a class="heading-permalink" href="#conclusion" aria-label="Permalink to Conclusion">#</a></h2>
 <p>Throughout this tutorial, we have explored how to use <code>boolean.py</code> for
 handling and evaluating Boolean expressions in Python. By starting from
 basic operations and moving to parsing expressions from strings, we’ve
 covered a range of functionalities provided by this library. While we
 focused on a medical context, the principles and methods are broadly
 applicable across different domains.</p>
+
     </div>
   </div>
 </article>
@@ -1377,8 +1391,10 @@ applicable across different domains.</p>
           <div class="mt-4">
             <small class="badge-updated">
               
-                Last update: <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2026-04-29</span>
+                Last update: 2026-04-29
               
+              
+                &nbsp;•&nbsp;Created: 2024-01-31
               
             </small>
           </div>
@@ -1465,7 +1481,7 @@ applicable across different domains.</p>
       <div class="container-xxl">
         <div class="footer_inner">
           <div class="d-flex align-items-center gap-3">
-            <img src="/icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
+            <img src="../../icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
             <div class="d-flex align-items-center gap-3">
               <a href="https://github.com/OpenScienceLabs" target="_blank" aria-label="GitHub">
                 <svg class="icon"><use xlink:href="#github"/></svg>
@@ -1515,17 +1531,17 @@ applicable across different domains.</p>
     </footer>
 
     <!-- Lunr core -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr@2.3.9/lunr.min.js" defer></script>
+    <script src="../../vendor/lunr/lunr.js" defer></script>
 
     <!-- OPTIONAL: language support (Spanish/Portuguese); keep only what you need -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.stemmer.support.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.es.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.pt.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.multi.min.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.stemmer.support.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.es.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.pt.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.multi.js" defer></script>
 
     <!-- Your search UI/logic (must come after Lunr) -->
-    <script src="/js/osl-search.js" defer></script>
-    <script src="/js/theme.js" defer></script>
+    <script src="../../js/osl-search.js" data-index="../../search.json" defer></script>
+    <script src="../../js/theme.js" defer></script>
 
     
 

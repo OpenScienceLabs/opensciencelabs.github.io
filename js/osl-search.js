@@ -1,30 +1,14 @@
-/* OSL Search – minimal Lunr typeahead for MkDocs
-   - Requires lunr.min.js (and optional lunr-languages) loaded BEFORE this file.
-   - Exposes window.initSearch(inputEl) so theme.js can initialize both desktop & mobile fields.
-*/
-
+/* Local typeahead for the DoukiMD search index. */
 (function () {
   'use strict';
 
-  const INDEX_URL = '/search/search_index.json';
+  const INDEX_URL = new URL(document.currentScript.dataset.index, document.baseURI);
+  const BASE = new URL('./', INDEX_URL);
   const MAX_RESULTS = 8;
   const MIN_QUERY_LEN = 2;
-
-  // Internal state (built once)
-  let _docs = null;           // array of { title, text, location }
-  let _byRef = null;          // Map(location -> doc)
-  let _idx = null;            // lunr.Index
-  let _building = null;       // build promise (avoid duplicate builds)
-
-  // --- Utilities -----------------------------------------------------------
-
-  function toAbsolute(href) {
-    if (!href) return href;
-    // keep full URLs as-is
-    if (/^([a-z]+:)?\/\//i.test(href)) return href;
-    // force site-rooted path
-    return '/' + href.replace(/^\/+/, '');
-  }
+  let pending;
+  const fold = value => value.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
+  const tokenize = value => fold(value).match(/[\p{L}\p{N}_]+/gu) || [];
 
   function injectBaseStylesOnce() {
     if (document.getElementById('osl-search-styles')) return;
@@ -73,8 +57,8 @@
       .osl-search-mark { background: rgba(255, 208, 0, .35); border-radius: .2rem; }
 
       /* Added outline and keyboard focus enhancements */
-      #mkdocs-search,
-      #mkdocs-search-mobile {
+      #osl-search,
+      #osl-search-mobile {
         outline: 1px solid #e0e0e0;
         outline-offset: 2px;
         transition: all 0.2s ease;
@@ -82,13 +66,13 @@
         border-radius: 6px;
       }
 
-      #mkdocs-search:hover,
-      #mkdocs-search-mobile:hover {
+      #osl-search:hover,
+      #osl-search-mobile:hover {
         border-color: var(--md-primary-fg-color, #1976d2);
       }
 
-      #mkdocs-search:focus,
-      #mkdocs-search-mobile:focus {
+      #osl-search:focus,
+      #osl-search-mobile:focus {
         outline: 2px solid var(--md-primary-fg-color, #1976d2);
         border-color: var(--md-primary-fg-color, #1976d2);
         box-shadow: 0 0 0 4px var(--md-primary-fg-color-transparent, rgba(25, 118, 210, 0.1));
@@ -129,138 +113,65 @@
     document.head.appendChild(style);
   }
 
-  async function ensureLunrReady() {
-    if (window.lunr) return;
-    await new Promise((resolve) => {
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', resolve, { once: true });
-      } else {
-        setTimeout(resolve, 0);
+  async function buildIndex() {
+    const response = await fetch(INDEX_URL, { credentials: 'same-origin' });
+    if (!response.ok) throw new Error('Search index unavailable');
+    const records = await response.json();
+    const docs = records.map(({ schema_version, title, text, url }) => {
+      if (schema_version !== 1 || ![title, text, url].every(v => typeof v === 'string') ||
+          !url || /^(?:\/|[a-z][a-z\d+.-]*:)|[\\\s]|%2f|%5c/i.test(url)) {
+        throw new Error('Invalid search record');
       }
+      const target = new URL(url, BASE);
+      if (target.origin !== BASE.origin || !target.pathname.startsWith(BASE.pathname)) {
+        throw new Error('Invalid search destination');
+      }
+      return { title, text, href: target.href };
     });
-    if (!window.lunr) throw new Error('Lunr failed to load');
-  }
-
-  async function fetchIndexJSON() {
-    const res = await fetch(INDEX_URL, { credentials: 'same-origin' });
-    if (!res.ok) throw new Error(`Failed to fetch ${INDEX_URL}: ${res.status}`);
-    const json = await res.json();
-    // MkDocs "search" plugin typically returns { docs: [...] }
-    return Array.isArray(json) ? json : json.docs || [];
-  }
-
-  function normalizeDocs(arr) {
-    return arr.map((d) => ({
-      title: d.title || '',
-      text: d.text || '',
-      location: d.location || '',
-    }));
-  }
-
-  function buildSnippet(text, rawQuery) {
-    if (!text) return '';
-    const q = (rawQuery || '').trim();
-    const MAX = 160;
-    if (!q) return text.slice(0, MAX) + (text.length > MAX ? '…' : '');
-
-    // find first occurrence of any term (basic, case-insensitive)
-    const terms = q.split(/\s+/).filter(Boolean);
-    let hit = -1,
-      termUsed = '';
-    for (const t of terms) {
-      const idx = text.toLowerCase().indexOf(t.toLowerCase());
-      if (idx !== -1 && (hit === -1 || idx < hit)) {
-        hit = idx;
-        termUsed = t;
-      }
-    }
-    if (hit === -1) {
-      return text.slice(0, MAX) + (text.length > MAX ? '…' : '');
-    }
-    const start = Math.max(0, hit - 40);
-    const end = Math.min(text.length, hit + 120);
-    let snip =
-      (start > 0 ? '…' : '') +
-      text.slice(start, end) +
-      (end < text.length ? '…' : '');
-
-    // simple highlight for all terms
-    terms.forEach((t) => {
-      if (!t) return;
-      const re = new RegExp(`(${escapeRegExp(t)})`, 'ig');
-      snip = snip.replace(re, '<span class="osl-search-mark">$1</span>');
+    const index = lunr(function () {
+      this.use(lunr.multiLanguage('en', 'es', 'pt'));
+      this.ref('id');
+      this.field('title', { boost: 10 });
+      this.field('text');
+      docs.forEach(({title, text}, id) => this.add({
+        id: String(id), title: tokenize(title).join(' '), text: tokenize(text).join(' ')
+      }));
     });
-    return snip;
+    return { docs, index };
   }
 
-  function escapeRegExp(s) {
-    return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  }
-
-  async function ensureIndex() {
-    if (_idx) return _idx;
-    if (_building) return _building;
-
-    _building = (async () => {
-      await ensureLunrReady();
-
-      const raw = await fetchIndexJSON();
-      _docs = normalizeDocs(raw);
-      _byRef = new Map(_docs.map((d) => [d.location, d]));
-
-      // Build index
-      const hasMulti = typeof lunr.multiLanguage === 'function';
-      _idx = lunr(function () {
-        if (hasMulti) {
-          // Adjust languages if you only need some of them
-          this.use(lunr.multiLanguage('en', 'es', 'pt'));
-        }
-        this.ref('location');
-        this.field('title', { boost: 10 });
-        this.field('text');
-
-        _docs.forEach((doc) => this.add(doc));
-      });
-
-      return _idx;
-    })();
-
-    try {
-      return await _building;
-    } finally {
-      _building = null;
+  async function search(query) {
+    // Required terms must exclude the same stop words as the local index.
+    const filters = [lunr.stopWordFilter, lunr.es.stopWordFilter, lunr.pt.stopWordFilter];
+    const words = new Set(tokenize(query).filter(word => filters.every(filter => filter(word))));
+    if (!words.size) return [];
+    if (!pending) pending = buildIndex().catch(error => {
+      pending = null;
+      throw error;
+    });
+    const { index, docs } = await pending;
+    const hits = index.query(q => {
+      for (const term of words) q.term(term, { presence: lunr.Query.presence.REQUIRED });
+    });
+    const pages = new Set();
+    const matches = [];
+    for (const {ref} of hits) {
+      const doc = docs[ref];
+      const page = doc.href.split('#')[0];
+      if (pages.has(page)) continue;
+      pages.add(page);
+      matches.push(doc);
+      if (matches.length === MAX_RESULTS) break;
     }
+    return matches;
   }
 
-  function search(query) {
-    if (!_idx) return [];
-    if (!query || query.trim().length < MIN_QUERY_LEN) return [];
-    // Keep it simple; allow prefix matches
-    let q = query.trim();
-    // Improve small queries a bit: foo -> foo*
-    if (!/[~^*]/.test(q))
-      q = q
-        .split(/\s+/)
-        .map((t) => t + '*')
-        .join(' ');
-    let hits = [];
-    try {
-      hits = _idx.search(q);
-    } catch (e) {
-      // fallback: plain search without wildcard if syntax error
-      try {
-        hits = _idx.search(query);
-      } catch (_e) {
-        hits = [];
-      }
-    }
-    return hits
-      .slice(0, MAX_RESULTS)
-      .map((h) => {
-        const doc = _byRef.get(h.ref);
-        return doc ? { doc, score: h.score } : null;
-      })
-      .filter(Boolean);
+  function snippet(text, query) {
+    const match = tokenize(query).map(word => text.toLowerCase().indexOf(word))
+      .find(offset => offset >= 0);
+    const start = Math.max(0, (match || 0) - 40);
+    return (start ? '…' : '') + text.slice(start, start + 160) +
+      (text.length > start + 160 ? '…' : '');
   }
 
   // --- UI (panel) ---------------------------------------------------------
@@ -278,14 +189,14 @@
     const r = inputEl.getBoundingClientRect();
     const scrollY = window.scrollY || document.documentElement.scrollTop;
     const scrollX = window.scrollX || document.documentElement.scrollLeft;
-    const width = Math.min(Math.max(r.width, 320), 560);
-    panel.style.left = `${r.left + scrollX}px`;
+    const width = Math.min(Math.max(r.width, 320), 560, innerWidth - 24);
+    panel.style.left = `${Math.min(r.left, innerWidth - width - 12) + scrollX}px`;
     panel.style.top = `${r.bottom + scrollY + 6}px`;
     panel.style.width = `${width}px`;
   }
 
   function renderResults(panel, items, rawQuery) {
-    panel.innerHTML = '';
+    panel.replaceChildren();
     if (!items.length) {
       const empty = document.createElement('div');
       empty.className = 'osl-search-empty';
@@ -296,18 +207,20 @@
       panel.appendChild(empty);
       return;
     }
-    items.forEach(({ doc }, idx) => {
+    items.forEach((doc, idx) => {
       const a = document.createElement('a');
       a.className = 'osl-search-item';
-      a.href = toAbsolute(doc.location);
+      a.href = doc.href;
+      a.id = panel.id + '-' + idx;
+      a.setAttribute('role', 'option');
 
       const title = document.createElement('div');
       title.className = 'osl-search-title';
-      title.innerHTML = doc.title || '(untitled)';
+      title.textContent = doc.title || '(untitled)';
 
       const snip = document.createElement('p');
       snip.className = 'osl-search-snippet';
-      snip.innerHTML = buildSnippet(doc.text || '', rawQuery);
+      snip.textContent = snippet(doc.text, rawQuery);
 
       a.appendChild(title);
       a.appendChild(snip);
@@ -319,9 +232,11 @@
   function activateItem(panel, nextIndex) {
     const items = Array.from(panel.querySelectorAll('.osl-search-item'));
     if (!items.length) return -1;
-    items.forEach((el) => el.classList.remove('is-active'));
+    items.forEach(el => { el.classList.remove('is-active'); el.setAttribute('aria-selected', 'false'); });
     const idx = Math.max(0, Math.min(nextIndex, items.length - 1));
     items[idx].classList.add('is-active');
+    items[idx].setAttribute('aria-selected', 'true');
+    document.getElementById(panel.id.slice(0, -8)).setAttribute('aria-activedescendant', items[idx].id);
     items[idx].scrollIntoView({ block: 'nearest' });
     return idx;
   }
@@ -338,11 +253,6 @@
     if (active) window.location.assign(active.href);
   }
 
-  function closePanel(panel) {
-    panel.style.display = 'none';
-    panel.innerHTML = '';
-  }
-
   // --- Per-input wiring ----------------------------------------------------
 
   function wireInput(inputEl) {
@@ -356,8 +266,10 @@
 
     injectBaseStylesOnce();
     const panel = mkPanel();
-    let lastQuery = '';
-    let lastActive = -1;
+    panel.id = inputEl.id + '-results';
+    inputEl.setAttribute('aria-controls', panel.id);
+    inputEl.form.addEventListener('submit', event => event.preventDefault());
+    let generation = 0;
 
     function openPanel() {
       positionPanel(panel, inputEl);
@@ -370,32 +282,35 @@
     }
 
     function closePanel(panel) {
+      inputEl.removeAttribute('aria-activedescendant');
+      generation++;
+      clearTimeout(t);
       panel.style.display = 'none';
-      panel.innerHTML = '';
+      panel.replaceChildren();
       inputEl.setAttribute('aria-expanded', 'false');
     }
     // Debounce to keep it snappy
     let t = null;
     function onInput() {
+      const current = ++generation;
+      inputEl.removeAttribute("aria-activedescendant");
+      panel.replaceChildren();
       clearTimeout(t);
       t = setTimeout(async () => {
         const q = inputEl.value || '';
-        lastQuery = q;
         if (q.trim().length < MIN_QUERY_LEN) {
-          renderResults(panel, [], q);
-          openPanel();
-          lastActive = activateItem(panel, -1);
+          closePanel(panel);
           return;
         }
         try {
-          await ensureIndex();
-          const items = search(q);
+          const items = await search(q);
+          if (current !== generation) return;
           renderResults(panel, items, q);
           openPanel();
-          lastActive = activateItem(panel, 0);
+          activateItem(panel, 0);
         } catch (e) {
-          console.warn('[OSL Search] failed:', e);
-          renderResults(panel, [], q);
+          if (current !== generation) return;
+          panel.textContent = 'Search unavailable. Type to retry.';
           openPanel();
         }
       }, 120);
@@ -411,11 +326,11 @@
       switch (e.key) {
         case 'ArrowDown':
           e.preventDefault();
-          lastActive = activateItem(panel, currentActiveIndex(panel) + 1);
+          activateItem(panel, currentActiveIndex(panel) + 1);
           break;
         case 'ArrowUp':
           e.preventDefault();
-          lastActive = activateItem(panel, currentActiveIndex(panel) - 1);
+          activateItem(panel, currentActiveIndex(panel) - 1);
           break;
         case 'Enter':
           // If the panel is open and we have results, navigate the active item
@@ -429,16 +344,14 @@
           }
           break;
         case 'Escape':
+          if (panel.style.display !== "none") e.stopPropagation();
           closePanel(panel);
           break;
       }
     }
 
     function onFocus() {
-      if ((inputEl.value || '').trim().length >= 0) {
-        updatePosition();
-        panel.style.display = 'block';
-      }
+      if (inputEl.value.trim().length >= MIN_QUERY_LEN) onInput();
     }
 
     function onBlur(e) {
@@ -490,8 +403,8 @@
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
         const searchInput =
-          document.getElementById('mkdocs-search') ||
-          document.getElementById('mkdocs-search-mobile');
+          Array.from(document.querySelectorAll('#osl-search, #osl-search-mobile'))
+            .find(input => input.getClientRects().length);
         if (searchInput) {
           searchInput.focus();
         }
@@ -499,16 +412,10 @@
     });
   }
 
-  // Public initializer (used by theme.js)
-  window.initSearch = function (inputEl) {
-    if (!inputEl) return;
-    wireInput(inputEl);
-  };
-
   // Optional: auto-wire known fields if present
   document.addEventListener('DOMContentLoaded', () => {
-    const desktop = document.getElementById('mkdocs-search');
-    const mobile = document.getElementById('mkdocs-search-mobile');
+    const desktop = document.getElementById('osl-search');
+    const mobile = document.getElementById('osl-search-mobile');
 
     if (desktop) {
       // Wrap search input in container

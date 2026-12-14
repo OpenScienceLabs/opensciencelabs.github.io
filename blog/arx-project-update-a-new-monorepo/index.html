@@ -12,21 +12,23 @@
 
     <meta name="description" content="Arx is evolving into a broader language ecosystem for data-oriented computing. Recent updates include the new monorepo for ASTx, IRx, and Arx, early tooling like ArxPM, VS Code syntax highlighting, Douki docstring support, and an  experimental Jupyter kernel. The language itself is also growing with features  such as typed functions, classes, templates, collections, dataframes, and  compiler/runtime improvements.">
     <meta name="keywords" content="open science,data science,latam">
-    <meta name="last-modified" content="2026-12-13">
-    <meta name="DC.date.modified" content="2026-12-13">
-    <meta property="og:updated_time" content="2026-12-13T00:00:00Z">
+    
+    <meta name="last-modified" content="2026-04-30">
+    <meta name="DC.date.modified" content="2026-04-30">
+    <meta property="og:updated_time" content="2026-04-30T00:00:00Z">
 
+    
     <meta property="og:locale" content="es">
     <meta property="og:locale:alternate" content="pt">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://opensciencelabs.org/blog/arx-project-update-a-new-monorepo/">
     <meta property="og:title" content="Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem">
     <meta property="og:description" content="Arx is evolving into a broader language ecosystem for data-oriented computing. Recent updates include the new monorepo for ASTx, IRx, and Arx, early tooling like ArxPM, VS Code syntax highlighting, Douki docstring support, and an  experimental Jupyter kernel. The language itself is also growing with features  such as typed functions, classes, templates, collections, dataframes, and  compiler/runtime improvements.">
-    <meta property="og:image" content="/images/thumbnail.png">
+    <meta property="og:image" content="https://opensciencelabs.org/blog/arx-project-update-a-new-monorepo/header.png">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem">
-    <meta name="twitter:image" content="/images/thumbnail.png">
+    <meta name="twitter:image" content="https://opensciencelabs.org/blog/arx-project-update-a-new-monorepo/header.png">
     <meta name="twitter:creator" content="">
 
     <script type="application/ld+json">
@@ -34,7 +36,7 @@
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem",
-        "dateModified": "2026-12-13T00:00:00Z",
+        "dateModified": "2026-04-30T00:00:00Z",
         "url": "https://opensciencelabs.org/blog/arx-project-update-a-new-monorepo/"
       }
     </script>
@@ -53,32 +55,33 @@
 
     <link rel="canonical" href="https://opensciencelabs.org/blog/arx-project-update-a-new-monorepo/">
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
-    <link rel="manifest" href="/icons/site.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
+    <link rel="manifest" href="../../icons/site.webmanifest">
 
-    <link rel="alternate" type="application/rss+xml" href="/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_created.xml" title="Open Science Labs">
+    
+    <link rel="alternate" type="application/rss+xml" href="https://opensciencelabs.org/feed_rss_updated.xml" title="Open Science Labs">
+    
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-          crossorigin="anonymous">
+    <link rel="stylesheet" href="../../vendor/bootstrap/dist/css/bootstrap.min.css">
 
     <!-- Icons -->
     <link rel="preconnect" href="https://use.fontawesome.com" crossorigin>
     <link rel="stylesheet" href="https://use.fontawesome.com/aa402b3835.css">
 
     <!-- Your theme CSS (order matters) -->
-    <link rel="stylesheet" href="/css/tokens.css">
-    <link rel="stylesheet" href="/css/base.css">
-    <link rel="stylesheet" href="/css/nav.css">
-    <link rel="stylesheet" href="/css/search.css">
-    <link rel="stylesheet" href="/css/content.css">
-    <link rel="stylesheet" href="/css/code.css">
-    <link rel="stylesheet" href="/css/footer.css">
-    <link rel="stylesheet" href="/css/utilities.css">
-    <link rel="stylesheet" href="/css/blog.css">
+    <link rel="stylesheet" href="../../css/tokens.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/nav.css">
+    <link rel="stylesheet" href="../../css/search.css">
+    <link rel="stylesheet" href="../../css/content.css">
+    <link rel="stylesheet" href="../../css/code.css">
+    <link rel="stylesheet" href="../../css/footer.css">
+    <link rel="stylesheet" href="../../css/utilities.css">
+    <link rel="stylesheet" href="../../css/blog.css">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-213158050-1"></script>
     <script>
@@ -87,8 +90,7 @@
       gtag("js", new Date); gtag("config", "UA-213158050-1");
     </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <script src="../../vendor/bootstrap/dist/js/bootstrap.bundle.min.js" defer></script>
 
     
     
@@ -129,7 +131,7 @@
 
           <!-- Brand -->
           <a class="navbar-brand d-flex align-items-center gap-2" href="/" title="Open Science Labs">
-            <img src="/images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
+            <img src="../../images/logos/osl-color-horizontal.png" class="logo" alt="Open Science Labs">
           </a>
 
           <!-- Mobile toggler (offcanvas) -->
@@ -148,10 +150,10 @@
 
                 
                   <!-- Top-level single page -->
-                  <li class="nav-item ">
-                    <a class="nav-link "
+                  <li class="nav-item nav_active">
+                    <a class="nav-link active"
                       href="../"
-                      aria-current="false">
+                      aria-current="page">
                       Blog
                     </a>
                   </li>
@@ -730,7 +732,7 @@
 
           <!-- Desktop search (RIGHT side) -->
           <form class="d-none d-lg-block ms-lg-auto order-lg-2 position-relative" role="search">
-            <label for="mkdocs-search" class="visually-hidden">Search</label>
+            <label for="osl-search" class="visually-hidden">Search</label>
             <div class="input-group input-group-sm searchbar flex-nowrap">
               <span class="input-group-text bg-transparent border-0 pe-2">
                 <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -738,7 +740,7 @@
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search"
+              <input id="osl-search"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -768,7 +770,7 @@
                   <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
               </span>
-              <input id="mkdocs-search-mobile"
+              <input id="osl-search-mobile"
                     type="search"
                     class="form-control border-0 bg-transparent"
                     placeholder="Search…"
@@ -783,8 +785,8 @@
                 <!-- Single page -->
                 <div class="accordion-item bg-transparent">
                   <div class="accordion-header">
-                    <a class="nav-link mobile-nav-top "
-                       href="../">Blog</a>
+                    <a class="nav-link mobile-nav-top active"
+                       href="../" aria-current="page">Blog</a>
                   </div>
                 </div>
 
@@ -1150,19 +1152,29 @@
         <span class="meta_item">
           <svg class="icon" aria-hidden="true"><use xlink:href="#calendar"/></svg>
           <time class="post_date" datetime="2026-04-29">
-            Apr 29, 2026
+            2026-04-29
           </time>
         </span>
         
       </div>
 
       
+        <div class="post_tags">
+          
+            <a href="../#tag=compiler" title="compiler" class="post_tag button button_translucent">compiler</a>
+          
+            <a href="../#tag=arx" title="arx" class="post_tag button button_translucent">arx</a>
+          
+            <a href="../#tag=llvm" title="llvm" class="post_tag button button_translucent">llvm</a>
+          
+        </div>
+      
     </div>
 
     
     <figure class="blog-hero__media">
       <img loading="lazy" decoding="async"
-           src="/blog/arx-project-update-a-new-monorepo/header.png"
+           src="header.png"
            alt="Arx Project Update: A New Monorepo, Better Tooling, and the First Steps Toward a Bigger Ecosystem">
     </figure>
     
@@ -1188,12 +1200,12 @@
     </aside>
 
     <div class="post_body osl-markdown">
-      <h1 id="arx-project-update-a-new-monorepo-arrow-backed-data-containers-and-a-growing-ecosystem">Arx Project Update: A New Monorepo, Arrow-Backed Data Containers, and a Growing Ecosystem<a class="headerlink" href="#arx-project-update-a-new-monorepo-arrow-backed-data-containers-and-a-growing-ecosystem" title="Permanent link"> #</a></h1>
+      <h1 id="arx-project-update-a-new-monorepo-arrow-backed-data-containers-and-a-growing-ecosystem">Arx Project Update: A New Monorepo, Arrow-Backed Data Containers, and a Growing Ecosystem <a class="heading-permalink" href="#arx-project-update-a-new-monorepo-arrow-backed-data-containers-and-a-growing-ecosystem" aria-label="Permalink to Arx Project Update: A New Monorepo, Arrow-Backed Data Containers, and a Growing Ecosystem">#</a></h1>
 <p>The Arx project has been moving fast lately, and this feels like a good moment to share where things are today.</p>
 <p>Arx is still an early-stage programming language and compiler project, but the direction is becoming much clearer: a language focused on data-oriented computing, native collection abstractions, and a compiler pipeline designed to work naturally with modern data systems.</p>
 <p>One of the most important parts of this direction is Apache Arrow. Arrow data types are already first-class citizens inside Arx. Today, that support covers a small but important fraction of Arrow-backed containers, especially <code>Tensor</code> and <code>Table</code>. The plan is to expand this foundation with more Arrow data types and Arrow compute functions over time.</p>
 <p>This makes Arx especially interesting for people working with data science, analytics, numerical computing, dataframe workflows, columnar memory, and high-performance data processing. If you are already familiar with Apache Arrow, PyArrow, pandas, Polars, NumPy, or scientific Python workflows, Arx is exploring a space that should feel very relevant.</p>
-<h2 id="the-arx-monorepo">The Arx monorepo<a class="headerlink" href="#the-arx-monorepo" title="Permanent link"> #</a></h2>
+<h2 id="the-arx-monorepo">The Arx monorepo <a class="heading-permalink" href="#the-arx-monorepo" aria-label="Permalink to The Arx monorepo">#</a></h2>
 <p>One of the biggest recent changes is that Arx is now organized as a monorepo.</p>
 <p>The main repository now brings together the three core packages of the compiler stack:</p>
 <ul>
@@ -1204,105 +1216,105 @@
 <p>They are lockstep-released ecosystem packages, with one shared release workflow across <code>astx</code>, <code>pyirx</code>, and <code>arxlang</code>.</p>
 <p>That matters because language features usually do not live in only one place. A new syntax feature in Arx may need AST support in ASTx, semantic or lowering support in IRx, and user-facing compiler behavior in Arx. Keeping these packages together makes it easier to evolve the compiler pipeline coherently.</p>
 <p>In practice, this should make development simpler, reviews more focused, and cross-package refactors easier to manage.</p>
-<h2 id="a-language-for-data-oriented-computing">A language for data-oriented computing<a class="headerlink" href="#a-language-for-data-oriented-computing" title="Permanent link"> #</a></h2>
+<h2 id="a-language-for-data-oriented-computing">A language for data-oriented computing <a class="heading-permalink" href="#a-language-for-data-oriented-computing" aria-label="Permalink to A language for data-oriented computing">#</a></h2>
 <p>Arx has a Python-like feel, with indentation-based blocks and familiar control-flow syntax, while also taking inspiration from languages such as C++, Rust, Java, Go, and JavaScript.</p>
 <p>The goal is not to copy any single language. The goal is to combine readable syntax, explicit types, native compilation, and data-oriented abstractions.</p>
 <p>Arx uses LLVM for native code generation and provides support for tensors, dataframes, and series backed by Arrow C++ data containers.</p>
 <p>That combination is the core of the project’s identity: Arx is not only trying to be a general-purpose compiler experiment. It is moving toward a language where data containers, Arrow interoperability, and native execution are part of the foundation.</p>
-<h2 id="what-arx-supports-today">What Arx supports today<a class="headerlink" href="#what-arx-supports-today" title="Permanent link"> #</a></h2>
+<h2 id="what-arx-supports-today">What Arx supports today <a class="heading-permalink" href="#what-arx-supports-today" aria-label="Permalink to What Arx supports today">#</a></h2>
 <p>Arx is still a prototype, but it already has several important language pieces in place.</p>
-<h3 id="functions-and-typed-signatures">Functions and typed signatures<a class="headerlink" href="#functions-and-typed-signatures" title="Permanent link"> #</a></h3>
+<h3 id="functions-and-typed-signatures">Functions and typed signatures <a class="heading-permalink" href="#functions-and-typed-signatures" aria-label="Permalink to Functions and typed signatures">#</a></h3>
 <p>Arx functions are defined with <code>fn</code>, typed parameters, and explicit return types.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>fn add(x: i32, y: i32) -&gt; i32:
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>  return x + y
-</span></code></pre></div>
+<pre class="highlight"><code>fn add(x: i32, y: i32) -&gt; i32:
+  return x + y
+</code></pre>
 <p>The language also supports function calls, default parameter values, extern prototypes, and template-style functions with bounded type parameters.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>@&lt;T: i32 | f64&gt;
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>fn add(x: T, y: T) -&gt; T:
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>  return x + y
-</span></code></pre></div>
+<pre class="highlight"><code>@&lt;T: i32 | f64&gt;
+fn add(x: T, y: T) -&gt; T:
+  return x + y
+</code></pre>
 <p>This is an important step toward writing reusable code while still keeping the compiler pipeline explicit and type-aware.</p>
-<h3 id="classes">Classes<a class="headerlink" href="#classes" title="Permanent link"> #</a></h3>
+<h3 id="classes">Classes <a class="heading-permalink" href="#classes" aria-label="Permalink to Classes">#</a></h3>
 <p>Class support has also been added. Arx supports class declarations with fields and methods, giving the language a clearer path for organizing larger programs.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>class Counter:
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>  value: i32 = 0
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>  fn get(self) -&gt; i32:
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    return self.value
-</span></code></pre></div>
+<pre class="highlight"><code>class Counter:
+  value: i32 = 0
+
+  fn get(self) -&gt; i32:
+    return self.value
+</code></pre>
 <p>This is still early, but it establishes a foundation for object-oriented patterns inside Arx.</p>
-<h3 id="lists-tensors-dataframes-and-arrow-backed-containers">Lists, tensors, dataframes, and Arrow-backed containers<a class="headerlink" href="#lists-tensors-dataframes-and-arrow-backed-containers" title="Permanent link"> #</a></h3>
+<h3 id="lists-tensors-dataframes-and-arrow-backed-containers">Lists, tensors, dataframes, and Arrow-backed containers <a class="heading-permalink" href="#lists-tensors-dataframes-and-arrow-backed-containers" aria-label="Permalink to Lists, tensors, dataframes, and Arrow-backed containers">#</a></h3>
 <p>Arx exposes <code>list[...]</code> and <code>tensor[...]</code> as distinct public collection forms. It supports fixed-shape tensors such as <code>tensor[i32, 2, 2]</code>, runtime-shaped tensor parameters such as <code>tensor[i32, ...]</code>, and fixed-width numeric tensor element types such as <code>i8</code>, <code>i16</code>, <code>i32</code>, <code>i64</code>, <code>f32</code>, and <code>f64</code>.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>fn pick(grid: tensor[i32, 2, 2]) -&gt; i32:
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>  return grid[1, 0]
-</span></code></pre></div>
+<pre class="highlight"><code>fn pick(grid: tensor[i32, 2, 2]) -&gt; i32:
+  return grid[1, 0]
+</code></pre>
 <p>The important detail is that Arx is not treating these containers as simple syntax sugar. Some of them are backed by Apache Arrow C++ data types. Today, this support is still limited to a small fraction of Arrow’s world, especially <code>Tensor</code> and <code>Table</code>, but the direction is already clear: Arrow data types are first-class citizens in Arx, and support will expand to more Arrow data types and functions.</p>
 <p>For people coming from data science or data infrastructure, this is one of the most exciting parts of the project. Arx has the opportunity to make Arrow-native data structures feel natural at the language level, instead of only being accessed through external libraries.</p>
-<h3 id="control-flow">Control flow<a class="headerlink" href="#control-flow" title="Permanent link"> #</a></h3>
+<h3 id="control-flow">Control flow <a class="heading-permalink" href="#control-flow" aria-label="Permalink to Control flow">#</a></h3>
 <p>Arx supports familiar control flow such as <code>if</code>/<code>else</code>, <code>while</code>, and <code>for</code> loops.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>fn sum_values() -&gt; i32:
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>  var total: i32 = 0
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>
-</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>  for value in [1, 2, 3]:
-</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>    total = total + value
-</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>
-</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>  return total
-</span></code></pre></div>
+<pre class="highlight"><code>fn sum_values() -&gt; i32:
+  var total: i32 = 0
+
+  for value in [1, 2, 3]:
+    total = total + value
+
+  return total
+</code></pre>
 <p>The project also has builtin support for <code>range(...)</code>, and for-in loops can iterate over list-valued expressions such as ranges, list literals, and list variables.</p>
-<h3 id="builtins-and-standard-library-direction">Builtins and standard library direction<a class="headerlink" href="#builtins-and-standard-library-direction" title="Permanent link"> #</a></h3>
+<h3 id="builtins-and-standard-library-direction">Builtins and standard library direction <a class="heading-permalink" href="#builtins-and-standard-library-direction" aria-label="Permalink to Builtins and standard library direction">#</a></h3>
 <p>Arx now ships a bundled pure-Arx standard library under the reserved <code>stdlib</code> namespace. Compiler-provided builtins are kept separate from the public standard library, and builtin functions such as <code>range(...)</code> are available automatically.</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>import math from stdlib
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>fn main() -&gt; i32:
-</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>  return math.square(4)
-</span></code></pre></div>
+<pre class="highlight"><code>import math from stdlib
+
+fn main() -&gt; i32:
+  return math.square(4)
+</code></pre>
 <p>This separation is important. Builtins are compiler-provided, while <code>stdlib</code> should be imported.</p>
-<h3 id="testing-support">Testing support<a class="headerlink" href="#testing-support" title="Permanent link"> #</a></h3>
+<h3 id="testing-support">Testing support <a class="heading-permalink" href="#testing-support" aria-label="Permalink to Testing support">#</a></h3>
 <p>Arx also has an <code>arx test</code> subcommand. The runner searches for test files, discovers zero-argument <code>test_*</code> functions returning <code>none</code>, and executes each test in its own compiled subprocess.</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>arx<span class="w"> </span><span class="nb">test</span>
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>arx<span class="w"> </span><span class="nb">test</span><span class="w"> </span>-k<span class="w"> </span>square
-</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>arx<span class="w"> </span><span class="nb">test</span><span class="w"> </span>--list
-</span></code></pre></div>
+<pre class="highlight"><code>arx<span class="w"> </span><span class="nb">test</span>
+arx<span class="w"> </span><span class="nb">test</span><span class="w"> </span>-k<span class="w"> </span>square
+arx<span class="w"> </span><span class="nb">test</span><span class="w"> </span>--list
+</code></pre>
 <p>For a young language, this is a very practical feature. It makes it easier to write examples, regression tests, compiler tests, and library tests using the language itself.</p>
-<h2 id="irx-and-arrow-runtime-support">IRx and Arrow runtime support<a class="headerlink" href="#irx-and-arrow-runtime-support" title="Permanent link"> #</a></h2>
+<h2 id="irx-and-arrow-runtime-support">IRx and Arrow runtime support <a class="heading-permalink" href="#irx-and-arrow-runtime-support" aria-label="Permalink to IRx and Arrow runtime support">#</a></h2>
 <p>A lot of the data-oriented foundation lives in IRx.</p>
 <p>IRx lowers ASTx nodes to LLVM IR using <code>llvmlite</code>, provides a visitor-based code generation pipeline, and can produce runnable executables through <code>clang</code>. Its supports arithmetic, variables, functions, returns, structured control flow, fatal assertions, and system-level expressions.</p>
 <p>Alongside an one-dimensional array substrate, IRx exposes an initial internal <code>Tensor</code> layer for homogeneous N-dimensional values, backed by Arrow C++ <code>arrow::Tensor</code>. The current tensor support is focused on fixed-width numeric element types and readonly Arrow C++ backed storage.</p>
 <p>This is still early, but it is also one of the strongest signals about where Arx is going: a language where data containers and Arrow-backed runtime support are part of the compiler architecture, not an afterthought.</p>
-<h2 id="arxpm-project-management-for-arx">arxpm: project management for Arx<a class="headerlink" href="#arxpm-project-management-for-arx" title="Permanent link"> #</a></h2>
+<h2 id="arxpm-project-management-for-arx">arxpm: project management for Arx <a class="heading-permalink" href="#arxpm-project-management-for-arx" aria-label="Permalink to arxpm: project management for Arx">#</a></h2>
 <p>Another important piece of the ecosystem is <code>arxpm</code>.</p>
 <p><code>arxpm</code> is the Arx project manager and workspace tool. It owns <code>.arxproject.toml</code> rendering, project layout inference and validation, default target selection, Python environment provisioning via <code>uv</code>, and user-facing workflow commands.</p>
 <p>Current commands include:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>arxpm<span class="w"> </span>init
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>arxpm<span class="w"> </span>config
-</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>arxpm<span class="w"> </span>install
-</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>arxpm<span class="w"> </span>add
-</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>arxpm<span class="w"> </span>build
-</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>arxpm<span class="w"> </span>compile
-</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>arxpm<span class="w"> </span>run
-</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>arxpm<span class="w"> </span>pack
-</span><span id="__span-7-9"><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a>arxpm<span class="w"> </span>publish
-</span><span id="__span-7-10"><a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a>arxpm<span class="w"> </span>healthcheck
-</span></code></pre></div>
+<pre class="highlight"><code>arxpm<span class="w"> </span>init
+arxpm<span class="w"> </span>config
+arxpm<span class="w"> </span>install
+arxpm<span class="w"> </span>add
+arxpm<span class="w"> </span>build
+arxpm<span class="w"> </span>compile
+arxpm<span class="w"> </span>run
+arxpm<span class="w"> </span>pack
+arxpm<span class="w"> </span>publish
+arxpm<span class="w"> </span>healthcheck
+</code></pre>
 <p>This is a big deal for usability. A language does not become comfortable only because the compiler works. It also needs a good project workflow.</p>
 <p><code>arxpm</code> is the beginning of that story: a place where package management, builds, local dependencies, project configuration, and publishing can become consistent.</p>
-<h2 id="vscode-arx-early-editor-support">vscode-arx: early editor support<a class="headerlink" href="#vscode-arx-early-editor-support" title="Permanent link"> #</a></h2>
+<h2 id="vscode-arx-early-editor-support">vscode-arx: early editor support <a class="heading-permalink" href="#vscode-arx-early-editor-support" aria-label="Permalink to vscode-arx: early editor support">#</a></h2>
 <p>There is also an early VS Code extension: <code>vscode-arx</code>.</p>
 <p>For now, it is intentionally simple. It is a highlight-only extension with TextMate syntax highlighting for Arx files and basic language configuration, including line comments, brackets, auto-closing pairs, and surrounding pairs. The README explicitly says it has no language server, commands, or runtime extension code yet.</p>
 <p>That is a good first step. Syntax highlighting already makes writing and reading Arx code more pleasant, and keeping the extension small makes it easier to keep in sync while the language is still evolving.</p>
-<h2 id="douki-structured-docstrings-with-yaml">Douki: structured docstrings with YAML<a class="headerlink" href="#douki-structured-docstrings-with-yaml" title="Permanent link"> #</a></h2>
+<h2 id="douki-structured-docstrings-with-yaml">Douki: structured docstrings with YAML <a class="heading-permalink" href="#douki-structured-docstrings-with-yaml" aria-label="Permalink to Douki: structured docstrings with YAML">#</a></h2>
 <p>Another project in the ecosystem is Douki.</p>
 <p>Douki is a developer tool for structured YAML docstrings. It keeps docstrings synchronized with function signatures and validates them against a schema, without adding a runtime dependency to the package using it. For now, douki just supports Python, but soon it will supports arx source files as well.</p>
 <p>It supports workflows such as:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>douki<span class="w"> </span>check<span class="w"> </span>src/
-</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>douki<span class="w"> </span>sync<span class="w"> </span>src/
-</span></code></pre></div>
+<pre class="highlight"><code>douki<span class="w"> </span>check<span class="w"> </span>src/
+douki<span class="w"> </span>sync<span class="w"> </span>src/
+</code></pre>
 <p>This fits naturally with the Arx ecosystem because documentation discipline matters a lot in fast-moving compiler and language projects. Having a dedicated tool for structured documentation helps keep APIs readable, consistent, and easier to validate automatically.</p>
-<h2 id="arxlang-jupyter-kernel-first-notebook-experiments">arxlang-jupyter-kernel: first notebook experiments<a class="headerlink" href="#arxlang-jupyter-kernel-first-notebook-experiments" title="Permanent link"> #</a></h2>
+<h2 id="arxlang-jupyter-kernel-first-notebook-experiments">arxlang-jupyter-kernel: first notebook experiments <a class="heading-permalink" href="#arxlang-jupyter-kernel-first-notebook-experiments" aria-label="Permalink to arxlang-jupyter-kernel: first notebook experiments">#</a></h2>
 <p>The Arx ecosystem also has an early Jupyter kernel: <code>arxlang-jupyter-kernel</code>.</p>
 <p>This first version is a wrapper-style Jupyter kernel. Each cell is compiled with the Arx CLI, executed as a native binary, and then stdout/stderr are returned to Jupyter.</p>
 <p>This is very early, but it is an exciting direction. If Arx grows toward scientific computing, dataframes, tensors, Arrow integration, and machine learning workflows, notebooks are a natural environment for experimentation, teaching, demos, and data exploration.</p>
-<h2 id="why-this-matters-for-data-science-users">Why this matters for data science users<a class="headerlink" href="#why-this-matters-for-data-science-users" title="Permanent link"> #</a></h2>
+<h2 id="why-this-matters-for-data-science-users">Why this matters for data science users <a class="heading-permalink" href="#why-this-matters-for-data-science-users" aria-label="Permalink to Why this matters for data science users">#</a></h2>
 <p>Arx is not trying to replace Python. Python has a massive ecosystem, and tools like NumPy, pandas, PyArrow, Polars, scikit-learn, Jupyter, and PyTorch are already deeply established.</p>
 <p>Instead, Arx explores a different point in the design space: a language with native Arrow-backed data containers, compiler-aware data operations, and future Python bindings so Arx libraries can be used from existing Python workflows.</p>
 <p>What would it look like to have a language where Arrow data types are first-class? What would it look like to have tensors, tables, and dataframes represented directly in the language and compiler pipeline? What would it look like to combine readable syntax, native compilation, and Arrow-backed runtime structures from the beginning?</p>
@@ -1318,7 +1330,7 @@
 <li>compiler-aware data operations</li>
 </ul>
 <p>The project is still young, but the foundation is becoming much more concrete.</p>
-<h2 id="where-arx-could-go-next">Where Arx could go next<a class="headerlink" href="#where-arx-could-go-next" title="Permanent link"> #</a></h2>
+<h2 id="where-arx-could-go-next">Where Arx could go next <a class="heading-permalink" href="#where-arx-could-go-next" aria-label="Permalink to Where Arx could go next">#</a></h2>
 <p>The current work gives Arx a stronger base. The next steps can now be more ambitious, especially around data science, Apache Arrow, and interoperability with the broader Python ecosystem.</p>
 <p>Some ideas for the future include:</p>
 <ul>
@@ -1333,7 +1345,7 @@
 </ul>
 <p>The Python interoperability story is especially important. Python already has a huge scientific and machine learning ecosystem. If Arx can interoperate well with Python while also providing native Arrow-backed data structures, it could become easier to experiment with Arx inside existing data workflows.</p>
 <p>At the same time, native Arx libraries for scientific computing and machine learning would help define what makes the language unique. The long-term vision is not only “a compiler that works,” but a language ecosystem where data containers, Arrow memory, native execution, and high-level syntax work together naturally.</p>
-<h2 id="final-thoughts">Final thoughts<a class="headerlink" href="#final-thoughts" title="Permanent link"> #</a></h2>
+<h2 id="final-thoughts">Final thoughts <a class="heading-permalink" href="#final-thoughts" aria-label="Permalink to Final thoughts">#</a></h2>
 <p>Arx is still young, and many things are intentionally experimental. But the recent updates show a project that is becoming more organized, more ambitious, and more relevant for people working with data science and data infrastructure.</p>
 <p>The monorepo brings the compiler stack closer together. ArxPM starts to shape the developer workflow. VS Code support makes the language easier to write. Douki improves documentation discipline. The Jupyter kernel opens the door to interactive exploration.</p>
 <p>And inside the language itself, features like typed functions, classes, templates, lists, tensors, tables, dataframes, imports, control flow, builtins, tests, and Arrow-backed containers are gradually turning Arx into something much more concrete.</p>
@@ -1348,6 +1360,7 @@
 <li>https://github.com/arxlang/douki</li>
 <li>https://github.com/arxlang/arxlang-jupyter-kernel</li>
 </ul>
+
     </div>
   </div>
 </article>
@@ -1356,8 +1369,10 @@
           <div class="mt-4">
             <small class="badge-updated">
               
-                Last update: <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date">2026-04-30</span>
+                Last update: 2026-04-30
               
+              
+                &nbsp;•&nbsp;Created: 2026-04-29
               
             </small>
           </div>
@@ -1444,7 +1459,7 @@
       <div class="container-xxl">
         <div class="footer_inner">
           <div class="d-flex align-items-center gap-3">
-            <img src="/icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
+            <img src="../../icons/osl-logo-black.svg" class="transparent" alt="Open Science Labs" style="height:28px;">
             <div class="d-flex align-items-center gap-3">
               <a href="https://github.com/OpenScienceLabs" target="_blank" aria-label="GitHub">
                 <svg class="icon"><use xlink:href="#github"/></svg>
@@ -1494,17 +1509,17 @@
     </footer>
 
     <!-- Lunr core -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr@2.3.9/lunr.min.js" defer></script>
+    <script src="../../vendor/lunr/lunr.js" defer></script>
 
     <!-- OPTIONAL: language support (Spanish/Portuguese); keep only what you need -->
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.stemmer.support.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.es.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.pt.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/lunr-languages@1.4.0/min/lunr.multi.min.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.stemmer.support.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.es.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.pt.js" defer></script>
+    <script src="../../vendor/lunr-languages/lunr.multi.js" defer></script>
 
     <!-- Your search UI/logic (must come after Lunr) -->
-    <script src="/js/osl-search.js" defer></script>
-    <script src="/js/theme.js" defer></script>
+    <script src="../../js/osl-search.js" data-index="../../search.json" defer></script>
+    <script src="../../js/theme.js" defer></script>
 
     
 

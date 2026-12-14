@@ -96,7 +96,7 @@ We want to make these clear and public so that people join us because they
 connect with our values, not only because of GSoC. Otherwise, many might feel
 disappointed, since only a few can be selected each year.
 
-You can read more about our mission, motivation, and purpose [here](/about).
+You can read more about our mission, motivation, and purpose [here](/about/).
 Below is a short summary.
 
 ---
