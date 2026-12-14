@@ -1,0 +1,94 @@
+{% macro render_desktop_side_nav(items) %}
+  <nav>
+    {% set rendered = namespace(urls=[]) %}
+    {% for item in items %}
+      {% if item.children %}
+        <div class="osl-side-nav__group">
+          <span class="osl-side-nav__group-title">{{ item.title }}</span>
+          {% for child in item.children %}
+            {% if child.url not in rendered.urls %}
+            {% set _ = rendered.urls.append(child.url) %}
+            <a href="{{ child.url }}"
+               class="{% if child.current %}active{% endif %}"
+               {% if child.current %}aria-current="page"{% endif %}>
+              {{ child.title }}
+            </a>
+            {% endif %}
+          {% endfor %}
+        </div>
+      {% else %}
+        {% if item.url not in rendered.urls %}
+        {% set _ = rendered.urls.append(item.url) %}
+        <a href="{{ item.url }}"
+           class="{% if item.current %}active{% endif %}"
+           {% if item.current %}aria-current="page"{% endif %}>
+          {{ item.title }}
+        </a>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  </nav>
+{% endmacro %}
+
+{% macro render_mobile_side_nav(items, label) %}
+  <nav class="osl-mobile-section-nav__panel" aria-label="{{ label }} mobile navigation">
+    {% set rendered = namespace(urls=[]) %}
+    {% for item in items %}
+      {% if item.children %}
+        <details class="osl-mobile-section-nav__group" {% if item.active %}open{% endif %}>
+          <summary class="osl-mobile-section-nav__group-summary">
+            {{ item.title }}
+          </summary>
+          <div class="osl-mobile-section-nav__group-links">
+            {% for child in item.children %}
+              {% if child.url not in rendered.urls %}
+              {% set _ = rendered.urls.append(child.url) %}
+              <a href="{{ child.url }}"
+                 class="{% if child.current %}active{% endif %}"
+                 {% if child.current %}aria-current="page"{% endif %}>
+                {{ child.title }}
+              </a>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </details>
+      {% else %}
+        {% if item.url not in rendered.urls %}
+        {% set _ = rendered.urls.append(item.url) %}
+        <a href="{{ item.url }}"
+           class="osl-mobile-section-nav__link{% if item.current %} active{% endif %}"
+           {% if item.current %}aria-current="page"{% endif %}>
+          {{ item.title }}
+        </a>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  </nav>
+{% endmacro %}
+
+{% macro section_layout(page_title) %}
+  {% set sidebar = navbar | selectattr("children") | selectattr("active") | first | default(none) %}
+  {% if sidebar %}
+    <div class="osl-page-layout">
+      <details class="osl-mobile-section-nav">
+        <summary class="osl-mobile-section-nav__summary">
+          <span class="osl-mobile-section-nav__summary-text">
+            <span class="osl-mobile-section-nav__eyebrow">{{ sidebar.title }} menu</span>
+            <span class="osl-mobile-section-nav__current">Current: {{ page_title }}</span>
+          </span>
+        </summary>
+        {{ render_mobile_side_nav(sidebar.children, sidebar.title) }}
+      </details>
+
+      <aside class="osl-side-nav" aria-label="{{ sidebar.title }} navigation">
+        <p class="osl-side-nav__title">{{ sidebar.title }}</p>
+        {{ render_desktop_side_nav(sidebar.children) }}
+      </aside>
+      <div class="osl-section-content">
+        {{ caller() }}
+      </div>
+    </div>
+  {% else %}
+    {{ caller() }}
+  {% endif %}
+{% endmacro %}

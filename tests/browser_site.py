@@ -38,7 +38,8 @@ def check_site(browser, base: str, mobile: bool) -> None:
     else:
         page.locator(".navbar .dropdown-toggle").first.click()
         menu = page.locator(".dropdown-menu.show").first
-    expect(menu.locator('a[href*="projects/list/"]').first).to_be_visible()
+    expect(menu.locator('a[href="programs/external/gsoc/"]')).to_be_visible()
+    expect(menu.locator('a[href*="gsoc/guides/"]')).to_have_count(0)
     search = page.locator("#osl-search-mobile" if mobile else "#osl-search")
     results = page.locator(".osl-search-item:visible")
     search.fill("visualización de datos")
@@ -52,6 +53,21 @@ def check_site(browser, base: str, mobile: bool) -> None:
     search.press("ArrowDown")
     search.press("Enter")
     expect(page.locator(".team-card").first).to_be_visible()
+    for path, title in (
+        ("projects/alliance/coordinator/", "Alliance Coordinator"),
+        ("projects/list/", "Alliance Projects"),
+        ("programs/external/gsoc/guides/mentors/", "Mentors Guide"),
+    ):
+        page.goto(urljoin(base, path))
+        if mobile:
+            page.locator(".osl-mobile-section-nav__summary").click()
+        section = page.locator(
+            ".osl-mobile-section-nav" if mobile else ".osl-side-nav"
+        )
+        current = section.locator('a[aria-current="page"]')
+        expect(current).to_be_visible()
+        expect(current).to_have_text(title)
+        expect(section.locator("a.active")).to_have_count(1)
     for path, card in (
         ("partnership/partners/", ".partner-card"),
         ("projects/list/", ".project-card"),

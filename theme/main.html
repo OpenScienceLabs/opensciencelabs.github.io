@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "section-nav.html" import section_layout with context %}
 
 {% block content %}
 {% set page_title = page.meta.get("title", page.title) %}
@@ -30,11 +31,13 @@
       </div>
     </header>
 
+    {% call section_layout(page_title) %}
     <article class="osl-markdown">
       {% block content_inner %}
         {{ content | safe }}
       {% endblock content_inner %}
     </article>
+    {% endcall %}
   </div>
 </section>
 {% endblock content %}

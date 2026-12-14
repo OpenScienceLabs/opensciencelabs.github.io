@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "section-nav.html" import section_layout with context %}
 
 {% block header_extra %}
 <link rel="stylesheet" href="/css/team.css">
@@ -34,6 +35,7 @@
       </div>
     </header>
 
+    {% call section_layout(page_title) %}
     {% if content|trim %}
     <article class="osl-markdown">
       {{ content | safe }}
@@ -110,6 +112,7 @@
       </div>
       {% endfor %}
     </section>
+    {% endcall %}
   </div>
 </section>
 {% endblock content %}

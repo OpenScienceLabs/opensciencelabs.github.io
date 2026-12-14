@@ -88,10 +88,10 @@ navigation:
         - title: Overview
           path: programs/index.md
         - title: External Programs
+          path: programs/external/index.md
+        - title: Google Summer of Code
           children:
-            - title: Overview
-              path: programs/external/index.md
-            - title: Google Summer of Code
+            - title: GSoC Overview
               path: programs/external/gsoc/index.md
             - title: Project Ideas
               path: programs/external/gsoc/project-ideas/index.md
@@ -123,6 +123,8 @@ navigation:
           path: partnership/partners/index.md
         - title: Community Partners
           path: partnership/community/index.md
+        - title: Community Initiatives Coordinator
+          path: partnership/community/coordinator.md
     - title: Consulting
       path: consulting/index.md
     - title: About

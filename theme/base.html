@@ -1,5 +1,16 @@
-{% set menu_2nd_level_selected = [] %}
-{% set menu_group_titles = [''] %}
+{# A section's first page is its overview. Keep subgroup landing pages
+   accessible from Programs, with detail links in the section navigation. #}
+{% set menu = [] %}
+{% for item in navbar %}
+  {% set overview = item.children[0] if item.children else item %}
+  {% set links = [] %}
+  {% for group in item.children if group.children %}
+    {% if not links %}{% set _ = links.append(overview) %}{% endif %}
+    {% set _ = links.append(group.children[0]) %}
+  {% endfor %}
+  {% set _ = menu.append(dict(title=item.title, active=item.active,
+                              current=overview.current, url=overview.url, children=links)) %}
+{% endfor %}
 <!DOCTYPE html>
 <html lang="{{ page.lang }}">
   <head>
@@ -118,24 +129,19 @@
           <div class="collapse navbar-collapse order-lg-1">
             <ul class="navbar-nav ms-3">
 
-              {% if navbar|length > 0 %}
-              {% for nav_item in navbar %}
+              {% for nav_item in menu %}
 
                 {% if not nav_item.children %}
                   <!-- Top-level single page -->
                   <li class="nav-item {% if nav_item.active %}nav_active{% endif %}">
                     <a class="nav-link {% if nav_item.active %}active{% endif %}"
                       href="{{ nav_item.url }}"
-                      aria-current="{% if nav_item.active %}page{% else %}false{% endif %}">
+                      {% if nav_item.current %}aria-current="page"{% endif %}>
                       {{ nav_item.title }}
                     </a>
                   </li>
 
                 {% else %}
-                  {# capture this top-level index (avoid loop.parent) #}
-                  {% set top_i = loop.index0 %}
-
-                  <!-- Top-level section with children => MEGA DROPDOWN + Bootstrap accordion -->
                   <li class="nav-item dropdown {% if nav_item.active %}nav_active{% endif %}">
                     <a class="nav-link dropdown-toggle {% if nav_item.active %}active{% endif %}"
                       href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside"
@@ -144,91 +150,15 @@
                     </a>
 
                     <div class="dropdown-menu mega p-2" role="menu" aria-label="{{ nav_item.title }}">
-                      {# Optional Overview link for the section #}
-                      {% set parent_overview = None %}
-                      {% for ch in nav_item.children %}
-                        {% if ch.title in menu_group_titles %}
-                          {% set parent_overview = ch %}
-                        {% endif %}
+                      {% for child in nav_item.children %}
+                        <a class="dropdown-item{% if child.current %} active{% endif %}"
+                           href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a>
                       {% endfor %}
-                      {% if parent_overview %}
-                        <div class="px-2 pb-2">
-                          <a class="dropdown-item fw-semibold" href="{{ parent_overview.url }}">
-                            {{ nav_item.title }} · Overview
-                          </a>
-                        </div>
-                        <hr class="dropdown-divider my-2">
-                      {% endif %}
-
-                      {# Accordion: one open at a time #}
-                      <div class="accordion" id="mega-acc-{{ top_i }}">
-                        {% for child in nav_item.children %}
-                          {% if child.title not in menu_group_titles %}
-
-                            {% if child.children %}
-                              {# child is a subgroup with grandchildren -> accordion item #}
-                              {% set hdr_id = 'mh-' ~ top_i ~ '-' ~ loop.index0 %}
-                              {% set col_id = 'mc-' ~ top_i ~ '-' ~ loop.index0 %}
-                              <div class="accordion-item mega-group">
-                                <h2 class="accordion-header" id="{{ hdr_id }}">
-                                  <button class="accordion-button collapsed group-title" type="button"
-                                          data-bs-toggle="collapse"
-                                          data-bs-target="#{{ col_id }}"
-                                          aria-controls="{{ col_id }}"
-                                          aria-expanded="false">
-                                    {{ child.title }}
-                                  </button>
-                                </h2>
-                                <div id="{{ col_id }}" class="accordion-collapse collapse"
-                                    data-bs-parent="#mega-acc-{{ top_i }}">
-                                  <div class="accordion-body p-2">
-
-                                    {% set child_overview = None %}
-                                    {% for gc in child.children %}
-                                      {% if gc.title in menu_group_titles %}
-                                        {% set child_overview = gc %}
-                                      {% endif %}
-                                    {% endfor %}
-
-                                    <ul class="list-unstyled mb-0">
-                                      {% if child_overview %}
-                                        <li>
-                                          <a class="dropdown-item small py-1 {% if child_overview.active %}active{% endif %}"
-                                            href="{{ child_overview.url }}">Overview</a>
-                                        </li>
-                                      {% endif %}
-
-                                      {% for gc in child.children %}
-                                        {% if gc.title not in menu_group_titles %}
-                                          <li>
-                                            <a class="dropdown-item small py-1 {% if gc.active %}active{% endif %}"
-                                              href="{{ gc.url }}">{{ gc.title }}</a>
-                                          </li>
-                                        {% endif %}
-                                      {% endfor %}
-                                    </ul>
-
-                                  </div>
-                                </div>
-                              </div>
-
-                            {% else %}
-                              {# child is just a page -> simple link in the mega menu #}
-                              <div class="px-1">
-                                <a class="dropdown-item {% if child.active %}active{% endif %}"
-                                  href="{{ child.url }}">{{ child.title }}</a>
-                              </div>
-                            {% endif %}
-
-                          {% endif %}
-                        {% endfor %}
-                      </div>
                     </div>
                   </li>
                 {% endif %}
 
               {% endfor %}
-              {% endif %}
 
             </ul>
           </div>
@@ -283,13 +213,13 @@
 
           <!-- Accordion nav -->
           <div class="accordion accordion-flush" id="navAccordion">
-            {% for nav_item in navbar %}
+            {% for nav_item in menu %}
               {% if not nav_item.children %}
                 <!-- Single page -->
                 <div class="accordion-item bg-transparent">
                   <div class="accordion-header">
                     <a class="nav-link mobile-nav-top {% if nav_item.active %}active{% endif %}"
-                       href="{{ nav_item.url }}"{% if nav_item.active %} aria-current="page"{% endif %}>{{ nav_item.title }}</a>
+                       href="{{ nav_item.url }}"{% if nav_item.current %} aria-current="page"{% endif %}>{{ nav_item.title }}</a>
                   </div>
                 </div>
 
@@ -307,20 +237,11 @@
                   <div id="c-{{ pid }}" class="accordion-collapse collapse" data-bs-parent="#navAccordion">
                     <div class="accordion-body mobile-nav-body">
                       <ul class="mobile-nav-tree">
-                        {% for child in nav_item.children recursive %}
-                          {% if child.children %}
-                            <li class="mobile-nav-group">
-                              <div class="mobile-nav-group-label">{{ child.title }}</div>
-                              <ul class="mobile-nav-branch" aria-label="{{ child.title }}">
-                                {{ loop(child.children) }}
-                              </ul>
-                            </li>
-                          {% else %}
-                            <li>
-                              <a class="nav-link mobile-nav-child{% if child.active %} active{% endif %}"
-                                 href="{{ child.url }}"{% if child.active %} aria-current="page"{% endif %}>{{ child.title or 'Overview' }}</a>
-                            </li>
-                          {% endif %}
+                        {% for child in nav_item.children %}
+                          <li>
+                            <a class="nav-link mobile-nav-child{% if child.current %} active{% endif %}"
+                               href="{{ child.url }}"{% if child.current %} aria-current="page"{% endif %}>{{ child.title }}</a>
+                          </li>
                         {% endfor %}
                       </ul>
                     </div>
