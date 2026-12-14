@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% set target = page_url(page.meta.redirect_to) %}
+
+{% block header_extra %}
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url={{ target }}">
+{% endblock header_extra %}
+
+{% block content %}
+  <p>This page has moved to <a href="{{ target }}">Google Summer of Code</a>.</p>
+{% endblock content %}

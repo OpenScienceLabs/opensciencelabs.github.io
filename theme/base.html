@@ -1,13 +1,15 @@
-{# A section's first page is its overview. Keep subgroup landing pages
-   accessible from Programs, with detail links in the section navigation. #}
+{# Sections start with a landing page. Menus made up of groups instead
+   link to each group's first page, leaving details in the sidebar. #}
 {% set menu = [] %}
 {% for item in navbar %}
   {% set overview = item.children[0] if item.children else item %}
   {% set links = [] %}
-  {% for group in item.children if group.children %}
-    {% if not links %}{% set _ = links.append(overview) %}{% endif %}
-    {% set _ = links.append(group.children[0]) %}
-  {% endfor %}
+  {% if overview.children %}
+    {% for group in item.children %}
+      {% set landing = group.children[0] %}
+      {% set _ = links.append(dict(title=group.title, url=landing.url, current=landing.current)) %}
+    {% endfor %}
+  {% endif %}
   {% set _ = menu.append(dict(title=item.title, active=item.active,
                               current=overview.current, url=overview.url, children=links)) %}
 {% endfor %}

@@ -68,7 +68,19 @@
 
 {% macro section_layout(page_title) %}
   {% set sidebar = navbar | selectattr("children") | selectattr("active") | first | default(none) %}
+  {% if sidebar and sidebar.children[0].children %}
+    {% set sidebar = sidebar.children | selectattr("active") | first %}
+  {% endif %}
   {% if sidebar %}
+    {% set items = sidebar.children | list %}
+    {# The shared guides belong to Projects, even when linked from GSoC. #}
+    {% if sidebar.title == "Google Summer of Code" %}
+      {% for section in navbar if section.title == "Projects" %}
+        {% for group in section.children if group.title == "Contributor Guides" %}
+          {% set _ = items.append(group) %}
+        {% endfor %}
+      {% endfor %}
+    {% endif %}
     <div class="osl-page-layout">
       <details class="osl-mobile-section-nav">
         <summary class="osl-mobile-section-nav__summary">
@@ -77,12 +89,12 @@
             <span class="osl-mobile-section-nav__current">Current: {{ page_title }}</span>
           </span>
         </summary>
-        {{ render_mobile_side_nav(sidebar.children, sidebar.title) }}
+        {{ render_mobile_side_nav(items, sidebar.title) }}
       </details>
 
       <aside class="osl-side-nav" aria-label="{{ sidebar.title }} navigation">
         <p class="osl-side-nav__title">{{ sidebar.title }}</p>
-        {{ render_desktop_side_nav(sidebar.children) }}
+        {{ render_desktop_side_nav(items) }}
       </aside>
       <div class="osl-section-content">
         {{ caller() }}
