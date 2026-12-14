@@ -20,12 +20,12 @@ class PreviewTaskTests(unittest.TestCase):
     """Keep automatic synthetic analytics confined to local preview."""
 
     def run_preview(self, flags=(), inherited=None):
-        """Capture the task's MkDocs invocation, not a mocked YAML render."""
+        """Capture the task's DoukiMD invocation, not a mocked YAML render."""
         previous = SNAPSHOT.read_bytes() if SNAPSHOT.exists() else None
         with tempfile.TemporaryDirectory() as folder:
             directory = Path(folder)
             captured = directory / "invocation.json"
-            executable = directory / "mkdocs"
+            executable = directory / "doukimd"
             executable.write_text(
                 f"#!{sys.executable}\n"
                 "import json, os, pathlib, sys\n"
@@ -34,6 +34,10 @@ class PreviewTaskTests(unittest.TestCase):
                 "os.environ.get('ANALYTICS_PREVIEW_FIXTURE')}))\n"
             )
             executable.chmod(0o755)
+            # Isolate staging and the blocking HTTP server in this CLI test.
+            stub = directory / "python"
+            stub.write_text("#!/bin/sh\nexit 0\n")
+            stub.chmod(0o755)
             env = {
                 **os.environ,
                 "PATH": f"{directory}{os.pathsep}{os.environ['PATH']}",
@@ -59,7 +63,7 @@ class PreviewTaskTests(unittest.TestCase):
         self.assertEqual(current, previous)
         self.assertEqual(
             invocation["args"],
-            ["serve", "--watch", "pages", "--watch", "theme"],
+            ["build", "--config", ".preview.yaml"],
         )
         return invocation, result.stdout
 
@@ -89,17 +93,13 @@ class PreviewTaskTests(unittest.TestCase):
         config = yaml.safe_load((ROOT / ".makim.yaml").read_text())
         pages = config["groups"]["pages"]
         tasks = pages["tasks"]
-        self.assertEqual(
-            tasks["preview"]["hooks"]["pre-run"],
-            [
-                {
-                    "task": "pages.pre-build",
-                    "if": "${{ args.run_pre_build }}",
-                }
-            ],
-        )
+        self.assertIn("args.run_pre_build", tasks["preview"]["run"])
+        self.assertIn("--directory .cache/preview", tasks["preview"]["run"])
+        self.assertIn("unset ANALYTICS_PREVIEW_FIXTURE", tasks["build"]["run"])
         del tasks["preview"]
-        self.assertNotIn("ANALYTICS_PREVIEW_FIXTURE", yaml.safe_dump(config))
+        self.assertNotIn(
+            "export ANALYTICS_PREVIEW_FIXTURE", yaml.safe_dump(config)
+        )
 
 
 if __name__ == "__main__":

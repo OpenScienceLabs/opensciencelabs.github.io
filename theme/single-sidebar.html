@@ -4,20 +4,20 @@
 {% set page_title = page.meta.get("title", page.title) %}
 {% set page_description = page.meta.get("description") %}
 {% set section_label = page.meta.get("section_label", "Open Science Labs") %}
-{% set section_slug = page.url.split("/")[0] %}
+{% set section_slug = page.public_path.split("/")[1] %}
 {% if not section_slug %}{% set section_slug = "general" %}{% endif %}
 {% set page_theme = page.meta.get("page_theme", section_slug) %}
 {% set hero_words = page.meta.get("hero_words", ["Learn", "Build", "Share"]) %}
 
 {% set sidebar = namespace(title="", items=[]) %}
-{% for nav_item in nav %}
+{% for nav_item in navbar %}
   {% if nav_item.children and nav_item.active %}
     {% set sidebar.title = nav_item.title %}
     {% set sidebar.items = nav_item.children %}
   {% endif %}
 {% endfor %}
 
-{% macro render_desktop_side_nav(items, current_url) %}
+{% macro render_desktop_side_nav(items) %}
   <nav>
     {% set rendered = namespace(urls=[]) %}
     {% for item in items %}
@@ -27,9 +27,9 @@
           {% for child in item.children %}
             {% if child.url not in rendered.urls %}
             {% set _ = rendered.urls.append(child.url) %}
-            <a href="{{ child.url|url }}"
-               class="{% if child.active or child.url == current_url %}active{% endif %}"
-               {% if child.active or child.url == current_url %}aria-current="page"{% endif %}>
+            <a href="{{ child.url }}"
+               class="{% if child.active %}active{% endif %}"
+               {% if child.active %}aria-current="page"{% endif %}>
               {{ child.title }}
             </a>
             {% endif %}
@@ -38,9 +38,9 @@
       {% else %}
         {% if item.url not in rendered.urls %}
         {% set _ = rendered.urls.append(item.url) %}
-        <a href="{{ item.url|url }}"
-           class="{% if item.active or item.url == current_url %}active{% endif %}"
-           {% if item.active or item.url == current_url %}aria-current="page"{% endif %}>
+        <a href="{{ item.url }}"
+           class="{% if item.active %}active{% endif %}"
+           {% if item.active %}aria-current="page"{% endif %}>
           {{ item.title }}
         </a>
         {% endif %}
@@ -49,14 +49,14 @@
   </nav>
 {% endmacro %}
 
-{% macro render_mobile_side_nav(items, current_url, label) %}
+{% macro render_mobile_side_nav(items, label) %}
   <nav class="osl-mobile-section-nav__panel" aria-label="{{ label }} mobile navigation">
     {% set rendered = namespace(urls=[]) %}
     {% for item in items %}
       {% if item.children %}
         {% set group = namespace(active=item.active) %}
         {% for child in item.children %}
-          {% if child.active or child.url == current_url %}
+          {% if child.active %}
             {% set group.active = true %}
           {% endif %}
         {% endfor %}
@@ -68,9 +68,9 @@
             {% for child in item.children %}
               {% if child.url not in rendered.urls %}
               {% set _ = rendered.urls.append(child.url) %}
-              <a href="{{ child.url|url }}"
-                 class="{% if child.active or child.url == current_url %}active{% endif %}"
-                 {% if child.active or child.url == current_url %}aria-current="page"{% endif %}>
+              <a href="{{ child.url }}"
+                 class="{% if child.active %}active{% endif %}"
+                 {% if child.active %}aria-current="page"{% endif %}>
                 {{ child.title }}
               </a>
               {% endif %}
@@ -80,9 +80,9 @@
       {% else %}
         {% if item.url not in rendered.urls %}
         {% set _ = rendered.urls.append(item.url) %}
-        <a href="{{ item.url|url }}"
-           class="osl-mobile-section-nav__link{% if item.active or item.url == current_url %} active{% endif %}"
-           {% if item.active or item.url == current_url %}aria-current="page"{% endif %}>
+        <a href="{{ item.url }}"
+           class="osl-mobile-section-nav__link{% if item.active %} active{% endif %}"
+           {% if item.active %}aria-current="page"{% endif %}>
           {{ item.title }}
         </a>
         {% endif %}
@@ -96,7 +96,7 @@
     <header class="osl-page-hero">
       <div class="osl-page-hero__content">
         <p class="osl-page-kicker">{{ section_label }}</p>
-        <h1>{{ page_title or config.site_name }}</h1>
+        <h1>{{ page_title or site.title }}</h1>
         {% if page_description and page_description != page_title %}
           <p class="osl-page-description">{{ page_description }}</p>
         {% endif %}
@@ -121,18 +121,18 @@
             <span class="osl-mobile-section-nav__current">Current: {{ page_title }}</span>
           </span>
         </summary>
-        {{ render_mobile_side_nav(sidebar.items, page.url, sidebar.title) }}
+        {{ render_mobile_side_nav(sidebar.items, sidebar.title) }}
       </details>
 
       <aside class="osl-side-nav" aria-label="{{ sidebar.title }} navigation">
         <p class="osl-side-nav__title">{{ sidebar.title }}</p>
-        {{ render_desktop_side_nav(sidebar.items, page.url) }}
+        {{ render_desktop_side_nav(sidebar.items) }}
       </aside>
       {% endif %}
 
       <article class="osl-markdown">
         {% block content_inner %}
-          {{ page.content }}
+          {{ content | safe }}
         {% endblock content_inner %}
       </article>
     </div>

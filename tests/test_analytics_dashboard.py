@@ -12,10 +12,12 @@ from unittest.mock import patch
 
 import test_analytics_presentation as presentation_tests
 
+from doukimd.config import load_config
+from doukimd.plugins import PluginInput, collect_plugin_contributions
 from jsonschema import ValidationError
 from test_analytics import NOW, SETTINGS, FakeClient, response
 
-from scripts.analytics import export, hook, presentation, report
+from scripts.analytics import export, presentation, report
 
 FIXTURE = Path("tests/fixtures/analytics.json")
 LEGACY = Path("tests/fixtures/analytics-v1.json")
@@ -220,19 +222,21 @@ class ExpandedContractTests(unittest.TestCase):
     def test_legacy_preview_keeps_document_and_timestamp(self):
         """A render is not a new export or a silent schema migration."""
         original = json.loads(LEGACY.read_text())
-        with tempfile.TemporaryDirectory() as folder:
-            config = Obj(extra={}, site_dir=folder)
-            with patch.dict(
-                "os.environ",
-                {"ANALYTICS_PREVIEW_FIXTURE": str(LEGACY)},
-                clear=True,
-            ):
-                hook.on_config(config)
-                hook.on_post_build(config)
-            result = json.loads(
-                (Path(folder) / "analytics/data.json").read_text()
-            )
-            self.assertEqual(result, original)
+        config = load_config(Path("doukimd.yaml")).model_copy(
+            update={"plugins": ["analytics"], "output_dir": ".cache/preview"}
+        )
+        plan = PluginInput(config, Path.cwd(), (), {}, {})
+        with patch.dict(
+            "os.environ",
+            {"ANALYTICS_PREVIEW_FIXTURE": str(LEGACY)},
+            clear=True,
+        ):
+            contribution = collect_plugin_contributions(plan)
+        (artifact,) = contribution.artifacts
+        self.assertEqual(artifact.path, "analytics/data.json")
+        result = json.loads(artifact.content)
+        self.assertEqual(result, contribution.context["analytics"]["report"])
+        self.assertEqual(result, original)
         page = presentation_tests.PresentationTests().render(original)
         self.assertIn("predates the expanded dashboard", page.get_text())
         self.assertEqual(len(page.select("[data-panel-status]")), 4)

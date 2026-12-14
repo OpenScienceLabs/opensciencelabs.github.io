@@ -4,12 +4,12 @@
 {% set projects = page.meta.get("projects", []) %}
 {% set page_title = page.meta.get("title", page.title) %}
 {% set page_description = page.meta.get("description", "Explore the open-source projects growing with Open Science Labs.") %}
-{% set section_slug = page.url.split("/")[0] %}
+{% set section_slug = page.public_path.split("/")[1] %}
 {% if not section_slug %}{% set section_slug = "projects" %}{% endif %}
 {% set page_theme = page.meta.get("page_theme", "projects") %}
 {% set hero_words = page.meta.get("hero_words", ["Connect", "Contribute", "Grow"]) %}
 
-<section class="osl-page osl-page--directory osl-page--section-{{ section_slug }} osl-page--theme-{{ page_theme }}">
+<section data-doukimd-search class="osl-page osl-page--directory osl-page--section-{{ section_slug }} osl-page--theme-{{ page_theme }}">
   <div class="osl-page-shell">
     <header class="osl-page-hero">
       <div class="osl-page-hero__content">
@@ -31,7 +31,7 @@
     </header>
 
     <article class="osl-markdown">
-      {{ page.content }}
+      {{ content | safe }}
     </article>
 
     <section class="project-directory" aria-label="OSL Alliance projects">
@@ -57,11 +57,11 @@
           <p class="project-card__description">{{ project.description }}</p>
 
           <dl class="project-meta">
-            {% if project.maintainer_name %}
+            {% if project.get("maintainer_name") %}
             <div>
               <dt>Maintainer</dt>
               <dd>
-                {% if project.maintainer_email %}
+                {% if project.get("maintainer_email") %}
                   <a href="mailto:{{ project.maintainer_email }}">{{ project.maintainer_name }}</a>
                 {% else %}
                   {{ project.maintainer_name }}
@@ -70,7 +70,7 @@
             </div>
             {% endif %}
 
-            {% if project.communication_channel %}
+            {% if project.get("communication_channel") %}
             <div>
               <dt>Community</dt>
               <dd>

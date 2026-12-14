@@ -9,27 +9,26 @@ authors = [
 license = "BSD-3-Clause"
 requires-python = ">=3.11,<3.12"
 dependencies = [
+  "doukimd==1.5.0",
+  "pyyaml>=6",
+  "markdown-it-py>=3",
+  "jsonschema>=4.23",
   "pre-commit>=4.0.1",
-  "mkdocs>=1.4.2",
   "makim>=1.19.0",
-  "mkdocs-blogging-plugin>=2.2.11",
-  "mkdocs-rss-plugin<1.9.0",
   "jupyterlab>=4.2.5",
   "nbconvert>=7.16.4",
-  "pymdown-extensions>=10",
-  "mkdocs-include-markdown-plugin>=7.1",
   "colorama (>=0.4.6,<0.5.0)",
   "linkcheckmd (>=1.4.0,<2.0.0)",
   "beautifulsoup4 (>=4.12.3,<5.0.0)",
-  "mkdocs-git-revision-date-localized-plugin (>=1.3)",
-  "mdx-truly-sane-lists (>=1.3,<2.0)",
-  "lunr[languages] (>=0.8.0)",
-  "nltk (>=3.9.1)",
 ]
 
 
+[project.entry-points."doukimd.plugins"]
+analytics = "scripts.analytics.hook"
+downloads = "scripts.downloads"
+
 [tool.poetry]
-package-mode = false
+packages = [{include = "scripts"}]
 
 
 [tool.poetry.group.dev.dependencies]

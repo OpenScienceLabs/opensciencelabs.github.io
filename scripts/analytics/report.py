@@ -244,14 +244,18 @@ def read_snapshot(path: Path, *, allow_fixture: bool = False) -> dict:
     return report
 
 
+def serialize_snapshot(report: dict, *, allow_fixture=False) -> bytes:
+    """Use one validated encoding for stored and published reports."""
+    validate(report, allow_fixture=allow_fixture)
+    return (json.dumps(report, indent=2, ensure_ascii=True) + "\n").encode()
+
+
 def write_snapshot(path: Path, report: dict, *, allow_fixture=False) -> None:
     """Validate before atomically replacing any previous successful report."""
-    validate(report, allow_fixture=allow_fixture)
+    content = serialize_snapshot(report, allow_fixture=allow_fixture)
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(".json.tmp")
-    temporary.write_text(
-        json.dumps(report, indent=2, ensure_ascii=True) + "\n"
-    )
+    temporary.write_bytes(content)
     temporary.replace(path)
 
 

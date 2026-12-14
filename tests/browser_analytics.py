@@ -14,6 +14,10 @@ def check_chart_controls(page, output, width, mode):
     if not page.locator("#analytics-window").count():
         return
     report = json.loads(page.locator("#analytics-report-data").text_content())
+    with page.expect_download() as download:
+        page.locator('a[download="osl-analytics.json"]').click()
+    if json.loads(download.value.path().read_bytes()) != report:
+        raise AssertionError("JSON download differs from displayed report")
     for days in ("7", "30", "90"):
         option = page.locator(f'#analytics-window option[value="{days}"]')
         if option.is_disabled():

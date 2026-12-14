@@ -83,7 +83,10 @@ jobs:
           poetry check
           poetry install
           python -m pip install -r requirements-analytics.txt
-          python -m nltk.downloader punkt
+          npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Prepare content once for discovery and rendering
+        run: makim pages.pre-build
 
       - name: Analytics tests (no Google credentials)
         run: |
@@ -95,15 +98,10 @@ jobs:
         if: ${{ github.event_name != 'pull_request' }}
         run: python -m scripts.analytics.restore
 
-      # Render blog .qmd → .md so Build uses correct index.md (with YAML)
-      - name: Pre-build blog (quarto + inject)
-        run: makim pages.pre-build
-
-      # Skip mkdocs-build in pre-commit so we don't fail when repo's md != pre-build output
       - name: Linter
         if: ${{ github.event_name == 'pull_request' }}
         env:
-          SKIP: mkdocs-build
+          SKIP: doukimd-build,check-internal-links
         run: |
           pre-commit install
           # Check files changed by this PR. Existing unrelated formatting debt
@@ -158,10 +156,11 @@ jobs:
           echo "Refresh: $REFRESH_OUTCOME. Failed/skipped refreshes never change the previous report's timestamp." >> "$GITHUB_STEP_SUMMARY"
           echo "See docs/analytics.md for configuration and troubleshooting." >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Build the book
+      - name: Build the DoukiMD site and check links
         run: |
-          makim pages.build
-          echo "opensciencelabs.org" > build/CNAME
+          doukimd build
+          python tests/check_site.py
+          python scripts/check-broken-links-internal.py
 
       - name: Validate endpoint and audit published files
         run: python -m scripts.analytics.audit
@@ -173,14 +172,14 @@ jobs:
         if: ${{ github.event_name != 'pull_request' }}
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./build
+          publish_dir: ./site
           publish_branch: gh-pages
 
       - name: Upload Pages artifact
         if: ${{ github.event_name != 'pull_request' }}
         uses: actions/upload-pages-artifact@v3
         with:
-          path: build
+          path: site
 
   deploy:
     needs: build

@@ -117,8 +117,11 @@ venv.bak/
 # Rope project settings
 .ropeproject
 
-# mkdocs documentation
-/site
+# DoukiMD output and local theme dependencies
+/site/
+/node_modules/
+/.cache/
+/.preview.yaml
 
 # mypy
 .mypy_cache/

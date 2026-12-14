@@ -1,0 +1,9 @@
+{
+  "name": "oslweb",
+  "private": true,
+  "dependencies": {
+    "bootstrap": "5.3.3",
+    "lunr": "2.3.9",
+    "lunr-languages": "1.24.0"
+  }
+}

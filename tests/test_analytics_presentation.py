@@ -4,7 +4,6 @@ import json
 import unittest
 
 from pathlib import Path
-from types import SimpleNamespace as Obj
 
 import yaml
 
@@ -31,16 +30,16 @@ class PresentationTests(unittest.TestCase):
                 ]
             )
         )
-        env.filters["url"] = lambda value: "/" + value
         html = env.get_template("analytics.html").render(
-            config=Obj(
-                extra=Obj(
-                    analytics_report=report,
-                    analytics_stale=stale,
-                    analytics_view=dashboard(report),
-                )
-            ),
-            page=Obj(content=""),
+            plugins={
+                "analytics": {
+                    "report": report,
+                    "stale": stale,
+                    "view": dashboard(report),
+                }
+            },
+            asset_url=lambda value: "/" + value,
+            page_url=lambda value: "/" + value.removesuffix("index.md"),
         )
         return BeautifulSoup(html, "html.parser")
 
@@ -216,8 +215,22 @@ class WorkflowTests(unittest.TestCase):
             s for s in steps if s.get("run", "").endswith(".restore")
         )
         publish_build = next(
-            s for s in steps if s.get("name") == "Build the book"
+            s for s in steps if "doukimd build" in s.get("run", "")
         )
+        self.assertEqual(
+            [
+                s.get("run")
+                for s in steps
+                if "pages.pre-build" in s.get("run", "")
+            ],
+            ["makim pages.pre-build"],
+        )
+        prepare = next(
+            s for s in steps if s.get("run") == "makim pages.pre-build"
+        )
+        self.assertLess(steps.index(prepare), steps.index(refresh))
+        self.assertIn("doukimd build", publish_build["run"])
+        self.assertNotIn("pages.build", publish_build["run"])
         self.assertLess(steps.index(restore), steps.index(refresh))
         self.assertLess(steps.index(refresh), steps.index(publish_build))
         deploy_steps = workflow["jobs"]["deploy"]["steps"]

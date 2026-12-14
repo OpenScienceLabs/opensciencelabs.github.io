@@ -12,7 +12,7 @@ description: |
   Science Labs (OSL) que fue enviada entre enero y febrero de 2023. La propuesta
   se hizo con la finalidad de contribuir con el desarrollo y mantenimiento de
   SciCookie, una herramienta de Python que se encuentra dentro de los
-  [proyectos de incubación de OSL](/projects/incubation/).
+  [proyectos de incubación de OSL](/projects/list/).
 thumbnail: "/header.svg"
 template: "blog-post.html"
 ---
@@ -27,7 +27,7 @@ nombre de Open Science Labs (OSL) que fue enviada entre enero y febrero
 de 2023. La propuesta se hizo con la finalidad de contribuir con el
 desarrollo y mantenimiento de SciCookie, una herramienta de Python que
 se encuentra dentro de los [proyectos de incubación de
-OSL](../../../projects/incubation/).
+OSL](/projects/list/).
 
 Comenzaremos con una breve introducción a SciCookie, algunas de sus
 características clave y aspectos de interés. Luego, discutiremos el
