@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "section-nav.html" import section_layout with context %}
 
 {% macro meta_entry(label, value) -%}
   {% if value %}
@@ -277,6 +278,7 @@
       </div>
     </header>
 
+    {% call section_layout(page_title) %}
     <article class="osl-markdown community-intro">
       {{ content | safe }}
     </article>
@@ -446,6 +448,7 @@
         </article>
       </div>
     </section>
+    {% endcall %}
   </div>
 </section>
 {% endblock content %}

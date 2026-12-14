@@ -22,6 +22,40 @@ def with_portuguese(route):
     route.fulfill(response=response, json=records)
 
 
+def check_section_navigation(page, base: str, mobile: bool) -> None:
+    """Verify that each section menu selects only the current page."""
+    for path, title in (
+        ("projects/alliance/coordinator/", "Alliance Coordinator"),
+        ("projects/list/", "Alliance Projects"),
+        ("programs/guides/contribution/", "Contribution Guidelines"),
+        ("programs/guides/coding-tips/", "Coding Tips"),
+        ("programs/external/gsoc/", "GSoC Overview"),
+        ("programs/external/gsoc/guides/mentors/", "Mentors Guide"),
+    ):
+        page.goto(urljoin(base, path))
+        if mobile:
+            page.locator(".osl-mobile-section-nav__summary").click()
+        section = page.locator(
+            ".osl-mobile-section-nav" if mobile else ".osl-side-nav"
+        )
+        current = section.locator('a[aria-current="page"]')
+        expect(current).to_be_visible()
+        expect(current).to_have_text(title)
+        expect(section.locator("a.active")).to_have_count(1)
+        for guide in ("Contribution Guidelines", "Coding Tips"):
+            expect(section.get_by_text(guide, exact=True)).to_have_count(1)
+        if path.startswith("programs/external/gsoc/"):
+            for label in ("Overview", "External Programs", "OSL Alliance"):
+                expect(section.get_by_text(label, exact=True)).to_have_count(0)
+        else:
+            expect(
+                section.get_by_text("OSL Alliance", exact=True)
+            ).to_have_count(1)
+    for legacy in ("programs/", "programs/external/"):
+        page.goto(urljoin(base, legacy))
+        expect(page).to_have_url(urljoin(base, "programs/external/gsoc/"))
+
+
 def check_site(browser, base: str, mobile: bool) -> None:
     """Use navigation, local index, blog controls and article pages."""
     width = 390 if mobile else 1440
@@ -34,11 +68,13 @@ def check_site(browser, base: str, mobile: bool) -> None:
     if mobile:
         page.locator(".navbar-toggler").click()
         menu = page.locator("#offcanvasNav.show")
-        menu.locator("button.mobile-nav-top").first.click()
+        menu.get_by_role("button", name="Programs").click()
+        menu = menu.locator(".accordion-collapse.show")
     else:
         page.locator(".navbar .dropdown-toggle").first.click()
         menu = page.locator(".dropdown-menu.show").first
-    expect(menu.locator('a[href*="projects/list/"]').first).to_be_visible()
+    expect(menu.locator('a[href="programs/external/gsoc/"]')).to_be_visible()
+    expect(menu.locator("a")).to_have_count(1)
     search = page.locator("#osl-search-mobile" if mobile else "#osl-search")
     results = page.locator(".osl-search-item:visible")
     search.fill("visualización de datos")
@@ -52,6 +88,7 @@ def check_site(browser, base: str, mobile: bool) -> None:
     search.press("ArrowDown")
     search.press("Enter")
     expect(page.locator(".team-card").first).to_be_visible()
+    check_section_navigation(page, base, mobile)
     for path, card in (
         ("partnership/partners/", ".partner-card"),
         ("projects/list/", ".project-card"),

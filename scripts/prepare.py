@@ -101,6 +101,8 @@ def prepare_page(path: Path, staged: Path, tracked: set[str]) -> None:
         "template": meta.pop("template", "main.html"),
         "html": True,
     }
+    if "redirect_to" in meta:
+        page["search"] = False
     if "title" in meta:
         page["title"] = meta.pop("title")
     if key.parent.parent == Path("blog"):

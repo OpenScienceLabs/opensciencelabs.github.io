@@ -83,15 +83,17 @@ navigation:
           path: projects/alliance/coordinator.md
         - title: Alliance Projects
           path: projects/list/index.md
+        - title: Contributor Guides
+          children:
+            - title: Contribution Guidelines
+              path: programs/guides/contribution/index.md
+            - title: Coding Tips
+              path: programs/guides/coding-tips/index.md
     - title: Programs
       children:
-        - title: Overview
-          path: programs/index.md
-        - title: External Programs
+        - title: Google Summer of Code
           children:
-            - title: Overview
-              path: programs/external/index.md
-            - title: Google Summer of Code
+            - title: GSoC Overview
               path: programs/external/gsoc/index.md
             - title: Project Ideas
               path: programs/external/gsoc/project-ideas/index.md
@@ -109,12 +111,6 @@ navigation:
               path: programs/external/gsoc/templates/project-ideas.md
             - title: "Template: Candidates Project Proposal"
               path: programs/external/gsoc/templates/contributor-proposal.md
-        - title: Contributor Guides
-          children:
-            - title: Contribution Guidelines
-              path: programs/guides/contribution/index.md
-            - title: Coding Tips
-              path: programs/guides/coding-tips/index.md
     - title: Partnership
       children:
         - title: Overview
@@ -123,6 +119,8 @@ navigation:
           path: partnership/partners/index.md
         - title: Community Partners
           path: partnership/community/index.md
+        - title: Community Initiatives Coordinator
+          path: partnership/community/coordinator.md
     - title: Consulting
       path: consulting/index.md
     - title: About
