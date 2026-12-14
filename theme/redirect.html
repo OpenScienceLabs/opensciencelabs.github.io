@@ -3,7 +3,15 @@
 
 {% block header_extra %}
   <meta name="robots" content="noindex">
-  <meta http-equiv="refresh" content="0; url={{ target }}">
+  {% if page.meta.get("redirect_fragments") %}
+    <script>
+      const redirects = new Map(Object.entries({{ page.meta.redirect_fragments | tojson }}));
+      location.replace(redirects.get(location.hash.slice(1)) || {{ target | tojson }});
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url={{ target }}"></noscript>
+  {% else %}
+    <meta http-equiv="refresh" content="0; url={{ target }}">
+  {% endif %}
 {% endblock header_extra %}
 
 {% block content %}

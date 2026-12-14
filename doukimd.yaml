@@ -99,18 +99,20 @@ navigation:
               path: programs/external/gsoc/project-ideas/index.md
             - title: AI Policy
               path: programs/external/gsoc/ai-policy/index.md
-            - title: Guides Overview
-              path: programs/external/gsoc/guides/contributor/index.md
-            - title: Organization Admins Guide
-              path: programs/external/gsoc/guides/organization-admins/index.md
-            - title: Mentors Guide
-              path: programs/external/gsoc/guides/mentors/index.md
-            - title: Contributor Candidates Guide
-              path: programs/external/gsoc/guides/candidates/index.md
-            - title: "Template: Project Idea"
-              path: programs/external/gsoc/templates/project-ideas.md
-            - title: "Template: Candidates Project Proposal"
-              path: programs/external/gsoc/templates/contributor-proposal.md
+            - title: Guides
+              children:
+                - title: Organization Admins Guide
+                  path: programs/external/gsoc/guides/organization-admins/index.md
+                - title: Mentors Guide
+                  path: programs/external/gsoc/guides/mentors/index.md
+                - title: Contributor Candidates Guide
+                  path: programs/external/gsoc/guides/candidates/index.md
+            - title: Templates
+              children:
+                - title: Project Idea
+                  path: programs/external/gsoc/templates/project-ideas.md
+                - title: Contributor Project Proposal
+                  path: programs/external/gsoc/templates/contributor-proposal.md
     - title: Partnership
       children:
         - title: Overview

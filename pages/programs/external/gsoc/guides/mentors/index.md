@@ -115,7 +115,3 @@ For official mentoring guidance, see
 [Setting Expectations](https://google.github.io/gsocguides/mentor/setting-expectations),
 [Selecting a Contributor](https://google.github.io/gsocguides/mentor/selecting-a-student),
 and [Evaluations](https://google.github.io/gsocguides/mentor/evaluations).
-
----
-
-See the [GSoC guide overview](../contributor/index.md) for all roles.
