@@ -9,6 +9,7 @@ import tempfile
 import unittest
 
 from datetime import datetime, timedelta, timezone
+from functools import partial
 from pathlib import Path
 from types import SimpleNamespace as Obj
 from unittest.mock import patch
@@ -546,6 +547,41 @@ class ContractTests(unittest.TestCase):
 
 class RestoreTests(unittest.TestCase):
     """Durable snapshot retrieval must distinguish missing from failed."""
+
+    def test_restore_preserves_full_history(self) -> None:
+        """DoukiMD needs a non-shallow checkout to infer page dates."""
+        with tempfile.TemporaryDirectory() as folder:
+            remote = Path(folder) / "remote"
+            checkout = Path(folder) / "checkout"
+            restore.git("init", "-b", "main", str(remote)).check_returncode()
+            origin = partial(restore.git, "-C", str(remote))
+            commit = partial(
+                origin,
+                "-c",
+                "user.name=Test",
+                "-c",
+                "user.email=test@example.org",
+                "commit",
+                "-m",
+            )
+            commit("Source", "--allow-empty").check_returncode()
+            origin("switch", "-c", "gh-pages").check_returncode()
+            snapshot = report.unavailable()
+            report.write_snapshot(remote / "analytics/data.json", snapshot)
+            origin("add", "analytics/data.json").check_returncode()
+            commit("Publish snapshot").check_returncode()
+            restore.git(
+                "clone", "-b", "main", str(remote), str(checkout)
+            ).check_returncode()
+
+            git = partial(restore.git, "-C", str(checkout))
+            path = checkout / ".cache/analytics/data.json"
+            self.assertTrue(restore.restore(path, run=git))
+            self.assertEqual(report.read_snapshot(path), snapshot)
+            self.assertEqual(
+                git("rev-parse", "--is-shallow-repository").stdout.strip(),
+                "false",
+            )
 
     def test_restore_and_transport_failures(self):
         """Keep timestamps; abort on unreadable remote state."""
