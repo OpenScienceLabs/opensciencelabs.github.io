@@ -12,19 +12,19 @@
     "opensciencelabs.org"
   ],
   "timezone": "America/La_Paz",
-  "generated_at": "2026-12-21T15:48:33.477163Z",
+  "generated_at": "2026-12-22T14:23:04.416948Z",
   "reporting_period": {
-    "start": "2026-11-21",
-    "end": "2026-12-20"
+    "start": "2026-11-22",
+    "end": "2026-12-21"
   },
   "history_period": {
     "start": "2025-12-01",
     "end": "2026-11-30"
   },
   "summary": {
-    "pageviews": 1970,
+    "pageviews": 1993,
     "active_users": 1071,
-    "sessions": 1277
+    "sessions": 1285
   },
   "monthly_history": [
     {
@@ -102,20 +102,16 @@
   ],
   "comparison": {
     "reporting_period": {
-      "start": "2026-10-22",
-      "end": "2026-11-20"
+      "start": "2026-10-23",
+      "end": "2026-11-21"
     },
     "summary": {
-      "pageviews": 1751,
-      "active_users": 1240,
-      "sessions": 1431
+      "pageviews": 1728,
+      "active_users": 1216,
+      "sessions": 1406
     }
   },
   "daily_history": [
-    {
-      "date": "2026-11-21",
-      "pageviews": 42
-    },
     {
       "date": "2026-11-22",
       "pageviews": 85
@@ -231,6 +227,10 @@
     {
       "date": "2026-12-20",
       "pageviews": 53
+    },
+    {
+      "date": "2026-12-21",
+      "pageviews": 65
     }
   ],
   "breakdowns": {
@@ -241,15 +241,15 @@
       "rows": [
         {
           "label": "India",
-          "value": 697
+          "value": 729
         },
         {
           "label": "United States",
-          "value": 322
+          "value": 324
         },
         {
           "label": "Singapore",
-          "value": 247
+          "value": 253
         },
         {
           "label": "Brazil",
@@ -257,7 +257,7 @@
         },
         {
           "label": "Germany",
-          "value": 58
+          "value": 57
         },
         {
           "label": "Japan",
@@ -265,23 +265,23 @@
         },
         {
           "label": "China",
-          "value": 47
+          "value": 48
         },
         {
           "label": "France",
           "value": 21
         },
         {
-          "label": "South Korea",
-          "value": 21
+          "label": "Hong Kong",
+          "value": 20
         },
         {
-          "label": "Hong Kong",
+          "label": "South Korea",
           "value": 20
         }
       ],
-      "total": 1970,
-      "other": 350
+      "total": 1993,
+      "other": 334
     },
     "devices": {
       "status": "available",
@@ -290,14 +290,14 @@
       "rows": [
         {
           "label": "desktop",
-          "value": 1678
+          "value": 1687
         },
         {
           "label": "mobile",
-          "value": 290
+          "value": 304
         }
       ],
-      "total": 1970,
+      "total": 1993,
       "other": 2
     },
     "channels": {
@@ -307,57 +307,51 @@
       "rows": [
         {
           "label": "Direct",
-          "value": 845
+          "value": 831
         },
         {
           "label": "Organic Search",
-          "value": 206
+          "value": 215
         },
         {
           "label": "Referral",
-          "value": 129
+          "value": 131
         },
         {
           "label": "AI Assistant",
-          "value": 52
+          "value": 60
         },
         {
           "label": "Unassigned",
-          "value": 35
+          "value": 39
         }
       ],
-      "total": 1275,
+      "total": 1284,
       "other": 8
     }
   },
   "windows": {
     "30": {
       "reporting_period": {
-        "start": "2026-11-21",
-        "end": "2026-12-20"
+        "start": "2026-11-22",
+        "end": "2026-12-21"
       },
       "summary": {
-        "pageviews": 1970,
+        "pageviews": 1993,
         "active_users": 1071,
-        "sessions": 1277
+        "sessions": 1285
       },
       "comparison": {
         "reporting_period": {
-          "start": "2026-10-22",
-          "end": "2026-11-20"
+          "start": "2026-10-23",
+          "end": "2026-11-21"
         },
         "summary": {
-          "pageviews": 1751,
-          "active_users": 1240,
-          "sessions": 1431
+          "pageviews": 1728,
+          "active_users": 1216,
+          "sessions": 1406
         },
         "daily_history": [
-          {
-            "date": "2026-10-22",
-            "pageviews": 65,
-            "active_users": 57,
-            "sessions": 60
-          },
           {
             "date": "2026-10-23",
             "pageviews": 52,
@@ -531,16 +525,16 @@
             "pageviews": 37,
             "active_users": 27,
             "sessions": 30
+          },
+          {
+            "date": "2026-11-21",
+            "pageviews": 42,
+            "active_users": 33,
+            "sessions": 35
           }
         ]
       },
       "daily_history": [
-        {
-          "date": "2026-11-21",
-          "pageviews": 42,
-          "active_users": 33,
-          "sessions": 35
-        },
         {
           "date": "2026-11-22",
           "pageviews": 85,
@@ -714,6 +708,12 @@
           "pageviews": 53,
           "active_users": 37,
           "sessions": 40
+        },
+        {
+          "date": "2026-12-21",
+          "pageviews": 65,
+          "active_users": 35,
+          "sessions": 44
         }
       ],
       "breakdowns": {
@@ -724,15 +724,15 @@
           "rows": [
             {
               "label": "India",
-              "value": 697
+              "value": 729
             },
             {
               "label": "United States",
-              "value": 322
+              "value": 324
             },
             {
               "label": "Singapore",
-              "value": 247
+              "value": 253
             },
             {
               "label": "Brazil",
@@ -740,7 +740,7 @@
             },
             {
               "label": "Germany",
-              "value": 58
+              "value": 57
             },
             {
               "label": "Japan",
@@ -748,23 +748,23 @@
             },
             {
               "label": "China",
-              "value": 47
+              "value": 48
             },
             {
               "label": "France",
               "value": 21
             },
             {
-              "label": "South Korea",
-              "value": 21
+              "label": "Hong Kong",
+              "value": 20
             },
             {
-              "label": "Hong Kong",
+              "label": "South Korea",
               "value": 20
             }
           ],
-          "total": 1970,
-          "other": 350
+          "total": 1993,
+          "other": 334
         },
         "devices": {
           "status": "available",
@@ -773,14 +773,14 @@
           "rows": [
             {
               "label": "desktop",
-              "value": 1678
+              "value": 1687
             },
             {
               "label": "mobile",
-              "value": 290
+              "value": 304
             }
           ],
-          "total": 1970,
+          "total": 1993,
           "other": 2
         },
         "channels": {
@@ -790,26 +790,26 @@
           "rows": [
             {
               "label": "Direct",
-              "value": 845
+              "value": 831
             },
             {
               "label": "Organic Search",
-              "value": 206
+              "value": 215
             },
             {
               "label": "Referral",
-              "value": 129
+              "value": 131
             },
             {
               "label": "AI Assistant",
-              "value": 52
+              "value": 60
             },
             {
               "label": "Unassigned",
-              "value": 35
+              "value": 39
             }
           ],
-          "total": 1275,
+          "total": 1284,
           "other": 8
         },
         "pages": {
@@ -819,11 +819,11 @@
           "rows": [
             {
               "label": "/",
-              "value": 469
+              "value": 472
             },
             {
               "label": "/blog/",
-              "value": 104
+              "value": 103
             },
             {
               "label": "/projects/",
@@ -831,65 +831,59 @@
             },
             {
               "label": "/discord/",
-              "value": 62
-            },
-            {
-              "label": "/partnership/community/",
-              "value": 53
+              "value": 65
             },
             {
               "label": "/projects/list/",
-              "value": 49
+              "value": 57
+            },
+            {
+              "label": "/partnership/community/",
+              "value": 54
             },
             {
               "label": "/programs/external/gsoc/guides/candidates/",
-              "value": 40
+              "value": 43
+            },
+            {
+              "label": "/about/",
+              "value": 41
+            },
+            {
+              "label": "/programs/external/gsoc/",
+              "value": 41
             },
             {
               "label": "/blog/typer-a-python-library-for-building-cli-applications/",
               "value": 39
-            },
-            {
-              "label": "/about/governance/",
-              "value": 37
-            },
-            {
-              "label": "/about/",
-              "value": 36
             }
           ],
-          "total": 1470,
-          "other": 498
+          "total": 1513,
+          "other": 515
         }
       }
     },
     "7": {
       "reporting_period": {
-        "start": "2026-12-14",
-        "end": "2026-12-20"
+        "start": "2026-12-15",
+        "end": "2026-12-21"
       },
       "summary": {
-        "pageviews": 536,
-        "active_users": 321,
-        "sessions": 366
+        "pageviews": 493,
+        "active_users": 287,
+        "sessions": 334
       },
       "comparison": {
         "reporting_period": {
-          "start": "2026-12-07",
-          "end": "2026-12-13"
+          "start": "2026-12-08",
+          "end": "2026-12-14"
         },
         "summary": {
-          "pageviews": 505,
-          "active_users": 257,
-          "sessions": 318
+          "pageviews": 524,
+          "active_users": 286,
+          "sessions": 348
         },
         "daily_history": [
-          {
-            "date": "2026-12-07",
-            "pageviews": 89,
-            "active_users": 37,
-            "sessions": 45
-          },
           {
             "date": "2026-12-08",
             "pageviews": 51,
@@ -925,16 +919,16 @@
             "pageviews": 89,
             "active_users": 32,
             "sessions": 48
+          },
+          {
+            "date": "2026-12-14",
+            "pageviews": 108,
+            "active_users": 69,
+            "sessions": 75
           }
         ]
       },
       "daily_history": [
-        {
-          "date": "2026-12-14",
-          "pageviews": 108,
-          "active_users": 69,
-          "sessions": 75
-        },
         {
           "date": "2026-12-15",
           "pageviews": 93,
@@ -970,6 +964,12 @@
           "pageviews": 53,
           "active_users": 37,
           "sessions": 40
+        },
+        {
+          "date": "2026-12-21",
+          "pageviews": 65,
+          "active_users": 35,
+          "sessions": 44
         }
       ],
       "breakdowns": {
@@ -980,23 +980,23 @@
           "rows": [
             {
               "label": "India",
-              "value": 217
+              "value": 241
             },
             {
               "label": "Singapore",
-              "value": 138
+              "value": 107
             },
             {
               "label": "United States",
-              "value": 52
+              "value": 44
             },
             {
               "label": "China",
-              "value": 11
+              "value": 14
             }
           ],
-          "total": 536,
-          "other": 118
+          "total": 493,
+          "other": 87
         },
         "devices": {
           "status": "available",
@@ -1005,14 +1005,14 @@
           "rows": [
             {
               "label": "desktop",
-              "value": 483
+              "value": 428
             },
             {
               "label": "mobile",
-              "value": 53
+              "value": 65
             }
           ],
-          "total": 536,
+          "total": 493,
           "other": 0
         },
         "channels": {
@@ -1022,23 +1022,23 @@
           "rows": [
             {
               "label": "Direct",
-              "value": 264
+              "value": 215
             },
             {
               "label": "Organic Search",
-              "value": 44
+              "value": 52
             },
             {
               "label": "AI Assistant",
-              "value": 22
+              "value": 29
             },
             {
               "label": "Unassigned",
-              "value": 17
+              "value": 21
             }
           ],
-          "total": 365,
-          "other": 18
+          "total": 334,
+          "other": 17
         },
         "pages": {
           "status": "available",
@@ -1047,77 +1047,71 @@
           "rows": [
             {
               "label": "/",
-              "value": 112
+              "value": 97
             },
             {
               "label": "/blog/",
-              "value": 69
+              "value": 52
             },
             {
               "label": "/programs/external/gsoc/",
-              "value": 34
+              "value": 36
             },
             {
               "label": "/programs/external/gsoc/project-ideas/",
-              "value": 28
+              "value": 27
             },
             {
               "label": "/discord/",
-              "value": 22
+              "value": 26
             },
             {
               "label": "/programs/external/gsoc/guides/candidates/",
-              "value": 21
-            },
-            {
-              "label": "/projects/",
               "value": 18
             },
             {
-              "label": "/programs/external/gsoc/ai-policy/",
-              "value": 17
-            },
-            {
-              "label": "/projects/list/",
+              "label": "/projects/",
               "value": 17
             },
             {
               "label": "/blog/first-time-contributors/",
+              "value": 15
+            },
+            {
+              "label": "/programs/external/gsoc/ai-policy/",
+              "value": 14
+            },
+            {
+              "label": "/partnership/",
               "value": 11
             }
           ],
-          "total": 526,
-          "other": 177
+          "total": 484,
+          "other": 171
         }
       }
     },
     "90": {
       "reporting_period": {
-        "start": "2026-09-22",
-        "end": "2026-12-20"
+        "start": "2026-09-23",
+        "end": "2026-12-21"
       },
       "summary": {
-        "pageviews": 5631,
-        "active_users": 3630,
-        "sessions": 4230
+        "pageviews": 5648,
+        "active_users": 3625,
+        "sessions": 4228
       },
       "comparison": {
         "reporting_period": {
-          "start": "2026-06-24",
-          "end": "2026-09-21"
+          "start": "2026-06-25",
+          "end": "2026-09-22"
         },
         "summary": {
-          "pageviews": 3805,
-          "active_users": 2517,
-          "sessions": 2819
+          "pageviews": 3815,
+          "active_users": 2535,
+          "sessions": 2839
         },
         "daily_history": [
-          {
-            "date": "2026-06-24",
-            "pageviews": 38,
-            "active_users": 23,
-            "sessions": 31
-          },
           {
             "date": "2026-06-25",
             "pageviews": 31,
@@ -1651,16 +1645,16 @@
             "pageviews": 53,
             "active_users": 39,
             "sessions": 43
+          },
+          {
+            "date": "2026-09-22",
+            "pageviews": 48,
+            "active_users": 38,
+            "sessions": 43
           }
         ]
       },
       "daily_history": [
-        {
-          "date": "2026-09-22",
-          "pageviews": 48,
-          "active_users": 38,
-          "sessions": 43
-        },
         {
           "date": "2026-09-23",
           "pageviews": 55,
@@ -2194,6 +2188,12 @@
           "pageviews": 53,
           "active_users": 37,
           "sessions": 40
+        },
+        {
+          "date": "2026-12-21",
+          "pageviews": 65,
+          "active_users": 35,
+          "sessions": 44
         }
       ],
       "breakdowns": {
@@ -2204,11 +2204,11 @@
           "rows": [
             {
               "label": "India",
-              "value": 1828
+              "value": 1864
             },
             {
               "label": "United States",
-              "value": 1165
+              "value": 1149
             },
             {
               "label": "Singapore",
@@ -2220,19 +2220,19 @@
             },
             {
               "label": "China",
-              "value": 188
+              "value": 186
             },
             {
               "label": "Brazil",
-              "value": 171
+              "value": 176
             },
             {
               "label": "Germany",
-              "value": 139
+              "value": 138
             },
             {
               "label": "Japan",
-              "value": 112
+              "value": 111
             },
             {
               "label": "South Korea",
@@ -2243,8 +2243,8 @@
               "value": 57
             }
           ],
-          "total": 5631,
-          "other": 704
+          "total": 5648,
+          "other": 700
         },
         "devices": {
           "status": "available",
@@ -2253,14 +2253,14 @@
           "rows": [
             {
               "label": "desktop",
-              "value": 5052
+              "value": 5051
             },
             {
               "label": "mobile",
-              "value": 575
+              "value": 593
             }
           ],
-          "total": 5631,
+          "total": 5648,
           "other": 4
         },
         "channels": {
@@ -2270,11 +2270,11 @@
           "rows": [
             {
               "label": "Direct",
-              "value": 2843
+              "value": 2821
             },
             {
               "label": "Organic Search",
-              "value": 635
+              "value": 642
             },
             {
               "label": "Referral",
@@ -2282,18 +2282,18 @@
             },
             {
               "label": "AI Assistant",
-              "value": 118
+              "value": 126
             },
             {
               "label": "Unassigned",
-              "value": 93
+              "value": 97
             },
             {
               "label": "Organic Social",
               "value": 14
             }
           ],
-          "total": 4155,
+          "total": 4152,
           "other": 0
         },
         "pages": {
@@ -2303,35 +2303,35 @@
           "rows": [
             {
               "label": "/",
-              "value": 1128
+              "value": 1127
             },
             {
               "label": "/projects/",
-              "value": 247
+              "value": 248
             },
             {
               "label": "/blog/",
-              "value": 242
+              "value": 239
             },
             {
               "label": "/projects/list/",
-              "value": 181
+              "value": 188
             },
             {
               "label": "/discord/",
-              "value": 178
+              "value": 183
             },
             {
               "label": "/blog/typer-a-python-library-for-building-cli-applications/",
-              "value": 153
+              "value": 154
             },
             {
               "label": "/partnership/community/",
-              "value": 94
+              "value": 96
             },
             {
               "label": "/about/",
-              "value": 83
+              "value": 87
             },
             {
               "label": "/about/team/",
@@ -2339,11 +2339,11 @@
             },
             {
               "label": "/consulting/",
-              "value": 71
+              "value": 72
             }
           ],
-          "total": 3595,
-          "other": 1138
+          "total": 3636,
+          "other": 1162
         }
       }
     }
