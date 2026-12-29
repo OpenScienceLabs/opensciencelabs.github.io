@@ -266,6 +266,7 @@ def is_stale(report: dict, now: datetime | None = None) -> bool:
     generated = datetime.fromisoformat(
         report["generated_at"].replace("Z", "+00:00")
     )
-    return (now or datetime.now(timezone.utc)) - generated > timedelta(
-        days=STALE_DAYS
-    )
+    current = now or datetime.now(timezone.utc)
+    if current.tzinfo is None or current.utcoffset() is None:
+        raise ValueError("An aware datetime is required")
+    return current - generated > timedelta(days=STALE_DAYS)
