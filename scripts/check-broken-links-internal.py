@@ -78,9 +78,13 @@ def check_links(folder_path: Path, port: int):
 
     # Print flagged errors
     if not flagged_errors:
-        print("[II] All links are ok.")
-        print("No errors flagged.")
-        return
+        print(
+            f"[EE] wget exited with code {exitcode} "
+            "without reporting broken links."
+        )
+        if log_err.strip():
+            print(log_err.strip())
+        sys.exit(1)
 
     total_errors = len(flagged_errors)
     print(f"{total_errors} errors flagged for the following URLs:")
