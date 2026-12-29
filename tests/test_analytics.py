@@ -202,6 +202,14 @@ class DateTests(unittest.TestCase):
         )
         self.assertFalse(report.is_stale(report.unavailable(), NOW))
 
+    def test_staleness_requires_aware_datetime(self):
+        """Reject timezone-naive input against an aware export timestamp."""
+        fixture = json.loads(FIXTURE.read_text())
+        with self.assertRaisesRegex(
+            ValueError, "An aware datetime is required"
+        ):
+            report.is_stale(fixture, datetime(2026, 9, 20, 6, 23))
+
 
 class ExportTests(unittest.TestCase):
     """Query contracts and failure semantics using synthetic SDK responses."""
