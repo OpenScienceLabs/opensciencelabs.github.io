@@ -203,7 +203,7 @@ class DateTests(unittest.TestCase):
         self.assertFalse(report.is_stale(report.unavailable(), NOW))
 
     def test_staleness_requires_aware_datetime(self):
-        """Never compare timezone-naive input with an aware export timestamp."""
+        """Reject timezone-naive input against an aware export timestamp."""
         fixture = json.loads(FIXTURE.read_text())
         with self.assertRaisesRegex(
             ValueError, "An aware datetime is required"
