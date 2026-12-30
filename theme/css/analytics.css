@@ -566,6 +566,33 @@ html[data-mode="dim"] .analytics-app {
   min-height: 32px;
   opacity: 1;
 }
+.analytics-app .analytics-page-select {
+  display: block;
+  margin-top: 0.35rem;
+  min-height: 30px;
+  padding: 0.25rem 0.45rem;
+  font-size: 0.68rem;
+}
+.analytics-app .analytics-page-select[aria-pressed="true"] {
+  border-color: var(--analytics-blue);
+  color: var(--analytics-blue);
+}
+.analytics-page-trend-chart {
+  padding: 0.4rem 1.2rem 0;
+}
+.analytics-page-trend-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 180px;
+}
+.analytics-page-trend-chart text {
+  fill: var(--muted);
+  font-size: 10px;
+}
+.analytics-page-trend-chart .analytics-empty {
+  padding: 0.5rem;
+}
 .analytics-table tbody tr:hover {
   background: var(--surface-muted);
 }

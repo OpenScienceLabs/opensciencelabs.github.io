@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://opensciencelabs.org/analytics/schema.json",
-  "title": "OSL public analytics report v1/v2/v3",
-  "description": "Closed aggregate-only contract. v3 adds independently queried 7/30/90-day windows, daily metric comparisons, and allowlisted public-page rankings. Retained v1/v2 snapshots are not rewritten.",
+  "title": "OSL public analytics report v1/v2/v3/v4",
+  "description": "Closed aggregate-only contract. v3 adds independently queried windows and public-page rankings; v4 adds privacy-filtered daily trends for ranked public pages. Retained earlier snapshots are not rewritten.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -21,7 +21,7 @@
   ],
   "properties": {
     "schema_version": {
-      "enum": [1, 2, 3]
+      "enum": [1, 2, 3, 4]
     },
     "data_kind": {
       "enum": ["production", "fixture"]
@@ -352,7 +352,7 @@
       "if": {
         "properties": {
           "schema_version": {
-            "const": 3
+            "enum": [3, 4]
           }
         }
       },
@@ -387,6 +387,81 @@
       "else": {
         "not": {
           "required": ["windows"]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": 4
+          }
+        }
+      },
+      "then": {
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "available"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "windows": {
+                  "type": "object",
+                  "properties": {
+                    "7": {
+                      "required": ["page_trends"]
+                    },
+                    "30": {
+                      "required": ["page_trends"]
+                    },
+                    "90": {
+                      "required": ["page_trends"]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": 3
+          },
+          "status": {
+            "const": "available"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "windows": {
+            "properties": {
+              "7": {
+                "not": {
+                  "required": ["page_trends"]
+                }
+              },
+              "30": {
+                "not": {
+                  "required": ["page_trends"]
+                }
+              },
+              "90": {
+                "not": {
+                  "required": ["page_trends"]
+                }
+              }
+            }
+          }
         }
       }
     }
@@ -645,6 +720,88 @@
         }
       ]
     },
+    "page_trend_daily": {
+      "type": "array",
+      "maxItems": 90,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "pageviews"],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "pageviews": {
+            "$ref": "#/$defs/count"
+          }
+        }
+      }
+    },
+    "page_trends": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "comparison_status", "rows"],
+      "properties": {
+        "status": {
+          "enum": ["available", "withheld"]
+        },
+        "comparison_status": {
+          "enum": ["available", "withheld"]
+        },
+        "rows": {
+          "type": "array",
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "daily_history",
+              "previous_daily_history"
+            ],
+            "properties": {
+              "label": {
+                "type": "string",
+                "maxLength": 240,
+                "pattern": "^/(?:[A-Za-z0-9_-]+/)*(?:[A-Za-z0-9_-]+\\.html)?$"
+              },
+              "daily_history": {
+                "$ref": "#/$defs/page_trend_daily"
+              },
+              "previous_daily_history": {
+                "oneOf": [
+                  {
+                    "$ref": "#/$defs/page_trend_daily"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "withheld"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "rows": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    },
     "window": {
       "type": "object",
       "additionalProperties": false,
@@ -732,6 +889,9 @@
               "$ref": "#/$defs/pages_breakdown"
             }
           }
+        },
+        "page_trends": {
+          "$ref": "#/$defs/page_trends"
         }
       }
     }

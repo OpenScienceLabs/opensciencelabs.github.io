@@ -55,7 +55,7 @@ class ExplorerTests(unittest.TestCase):
             ),
             result["summary"]["active_users"],
         )
-        self.assertEqual(len(client.requests), 26)
+        self.assertEqual(len(client.requests), 35)
 
     def test_calendar_presets_across_leap_dst_and_year(self):
         """All six windows are inclusive property-local dates."""
@@ -103,16 +103,19 @@ class ExplorerTests(unittest.TestCase):
             if request["dimensions"] != [{"name": "pagePath"}]:
                 continue
             filters = request["dimension_filter"]["and_group"]["expressions"]
+            route_filter = filters[-1]["filter"]
+            self.assertEqual(route_filter["field_name"], "pagePath")
             self.assertEqual(
-                filters[-1]["filter"],
-                {
-                    "field_name": "pagePath",
-                    "in_list_filter": {
-                        "values": ["/", "/projects/"],
-                        "case_sensitive": True,
-                    },
-                },
+                route_filter["in_list_filter"]["case_sensitive"], True
             )
+            requested_paths = route_filter["in_list_filter"]["values"]
+            if request["metrics"] == [
+                {"name": "screenPageViews"},
+                {"name": "activeUsers"},
+            ]:
+                self.assertEqual(requested_paths, ["/", "/projects/"])
+            else:
+                self.assertTrue(set(requested_paths) <= {"/", "/projects/"})
             self.assertEqual(filters[0]["filter"]["field_name"], "hostName")
             self.assertEqual(filters[1]["filter"]["field_name"], "platform")
         for unsafe in [
@@ -131,6 +134,66 @@ class ExplorerTests(unittest.TestCase):
             with self.subTest(path=unsafe), self.assertRaises(ValueError):
                 export.collect(client, SETTINGS, NOW)
 
+    def test_page_trends_filter_routes_and_prior_privacy_threshold(self):
+        """Do not publish a previous series below the user threshold."""
+        client = FakeClient()
+        client.results[10] = response(
+            ["activeUsers"], [(["/"], [9])], ["pagePath"]
+        )
+        result = export.collect(client, SETTINGS, NOW)
+        window = result["windows"]["30"]
+        trends = window["page_trends"]
+        self.assertEqual(trends["status"], "available")
+        self.assertEqual(trends["comparison_status"], "available")
+        self.assertEqual(
+            [row["label"] for row in trends["rows"]],
+            [row["label"] for row in window["breakdowns"]["pages"]["rows"]],
+        )
+        self.assertIsNone(trends["rows"][0]["previous_daily_history"])
+        self.assertTrue(trends["rows"][0]["daily_history"])
+        self.assertFalse(
+            any(
+                request["dimensions"]
+                == [{"name": "pagePath"}, {"name": "date"}]
+                and request["date_ranges"][0]["start_date"] == "2026-07-18"
+                for request in client.requests
+            )
+        )
+        page_query = next(
+            request
+            for request in client.requests
+            if request["dimensions"]
+            == [{"name": "pagePath"}, {"name": "date"}]
+        )
+        path_filter = page_query["dimension_filter"]["and_group"][
+            "expressions"
+        ][-1]["filter"]
+        self.assertEqual(path_filter["in_list_filter"]["values"], ["/"])
+
+        restricted = FakeClient()
+        restricted.results[10] = response(
+            ["activeUsers"],
+            [],
+            ["pagePath"],
+            subject_to_thresholding=True,
+        )
+        restricted_result = export.collect(restricted, SETTINGS, NOW)
+        restricted_trends = restricted_result["windows"]["30"]["page_trends"]
+        self.assertEqual(restricted_trends["comparison_status"], "withheld")
+        self.assertIsNone(
+            restricted_trends["rows"][0]["previous_daily_history"]
+        )
+
+    def test_v3_windows_remain_readable_without_page_trends(self):
+        """A v3 snapshot keeps its existing capabilities and contract."""
+        data = copy.deepcopy(json.loads(FIXTURE.read_text()))
+        data["schema_version"] = 3
+        with self.assertRaises(ValidationError):
+            report.validate(data, allow_fixture=True)
+        for window in data["windows"].values():
+            window.pop("page_trends")
+        report.validate(data, allow_fixture=True)
+
     def test_route_catalog_uses_catalog_urls_not_visitor_input(self):
         """Exclude hidden files, assets and unsafe route syntax."""
         with tempfile.TemporaryDirectory() as folder:
@@ -141,7 +204,7 @@ class ExplorerTests(unittest.TestCase):
                 "index.md",
                 "project.md",
                 ".private.md",
-                "a?b.md",
+                "a#b.md",
                 "image.svg",
             ):
                 (pages / name).write_text("# Synthetic route fixture")
@@ -168,7 +231,7 @@ class ExplorerTests(unittest.TestCase):
             with tempfile.TemporaryDirectory() as folder:
                 target = Path(folder) / "data.json"
                 target.write_bytes(source.read_bytes())
-                for index in range(8, 26):
+                for index in range(8, 35):
                     client = FakeClient()
                     client.results[index] = RuntimeError("Synthetic failure")
                     with (
@@ -178,7 +241,7 @@ class ExplorerTests(unittest.TestCase):
                         export.refresh(target, client, SETTINGS, NOW)
                     self.assertEqual(target.read_bytes(), source.read_bytes())
 
-    def test_v3_schema_and_window_invariants(self):
+    def test_v4_schema_and_window_invariants(self):
         """Reject invalid periods, private fields and unsafe URLs."""
         original = json.loads(FIXTURE.read_text())
         report.validate(original, allow_fixture=True)
@@ -197,6 +260,10 @@ class ExplorerTests(unittest.TestCase):
             lambda data: data["windows"]["7"]["daily_history"][0].update(
                 visitor_id="SYNTHETIC"
             ),
+            lambda data: data["windows"]["30"]["page_trends"]["rows"][0][
+                "daily_history"
+            ][0].update(date="2026-09-15"),
+            lambda data: data["windows"]["7"]["page_trends"]["rows"].pop(),
             lambda data: data["windows"]["7"]["breakdowns"]["pages"]["rows"][
                 0
             ].update(label="/?private=query"),

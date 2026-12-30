@@ -112,7 +112,7 @@ class FakeClient:
             ]
         )
         if results is None:
-            self.results.extend([None] * 18)
+            self.results.extend([None] * 27)
 
     def run_report(self, *, request):
         """Never contact any remote service."""

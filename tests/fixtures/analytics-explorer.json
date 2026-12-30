@@ -1,5 +1,5 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "data_kind": "fixture",
   "status": "available",
   "source": {
@@ -8,7 +8,9 @@
     "api": "Google Analytics Data API v1beta"
   },
   "site": "https://opensciencelabs.org",
-  "hostnames": ["opensciencelabs.org"],
+  "hostnames": [
+    "opensciencelabs.org"
+  ],
   "timezone": "America/New_York",
   "generated_at": "2026-09-16T06:23:00Z",
   "reporting_period": {
@@ -543,6 +545,60 @@
             }
           ]
         }
+      },
+      "page_trends": {
+        "status": "available",
+        "comparison_status": "available",
+        "rows": [
+          {
+            "label": "/",
+            "daily_history": [
+              {
+                "date": "2026-09-09",
+                "pageviews": 12
+              },
+              {
+                "date": "2026-09-15",
+                "pageviews": 20
+              }
+            ],
+            "previous_daily_history": [
+              {
+                "date": "2026-09-02",
+                "pageviews": 8
+              },
+              {
+                "date": "2026-09-08",
+                "pageviews": 16
+              }
+            ]
+          },
+          {
+            "label": "/projects/",
+            "daily_history": [],
+            "previous_daily_history": []
+          },
+          {
+            "label": "/blog/",
+            "daily_history": [],
+            "previous_daily_history": []
+          },
+          {
+            "label": "/about/",
+            "daily_history": [],
+            "previous_daily_history": []
+          },
+          {
+            "label": "/analytics/",
+            "daily_history": [],
+            "previous_daily_history": []
+          },
+          {
+            "label": "/about/sponsorship/",
+            "daily_history": [],
+            "previous_daily_history": []
+          }
+        ]
       }
     },
     "30": {
@@ -1047,6 +1103,60 @@
             }
           ]
         }
+      },
+      "page_trends": {
+        "status": "available",
+        "comparison_status": "available",
+        "rows": [
+          {
+            "label": "/",
+            "daily_history": [
+              {
+                "date": "2026-08-17",
+                "pageviews": 12
+              },
+              {
+                "date": "2026-09-15",
+                "pageviews": 20
+              }
+            ],
+            "previous_daily_history": [
+              {
+                "date": "2026-07-18",
+                "pageviews": 8
+              },
+              {
+                "date": "2026-08-16",
+                "pageviews": 16
+              }
+            ]
+          },
+          {
+            "label": "/projects/",
+            "daily_history": [],
+            "previous_daily_history": []
+          },
+          {
+            "label": "/blog/",
+            "daily_history": [],
+            "previous_daily_history": []
+          },
+          {
+            "label": "/about/",
+            "daily_history": [],
+            "previous_daily_history": []
+          },
+          {
+            "label": "/analytics/",
+            "daily_history": [],
+            "previous_daily_history": []
+          },
+          {
+            "label": "/about/sponsorship/",
+            "daily_history": [],
+            "previous_daily_history": []
+          }
+        ]
       }
     },
     "90": {
@@ -2271,6 +2381,60 @@
             }
           ]
         }
+      },
+      "page_trends": {
+        "status": "available",
+        "comparison_status": "available",
+        "rows": [
+          {
+            "label": "/",
+            "daily_history": [
+              {
+                "date": "2026-06-18",
+                "pageviews": 12
+              },
+              {
+                "date": "2026-09-15",
+                "pageviews": 20
+              }
+            ],
+            "previous_daily_history": [
+              {
+                "date": "2026-03-20",
+                "pageviews": 8
+              },
+              {
+                "date": "2026-06-17",
+                "pageviews": 16
+              }
+            ]
+          },
+          {
+            "label": "/projects/",
+            "daily_history": [],
+            "previous_daily_history": []
+          },
+          {
+            "label": "/blog/",
+            "daily_history": [],
+            "previous_daily_history": []
+          },
+          {
+            "label": "/about/",
+            "daily_history": [],
+            "previous_daily_history": []
+          },
+          {
+            "label": "/analytics/",
+            "daily_history": [],
+            "previous_daily_history": []
+          },
+          {
+            "label": "/about/sponsorship/",
+            "daily_history": [],
+            "previous_daily_history": []
+          }
+        ]
       }
     }
   }

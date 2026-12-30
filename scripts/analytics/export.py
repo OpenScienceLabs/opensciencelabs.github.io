@@ -296,6 +296,120 @@ def daily_counts(rows):
     return sorted(result, key=lambda row: row["date"])
 
 
+def daily_page_counts(rows, paths):
+    """Map allowlisted page/date counts without filling absent dates."""
+    result = {path: [] for path in paths}
+    for dimensions, counts in rows:
+        path, day = dimensions
+        if path not in result:
+            raise ValueError("Unexpected page outside the public route scope")
+        if not re.fullmatch(r"[0-9]{8}", day):
+            raise ValueError("Invalid GA4 date")
+        result[path].append(
+            {
+                "date": f"{day[:4]}-{day[4:6]}-{day[6:]}",
+                "pageviews": counts["screenPageViews"],
+            }
+        )
+    for rows_for_path in result.values():
+        rows_for_path.sort(key=lambda row: row["date"])
+    return result
+
+
+def page_trends(client, settings, period, previous_period, zone, panel):
+    """Publish page series only for routes eligible in both periods."""
+    if panel["status"] == "withheld":
+        return {
+            "status": "withheld",
+            "comparison_status": "withheld",
+            "rows": [],
+        }
+    paths = [row["label"] for row in panel["rows"]]
+    if not paths:
+        return {
+            "status": "available",
+            "comparison_status": "available",
+            "rows": [],
+        }
+
+    try:
+        current_zone, current_rows = query(
+            client,
+            settings,
+            period,
+            ["screenPageViews"],
+            ["pagePath", "date"],
+            paths=paths,
+        )
+    except RestrictedReport:
+        return {
+            "status": "withheld",
+            "comparison_status": "withheld",
+            "rows": [],
+        }
+    if current_zone != zone:
+        raise ValueError("Property timezone changed during export")
+    current = daily_page_counts(current_rows, paths)
+
+    comparison_status = "available"
+    previous_daily = {}
+    try:
+        previous_zone, eligibility_rows = query(
+            client,
+            settings,
+            previous_period,
+            ["activeUsers"],
+            ["pagePath"],
+            paths=paths,
+        )
+    except RestrictedReport:
+        comparison_status = "withheld"
+        eligible = []
+    else:
+        if previous_zone != zone:
+            raise ValueError("Property timezone changed during export")
+        eligible = [
+            dimensions[0]
+            for dimensions, counts in eligibility_rows
+            if counts["activeUsers"] >= MIN_GROUP_USERS
+        ]
+        if any(path not in paths for path in eligible):
+            raise ValueError("Unexpected page outside the public route scope")
+        if eligible:
+            try:
+                previous_zone, previous_rows = query(
+                    client,
+                    settings,
+                    previous_period,
+                    ["screenPageViews"],
+                    ["pagePath", "date"],
+                    paths=eligible,
+                )
+            except RestrictedReport:
+                comparison_status = "withheld"
+            else:
+                if previous_zone != zone:
+                    raise ValueError("Property timezone changed during export")
+                previous_daily = daily_page_counts(previous_rows, eligible)
+
+    return {
+        "status": "available",
+        "comparison_status": comparison_status,
+        "rows": [
+            {
+                "label": path,
+                "daily_history": current[path],
+                "previous_daily_history": (
+                    previous_daily.get(path)
+                    if comparison_status == "available" and path in eligible
+                    else None
+                ),
+            }
+            for path in paths
+        ],
+    }
+
+
 def collect_window(client, settings, period, zone, paths, summary=None):
     """Query each preset and comparison independently, including users."""
 
@@ -328,6 +442,14 @@ def collect_window(client, settings, period, zone, paths, summary=None):
     )
     if panel_zone != zone:
         raise ValueError("Property timezone changed during export")
+    page_trend_data = page_trends(
+        client,
+        settings,
+        period,
+        previous,
+        zone,
+        panels["pages"],
+    )
     return {
         "reporting_period": period,
         "summary": summary,
@@ -338,6 +460,7 @@ def collect_window(client, settings, period, zone, paths, summary=None):
         },
         "daily_history": daily,
         "breakdowns": panels,
+        "page_trends": page_trend_data,
     }
 
 

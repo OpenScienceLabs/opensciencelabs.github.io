@@ -26,6 +26,7 @@
     section: "overview",
     table: false,
     filters: {},
+    selectedPage: null,
   };
   const current = () => windows[state.window];
   const otherLabel = (key) =>
@@ -41,6 +42,13 @@
   const selector = $("#analytics-window");
   [...selector.options].forEach((option) => {
     option.disabled = !windows[option.value];
+  });
+  app.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-page-trend-select]");
+    if (!button) return;
+    state.selectedPage = button.dataset.pageTrendSelect;
+    pageTrend();
+    table("pages");
   });
   if (!fullSeries) {
     $("#analytics-capabilities").hidden = false;
@@ -343,6 +351,179 @@
     detail(chartRows.length - 1);
   }
 
+  function pageTrend() {
+    const target = $("#analytics-page-trend"),
+      pages = current().breakdowns.pages,
+      trendData = current().page_trends;
+    if (!target) return;
+    if (
+      !state.selectedPage ||
+      !pages?.rows.some((row) => row.label === state.selectedPage)
+    ) {
+      target.hidden = true;
+      return;
+    }
+    target.hidden = false;
+    $("#analytics-page-trend-title").textContent =
+      `Daily pageviews · ${state.selectedPage}`;
+    const status = $("#analytics-page-trend-status");
+    const chartTarget = $("#analytics-page-trend-chart");
+    chartTarget.setAttribute(
+      "aria-label",
+      `Daily pageviews for ${state.selectedPage}; availability is described above.`,
+    );
+    const table = $("#analytics-page-trend-table");
+    const body = table.querySelector("tbody");
+    const thead = table.querySelector("thead");
+    chartTarget.replaceChildren();
+    body.replaceChildren();
+    if (trendData?.status === "withheld") {
+      status.textContent =
+        "Google Analytics restricted page-level daily data. No values are published.";
+      thead.replaceChildren();
+      return;
+    }
+    const trend = trendData?.rows.find(
+      (row) => row.label === state.selectedPage,
+    );
+    if (!trend) {
+      status.textContent =
+        "Daily page history is not available in this retained snapshot.";
+      thead.replaceChildren();
+      return;
+    }
+    const rows = M.pageSeries(trend, current()),
+      compare = Array.isArray(trend.previous_daily_history);
+    status.textContent = compare
+      ? `Selected period ${rangeLabel(current().reporting_period)} · previous period ${rangeLabel(current().comparison.reporting_period)}`
+      : trendData.comparison_status === "withheld"
+      ? `Selected period ${rangeLabel(current().reporting_period)} · previous page history was restricted and is not published.`
+      : `Selected period ${rangeLabel(current().reporting_period)} · previous values are not published because this page did not meet the ${pages.minimum_active_users}-active-user threshold.`;
+    const headings = [
+      "Date",
+      "Pageviews",
+      ...(compare ? ["Previous date", "Previous pageviews"] : []),
+    ];
+    const header = el("tr");
+    headings.forEach((name) => {
+      const th = el("th", name);
+      th.scope = "col";
+      header.append(th);
+    });
+    thead.replaceChildren(header);
+    rows.forEach((row) => {
+      const tr = el("tr"),
+        date = el("th", row.date);
+      date.scope = "row";
+      tr.append(date, el("td", M.number(row.value)));
+      if (compare)
+        tr.append(
+          el("td", row.previousDate),
+          el("td", M.number(row.previous)),
+        );
+      body.append(tr);
+    });
+    if (!rows.some((row) => row.value != null || row.previous != null)) {
+      chartTarget.append(
+        el(
+          "p",
+          "No reported daily pageviews for this selection.",
+          "analytics-empty",
+        ),
+      );
+      return;
+    }
+    const values = rows
+      .flatMap((row) => [row.value, row.previous])
+      .filter((value) => value != null);
+    const max = Math.max(1, ...values),
+      ceiling = Math.ceil(max / 4) * 4,
+      width = 900,
+      height = 260,
+      left = 78,
+      right = 875,
+      top = 20,
+      bottom = 220,
+      x = (index) =>
+        left + (index * (right - left)) / Math.max(1, rows.length - 1),
+      y = (value) => bottom - (value / ceiling) * (bottom - top);
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+    svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("focusable", "false");
+    for (let tick = 0; tick <= 4; tick++) {
+      const value = (ceiling * tick) / 4,
+        grid = document.createElementNS("http://www.w3.org/2000/svg", "line"),
+        label = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      grid.setAttribute("x1", left);
+      grid.setAttribute("x2", right);
+      grid.setAttribute("y1", y(value));
+      grid.setAttribute("y2", y(value));
+      grid.setAttribute("class", "analytics-gridline");
+      label.setAttribute("x", left - 12);
+      label.setAttribute("y", y(value) + 4);
+      label.setAttribute("text-anchor", "end");
+      label.textContent = new Intl.NumberFormat("en", {
+        notation: "compact",
+      }).format(value);
+      svg.append(grid, label);
+    }
+    function drawLine(key, className) {
+      let points = [];
+      const flush = () => {
+        if (points.length) {
+          const line = document.createElementNS(
+            "http://www.w3.org/2000/svg",
+            "polyline",
+          );
+          line.setAttribute("points", points.join(" "));
+          line.setAttribute("class", className);
+          svg.append(line);
+          points = [];
+        }
+      };
+      rows.forEach((row, index) => {
+        if (row[key] == null) flush();
+        else {
+          points.push(`${x(index)},${y(row[key])}`);
+          const point = document.createElementNS(
+            "http://www.w3.org/2000/svg",
+            "circle",
+          );
+          point.setAttribute("cx", x(index));
+          point.setAttribute("cy", y(row[key]));
+          point.setAttribute("r", 2.5);
+          point.setAttribute(
+            "class",
+            key === "previous"
+              ? "analytics-previous-line-point"
+              : "analytics-line-point",
+          );
+          svg.append(point);
+        }
+      });
+      flush();
+    }
+    if (compare) drawLine("previous", "analytics-previous-line");
+    drawLine("value", "analytics-line");
+    [0, rows.length - 1].forEach((index, position) => {
+      const label = document.createElementNS(
+        "http://www.w3.org/2000/svg",
+        "text",
+      );
+      label.setAttribute("x", x(index));
+      label.setAttribute("y", 250);
+      label.setAttribute("text-anchor", position ? "end" : "start");
+      label.textContent = rows[index].date;
+      svg.append(label);
+    });
+    chartTarget.setAttribute(
+      "aria-label",
+      `Daily pageviews for ${state.selectedPage}, with previous-period comparison when available.`,
+    );
+    chartTarget.append(svg);
+  }
+
   function ranking(items, metric) {
     const list = el("ol", null, "analytics-ranking");
     items.forEach((row) => {
@@ -398,7 +579,16 @@
       if (key === "pages" && !row.other) {
         const link = el("a", row.label);
         link.href = row.label;
-        label.append(link);
+        const select = el("button", "View trend");
+        select.type = "button";
+        select.className = "analytics-page-select";
+        select.dataset.pageTrendSelect = row.label;
+        select.setAttribute("aria-label", `View traffic trend for ${row.label}`);
+        select.setAttribute(
+          "aria-pressed",
+          String(state.selectedPage === row.label),
+        );
+        label.append(link, select);
       } else label.textContent = row.label;
       tr.append(
         label,
@@ -475,10 +665,12 @@
     chart();
     Object.keys(M.dimensions).forEach(table);
     overview();
+    pageTrend();
   }
   selector.addEventListener("change", () => {
     if (!windows[selector.value]) return;
     state.window = selector.value;
+    state.selectedPage = null;
     render();
   });
   $$("[data-metric]").forEach((button) =>

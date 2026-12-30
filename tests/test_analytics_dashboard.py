@@ -196,7 +196,7 @@ class ExpandedExportTests(unittest.TestCase):
                 export.refresh(path, client, SETTINGS, NOW)
             self.assertEqual(path.read_bytes(), LEGACY.read_bytes())
             export.refresh(path, FakeClient(), SETTINGS, NOW)
-            self.assertEqual(report.read_snapshot(path)["schema_version"], 3)
+            self.assertEqual(report.read_snapshot(path)["schema_version"], 4)
 
     def test_missing_days_and_empty_panels_not_fabricated(self):
         """Explicit zeros survive, while absent dates stay absent from JSON."""
