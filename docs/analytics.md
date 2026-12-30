@@ -30,9 +30,9 @@ recreate working resources or generate private keys.
   values published only when the route meets the same 10-active-user threshold
   in both periods. Monthly pageviews cover the prior 12 completed calendar
   months independently of the selected window. This is 35 requests before
-  pagination, not 35 browser calls. Every summary's active-user count is
-  queried independently; daily users are never summed into a period total. No
-  Admin API or timezone variable is needed.
+  pagination, not 35 browser calls. Every summary's active-user count is queried
+  independently; daily users are never summed into a period total. No Admin API
+  or timezone variable is needed.
 - Every request applies an exact, case-insensitive `hostName` allowlist AND
   `platform = web`. Never put previews, localhost or unrelated domains in the
   allowlist. Hostnames are not inferred from the property, URL, or site tag.

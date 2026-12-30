@@ -755,11 +755,7 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": [
-              "label",
-              "daily_history",
-              "previous_daily_history"
-            ],
+            "required": ["label", "daily_history", "previous_daily_history"],
             "properties": {
               "label": {
                 "type": "string",

@@ -189,18 +189,9 @@ test("Pages table selects a route and displays its daily comparison", () => {
     page.$("#analytics-page-trend-status").textContent,
     /previous period/,
   );
-  assert.equal(
-    page.$$("#analytics-page-trend-table tbody tr").length,
-    30,
-  );
-  assert.equal(
-    page.$$("#analytics-page-trend-table thead th").length,
-    4,
-  );
-  assert.equal(
-    page.$$("#analytics-page-trend-chart svg circle").length,
-    4,
-  );
+  assert.equal(page.$$("#analytics-page-trend-table tbody tr").length, 30);
+  assert.equal(page.$$("#analytics-page-trend-table thead th").length, 4);
+  assert.equal(page.$$("#analytics-page-trend-chart svg circle").length, 4);
   assert.match(
     page.$("#analytics-page-trend-chart").getAttribute("aria-label"),
     /Daily pageviews for \//,

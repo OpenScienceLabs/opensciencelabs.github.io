@@ -8,9 +8,7 @@
     "api": "Google Analytics Data API v1beta"
   },
   "site": "https://opensciencelabs.org",
-  "hostnames": [
-    "opensciencelabs.org"
-  ],
+  "hostnames": ["opensciencelabs.org"],
   "timezone": "America/New_York",
   "generated_at": "2026-09-16T06:23:00Z",
   "reporting_period": {
