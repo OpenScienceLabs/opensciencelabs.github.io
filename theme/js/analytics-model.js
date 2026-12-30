@@ -64,6 +64,28 @@
       previous: compare ? previous.get(previousDates[i]) ?? null : null,
     }));
   }
+  function pageSeries(trend, window) {
+    const current = new Map(
+      trend.daily_history.map((row) => [row.date, row.pageviews]),
+    );
+    const previous = new Map(
+      (trend.previous_daily_history || []).map((row) => [
+        row.date,
+        row.pageviews,
+      ]),
+    );
+    const previousDates = dates(window.comparison.reporting_period);
+    return dates(window.reporting_period).map((date, index) => ({
+      date,
+      value: current.get(date) ?? null,
+      previousDate: trend.previous_daily_history
+        ? previousDates[index]
+        : null,
+      previous: trend.previous_daily_history
+        ? previous.get(previousDates[index]) ?? null
+        : null,
+    }));
+  }
   function rows(
     panel,
     search = "",
@@ -124,6 +146,7 @@
     windows,
     change,
     series,
+    pageSeries,
     rows,
     share,
     csv,

@@ -48,6 +48,35 @@ test("missing, zero and absent legacy capabilities stay distinct", () => {
   assert.equal(M.windows(legacy)["30"].comparison, null);
   assert.deepEqual(M.windows({ status: "unavailable" }), {});
 });
+test("page series aligns daily values and leaves missing dates unreported", () => {
+  const window = fixture.windows["30"],
+    trend = {
+      daily_history: [
+        { date: window.reporting_period.start, pageviews: 12 },
+        { date: window.reporting_period.end, pageviews: 20 },
+      ],
+      previous_daily_history: [
+        {
+          date: window.comparison.reporting_period.start,
+          pageviews: 8,
+        },
+        { date: window.comparison.reporting_period.end, pageviews: 16 },
+      ],
+    };
+  const rows = M.pageSeries(trend, window);
+  assert.equal(rows.length, 30);
+  assert.equal(rows[0].value, 12);
+  assert.equal(rows[0].previous, 8);
+  assert.equal(rows.at(-1).value, 20);
+  assert.equal(rows.at(-1).previous, 16);
+  assert.equal(rows[1].value, null);
+  assert.equal(rows[1].previous, null);
+  assert.equal(
+    M.pageSeries({ ...trend, previous_daily_history: null }, window)[0]
+      .previousDate,
+    null,
+  );
+});
 test("sorting, search and shares use published rows and full panel totals", () => {
   const panel = fixture.windows["30"].breakdowns.countries;
   const rows = M.rows(panel, "brazil", "label", "asc");
@@ -146,6 +175,30 @@ test("actual explorer script switches windows, metrics, reports and tables", asy
     page.$('[data-metric="pageviews"] .analytics-metric-value').textContent,
     M.number(fixture.windows["90"].summary.pageviews),
   );
+});
+test("Pages table selects a route and displays its daily comparison", () => {
+  const page = setup();
+  page.$('[data-report="pages"]').click();
+  page.$('[data-page-trend-select="/"]').click();
+  assert.equal(page.$("#analytics-page-trend").hidden, false);
+  assert.match(
+    page.$("#analytics-page-trend-title").textContent,
+    /Daily pageviews · \//,
+  );
+  assert.match(
+    page.$("#analytics-page-trend-status").textContent,
+    /previous period/,
+  );
+  assert.equal(page.$$("#analytics-page-trend-table tbody tr").length, 30);
+  assert.equal(page.$$("#analytics-page-trend-table thead th").length, 4);
+  assert.equal(page.$$("#analytics-page-trend-chart svg circle").length, 4);
+  assert.match(
+    page.$("#analytics-page-trend-chart").getAttribute("aria-label"),
+    /Daily pageviews for \//,
+  );
+  page.$("#analytics-window").value = "7";
+  page.$("#analytics-window").dispatch("change");
+  assert.equal(page.$("#analytics-page-trend").hidden, true);
 });
 test("legacy controls cannot select unqueried periods or metric histories", () => {
   const page = setup("tests/fixtures/analytics.json");

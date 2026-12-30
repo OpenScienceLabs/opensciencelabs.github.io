@@ -27,6 +27,7 @@ METRICS = {
 }
 WINDOW_DAYS = 30
 STALE_DAYS = 3
+PAGE_TRENDS_SCHEMA_VERSION = 4
 MAX_HOSTNAME_LENGTH = 253
 MIN_GROUP_USERS = 10
 MAX_GROUP_ROWS = 10
@@ -99,7 +100,7 @@ def previous_period(period: dict) -> dict:
 def unavailable() -> dict:
     """Represent an unconfigured first deployment without invented values."""
     return {
-        "schema_version": 3,
+        "schema_version": PAGE_TRENDS_SCHEMA_VERSION,
         "data_kind": "production",
         "status": "unavailable",
         "source": dict(SOURCE),
@@ -213,6 +214,8 @@ def validate_windows(report, generated):
         validate_daily(window["daily_history"], period)
         validate_daily(previous["daily_history"], previous["reporting_period"])
         validate_breakdowns(window["breakdowns"])
+        if report["schema_version"] >= PAGE_TRENDS_SCHEMA_VERSION:
+            validate_page_trends(window)
     window = report["windows"][str(WINDOW_DAYS)]
     projection = {
         "reporting_period": window["reporting_period"],
@@ -233,6 +236,30 @@ def validate_windows(report, generated):
     }
     if any(report[key] != value for key, value in projection.items()):
         raise ValueError("30-day compatibility fields differ from the window")
+
+
+def validate_page_trends(window):
+    """Keep page time series limited to the already-published page ranking."""
+    trends = window["page_trends"]
+    pages = window["breakdowns"]["pages"]
+    if trends["status"] == "withheld" and trends["rows"]:
+        raise ValueError("Withheld page trends cannot publish rows")
+    if pages["status"] == "withheld" and trends["status"] != "withheld":
+        raise ValueError("Page trends cannot bypass a withheld page report")
+    labels = [row["label"] for row in trends["rows"]]
+    expected = [row["label"] for row in pages["rows"]]
+    if trends["status"] == "available" and labels != expected:
+        raise ValueError("Page trends must match the published page ranking")
+    period = window["reporting_period"]
+    previous_period = window["comparison"]["reporting_period"]
+    for row in trends["rows"]:
+        validate_daily(row["daily_history"], period)
+        if row["previous_daily_history"] is not None:
+            if trends["comparison_status"] == "withheld":
+                raise ValueError(
+                    "Withheld page comparisons cannot publish rows"
+                )
+            validate_daily(row["previous_daily_history"], previous_period)
 
 
 def read_snapshot(path: Path, *, allow_fixture: bool = False) -> dict:

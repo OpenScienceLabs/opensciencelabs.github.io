@@ -26,11 +26,13 @@ recreate working resources or generate private keys.
   metadata. It queries **7, 30 and 90 completed days**, each with its own
   dimensionless summary, immediately preceding equal-length summary,
   current/previous daily metric series, and four current-period breakdowns.
-  Monthly pageviews cover the prior 12 completed calendar months independently
-  of the selected window. This is 26 requests before pagination, not 26 browser
-  calls. Every summary's active-user count is queried independently; daily users
-  are never summed into a period total. No Admin API or timezone variable is
-  needed.
+  Daily page trends are also exported for ranked pages, with previous-period
+  values published only when the route meets the same 10-active-user threshold
+  in both periods. Monthly pageviews cover the prior 12 completed calendar
+  months independently of the selected window. This is 35 requests before
+  pagination, not 35 browser calls. Every summary's active-user count is queried
+  independently; daily users are never summed into a period total. No Admin API
+  or timezone variable is needed.
 - Every request applies an exact, case-insensitive `hostName` allowlist AND
   `platform = web`. Never put previews, localhost or unrelated domains in the
   allowlist. Hostnames are not inferred from the property, URL, or site tag.
@@ -84,7 +86,10 @@ The public metric mapping follows the
 4. Open a report from the sidebar or an overview card. Search and sort the
    visible table; the ranking preview follows it. **Search filters that table
    only**, not the headline totals, other dimensions or the global trend. There
-   is no unsupported cross-dimension drilldown or arbitrary date picker.
+   is no unsupported cross-dimension drilldown or arbitrary date picker. In
+   Pages, choose **View trend** for a ranked route to see its daily pageviews
+   and aligned previous-period comparison; prior values remain hidden below the
+   existing privacy threshold.
 5. **CSV** exports the selected metric's current/previous daily series, or the
    currently searched/sorted dimension table. CSV includes dates, timezone,
    source/scope, refresh timestamp and fixture/production identity. Shares use
@@ -94,7 +99,7 @@ The public metric mapping follows the
 
 ### Dashboard contract and grouping
 
-New successful exports use **schema version 3**. Version 1 and 2 snapshots
+New successful exports use **schema version 4**. Version 1, 2 and 3 snapshots
 remain readable without inventing missing features or changing their original
 refresh timestamp. `windows` is null when unavailable, otherwise a closed map
 with exactly `"7"`, `"30"` and `"90"`. Each contains:
@@ -104,6 +109,10 @@ with exactly `"7"`, `"30"` and `"90"`. Each contains:
   queried `summary` and `daily_history`.
 - `daily_history`: only returned rows, containing `date`, `pageviews`,
   `active_users` and `sessions`. Missing dates remain absent, not inferred zero.
+- `page_trends`: daily pageviews for the named pages in that window's Pages
+  ranking. The query is restricted to those public routes; daily gaps remain
+  absent. Previous-period values are included only when the page reaches the
+  existing 10-active-user threshold in both periods.
 - `breakdowns`: countries, devices, channels and pages for that current period.
   Countries/devices use `screenPageViews` by `country`/`deviceCategory`;
   channels use `sessions` by `sessionDefaultChannelGroup`, not first-user
@@ -113,7 +122,8 @@ For compatibility, the existing root 30-day `reporting_period`, `summary`,
 `comparison`, pageview-only `daily_history` and three audience `breakdowns`
 remain exact projections of `windows["30"]`, validated against it. Root
 `monthly_history` still contains up to 12 completed calendar months. Consumers
-must check `schema_version` and `status`; v1/v2 reports have no `windows` map.
+must check `schema_version` and `status`; v1/v2 reports have no `windows` map,
+and v3 has no `page_trends`.
 
 **Public-page safety:** `scripts/analytics/routes.py` derives canonical public
 routes from DoukiMD's `page_catalog()` using the prepared `doukimd.yaml` inputs.
@@ -138,7 +148,9 @@ Grouping reduces published detail but is **not a formal anonymity guarantee**.
 No city, arbitrary path, referrer URL, user identifier, raw response or
 cross-dimensional report is published. Named page routes use the same
 whole-period active-user threshold. Their grouped row is labeled **Other public
-pages**; unknown visitor paths are excluded entirely.
+pages**; unknown visitor paths are excluded entirely. Daily page trends cover
+only the named routes in the current window's top-ten ranking; previous-period
+values are omitted for routes below the same threshold in that prior period.
 
 Shares are display-only and use each panel's own returned additive `total`,
 including `other`, not distinct users or the headline denominator. Rounded
@@ -167,7 +179,7 @@ a successful export fills the new panels; failures retain the previous snapshot.
 No new Google APIs, roles, secrets or workflow identifiers are needed. To retry
 without a new commit, start a **new** manual run on `main`. Re-running only a
 deploy job does not fetch new statistics. A rollback must keep a
-schema-v3-capable reader once the durable snapshot is v3; do not delete the
+schema-v4-capable reader once the durable snapshot is v4; do not delete the
 report to bypass validation.
 
 ### Durable snapshot storage
@@ -578,7 +590,7 @@ In **OpenScienceLabs/opensciencelabs.github.io**, not a fork:
    `https://opensciencelabs.org/analytics/data.json`. Check `status: available`,
    `data_kind: production`, exact hostnames and property timezone, the dates
    ending yesterday **in that timezone at export time**, and `generated_at`. The
-   new report should have `schema_version: 3`; cards, both charts and all
+   new report should have `schema_version: 4`; cards, both charts and all
    audience tables must match the JSON. Withheld panels must have null totals,
    not zero. A successful export with all zeros should prompt verification of
    collection/property/hostname configuration; it does not prove zero actual
