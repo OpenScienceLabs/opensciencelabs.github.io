@@ -153,8 +153,27 @@
       a.setAttribute('aria-label', 'Copy link to this section');
       a.innerHTML = '¶'; // simple mark; you can swap for an SVG if you prefer
       a.addEventListener('click', (e) => {
-        // let it navigate, then copy
-        setTimeout(() => navigator.clipboard.writeText(window.location.href), 0);
+        const show = text => {
+          a.textContent = text;
+          setTimeout(() => (a.textContent = '¶'), 1200);
+        };
+        const fallback = () => {
+          const ta = document.createElement('textarea');
+          ta.value = a.href;
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          let ok = false;
+          try { ok = document.execCommand('copy'); } catch (_) {}
+          document.body.removeChild(ta);
+          show(ok ? 'Copied!' : 'Copy failed');
+        };
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(a.href).then(() => show('Copied!'), () => fallback());
+        } else {
+          fallback();
+        }
       });
       h.appendChild(a);
     });
